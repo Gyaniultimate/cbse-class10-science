@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "DNA carries instructions needed to build and maintain the new cell",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The copy replaces all cytoplasm in the parent"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "DNA copying makes the new individual the same age"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "A DNA copy permanently prevents all variation"
+        },
+        {
+          "label": "D",
+          "text": "DNA carries instructions needed to build and maintain the new cell",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "DNA preserves inherited biological information across generations."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Leishmania divides in a definite orientation relative to its body organisation",
-          "isCorrect": true
+          "text": "Amoeba must form a specialised bud before dividing"
         },
         {
           "label": "C",
-          "text": "Amoeba must form a specialised bud before dividing"
+          "text": "Leishmania divides in a definite orientation relative to its body organisation",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Amoeba makes multiple spores instead of two cells"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Leishmania has an elongated organisation and flagellar end that influence its division plane."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Stigma and anther, respectively"
+          "text": "Ovule and ovary, respectively",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Ovary and ovule, respectively"
+          "text": "Stigma and anther, respectively"
         },
         {
           "label": "C",
-          "text": "Anther and filament, respectively"
+          "text": "Ovary and ovule, respectively"
         },
         {
           "label": "D",
-          "text": "Ovule and ovary, respectively",
-          "isCorrect": true
+          "text": "Anther and filament, respectively"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The ovule develops into the seed and the ovary matures into the fruit."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "DNA copying is highly accurate but occasional differences arise",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Asexual reproduction always mixes genes from two parents"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "All offspring inherit half a chromosome"
+        },
+        {
+          "label": "C",
+          "text": "DNA copying is highly accurate but occasional differences arise",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Differences require an external food source to change all genes"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Small copying variations can occur even without combining two gametes."
     },
     {

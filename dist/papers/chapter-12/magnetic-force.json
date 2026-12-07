@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "When the wire is perpendicular to the field",
-          "isCorrect": true
+          "text": "When the wire is parallel to the field"
         },
         {
           "label": "B",
-          "text": "When the wire is parallel to the field"
+          "text": "When the wire is perpendicular to the field",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "At every angle equally"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "The sideways force is greatest at a right angle."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Direction of force or motion",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Direction of field"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Direction of current"
+        },
+        {
+          "label": "C",
+          "text": "Direction of force or motion",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Direction of electron drift only"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "The forefinger shows field, the middle finger current, and the thumb force."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Its direction stays the same",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "It becomes zero in all cases"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "It becomes parallel to the magnetic field"
+        },
+        {
+          "label": "D",
+          "text": "Its direction stays the same",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Each reversal alone flips the force, so doing both restores its direction."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Increasing a perpendicular field"
+          "text": "Turning the wire until it lies along the field",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Turning the wire until it lies along the field",
-          "isCorrect": true
+          "text": "Increasing a perpendicular field"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "Increasing the current in a perpendicular wire"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "A current parallel or antiparallel to the field has no sideways magnetic force."
     },
     {

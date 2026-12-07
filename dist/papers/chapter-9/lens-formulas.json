@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "+7.5 cm"
+          "text": "+15 cm",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "+15 cm",
-          "isCorrect": true
+          "text": "+7.5 cm"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "1/v = 1/f + 1/u = 1/10 − 1/30 = 1/15."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "−25 D"
+          "text": "−4 D",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "−4 D",
-          "isCorrect": true
+          "text": "−25 D"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Use P = 1/f with f = −0.25 m."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "+2"
+          "text": "−2",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "−0.5"
+          "text": "+2"
         },
         {
           "label": "C",
-          "text": "+0.5"
+          "text": "−0.5"
         },
         {
           "label": "D",
-          "text": "−2",
-          "isCorrect": true
+          "text": "+0.5"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Lens magnification is v/u."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "A convex lens with a 25 cm focal length"
+          "text": "A convex lens with a 10 cm focal length",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "A concave lens with a −5 cm focal length"
+          "text": "A convex lens with a 25 cm focal length"
         },
         {
           "label": "D",
-          "text": "A convex lens with a 10 cm focal length",
-          "isCorrect": true
+          "text": "A concave lens with a −5 cm focal length"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "A shorter positive focal length gives greater positive power."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "−40 cm"
+          "text": "−10 cm",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "+40 cm"
+          "text": "−40 cm"
         },
         {
           "label": "D",
-          "text": "−10 cm",
-          "isCorrect": true
+          "text": "+40 cm"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "m = +0.5 and v = mu, placing the image on the object side."
     },
     {

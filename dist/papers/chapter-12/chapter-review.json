@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "The direction a small compass's north pole points",
-          "isCorrect": true
+          "text": "The strength of the field by itself"
         },
         {
           "label": "D",
-          "text": "The strength of the field by itself"
+          "text": "The direction a small compass's north pole points",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "Field line direction represents the local direction of the field."
     },
     {
@@ -65,12 +65,12 @@
       "options": [
         {
           "label": "A",
-          "text": "When the wire is perpendicular to the field",
-          "isCorrect": true
+          "text": "When the wire is parallel to the field"
         },
         {
           "label": "B",
-          "text": "When the wire is parallel to the field"
+          "text": "When the wire is perpendicular to the field",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -81,7 +81,7 @@
           "text": "At every angle equally"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "The sideways force is greatest at a right angle."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "A dry cell in a closed circuit",
-          "isCorrect": true
+          "text": "A mains transformer secondary on AC"
         },
         {
           "label": "D",
-          "text": "A mains transformer secondary on AC"
+          "text": "A dry cell in a closed circuit",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The dry cell's terminal polarity stays fixed during ordinary use."
     },
     {

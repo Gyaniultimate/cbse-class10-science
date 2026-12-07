@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "40 V"
+          "text": "6 V",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "384 V"
+          "text": "40 V"
         },
         {
           "label": "D",
-          "text": "6 V",
-          "isCorrect": true
+          "text": "384 V"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Voltage is energy transferred per coulomb."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Both directly across the resistor"
+          "text": "Ammeter in series and voltmeter across the resistor",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Ammeter across the resistor and voltmeter in series"
+          "text": "Both directly across the resistor"
         },
         {
           "label": "D",
-          "text": "Ammeter in series and voltmeter across the resistor",
-          "isCorrect": true
+          "text": "Ammeter across the resistor and voltmeter in series"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "The ammeter measures current through the resistor and the voltmeter measures potential difference between its terminals."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The wires are not electrically joined at the crossing",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The wires are fused at the crossing"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "The crossing is a closed switch"
+        },
+        {
+          "label": "C",
+          "text": "The wires are not electrically joined at the crossing",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The crossing is a voltmeter"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Diagram symbols distinguish a crossing from a circuit junction."
     },
     {

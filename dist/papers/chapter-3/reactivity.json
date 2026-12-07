@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Fe > Zn > X"
+          "text": "X > Zn > Fe",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "X > Zn > Fe",
-          "isCorrect": true
+          "text": "Fe > Zn > X"
         },
         {
           "label": "D",
           "text": "X > Fe > Zn"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "A displacement occurs in this comparison when the free metal is more reactive."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Magnesium carbonate and oxygen form"
+          "text": "Magnesium oxide and hydrogen form",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Magnesium oxide and hydrogen form",
-          "isCorrect": true
+          "text": "Magnesium carbonate and oxygen form"
         },
         {
           "label": "D",
           "text": "Only liquid magnesium forms"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Hot magnesium reacts with steam to give MgO and H₂."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Zinc"
+          "text": "Copper",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Iron"
+          "text": "Zinc"
         },
         {
           "label": "D",
-          "text": "Copper",
-          "isCorrect": true
+          "text": "Iron"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Copper lies below hydrogen in the reactivity series."
     },
     {

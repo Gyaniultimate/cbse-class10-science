@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "V m⁻¹"
+          "text": "Ω m",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Ω m",
-          "isCorrect": true
+          "text": "V m⁻¹"
         },
         {
           "label": "D",
           "text": "A m"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "From ρ = RA/L, the unit is Ω m²/m."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "Resistivity",
-          "isCorrect": true
+          "text": "Charge of an electron"
         },
         {
           "label": "D",
-          "text": "Charge of an electron"
+          "text": "Resistivity",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "Resistivity depends on the material and physical conditions."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Three times"
+          "text": "One third",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Nine times"
+          "text": "Three times"
         },
         {
           "label": "C",
-          "text": "One third",
-          "isCorrect": true
+          "text": "Nine times"
         },
         {
           "label": "D",
           "text": "The same"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Each piece has one third of the original length and the same area."
     },
     {

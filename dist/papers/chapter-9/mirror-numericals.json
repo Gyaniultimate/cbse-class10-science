@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "−10 cm"
+          "text": "−30 cm",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "−45 cm"
+          "text": "−10 cm"
         },
         {
           "label": "D",
-          "text": "−30 cm",
-          "isCorrect": true
+          "text": "−45 cm"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Substituting in 1/f = 1/v + 1/u gives v = −30 cm."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "−10 cm"
+          "text": "+10 cm",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "+20 cm"
+          "text": "−10 cm"
         },
         {
           "label": "C",
-          "text": "−40 cm"
+          "text": "+20 cm"
         },
         {
           "label": "D",
-          "text": "+10 cm",
-          "isCorrect": true
+          "text": "−40 cm"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "1/v = 1/20 + 1/20 = 1/10."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Always zero"
+          "text": "Negative",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "It depends only on object height"
+          "text": "Always zero"
         },
         {
           "label": "D",
-          "text": "Negative",
-          "isCorrect": true
+          "text": "It depends only on object height"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Distances measured opposite to incident light are negative."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "The image is erect and twice the object's height"
+          "text": "The image is inverted and half the object's height",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "The image is inverted and half the object's height",
-          "isCorrect": true
+          "text": "The image is erect and twice the object's height"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "The sign gives orientation and the magnitude gives the size ratio."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "36 cm"
+          "text": "18 cm",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "72 cm"
+          "text": "36 cm"
         },
         {
           "label": "C",
-          "text": "12 cm"
+          "text": "72 cm"
         },
         {
           "label": "D",
-          "text": "18 cm",
-          "isCorrect": true
+          "text": "12 cm"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "For the school spherical-mirror model, f = R/2."
     },
     {

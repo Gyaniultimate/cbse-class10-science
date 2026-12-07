@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Darkness supplies extra carbon dioxide permanently"
+          "text": "Existing leaf starch is used up before the test",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "The leaf becomes impermeable to iodine"
+          "text": "Darkness supplies extra carbon dioxide permanently"
         },
         {
           "label": "C",
-          "text": "The roots stop absorbing water even after illumination"
+          "text": "The leaf becomes impermeable to iodine"
         },
         {
           "label": "D",
-          "text": "Existing leaf starch is used up before the test",
-          "isCorrect": true
+          "text": "The roots stop absorbing water even after illumination"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Destarching reduces interference from starch formed before the experiment."
     },
     {
@@ -73,15 +73,15 @@
         },
         {
           "label": "C",
-          "text": "Across the leaf equally even without light"
+          "text": "In the exposed green region",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "In the exposed green region",
-          "isCorrect": true
+          "text": "Across the leaf equally even without light"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Light enables starch to accumulate in the exposed green tissue."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Root cap"
+          "text": "Stoma with guard cells",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Xylem vessel wall"
+          "text": "Root cap"
         },
         {
           "label": "C",
-          "text": "Flower ovule"
+          "text": "Xylem vessel wall"
         },
         {
           "label": "D",
-          "text": "Stoma with guard cells",
-          "isCorrect": true
+          "text": "Flower ovule"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Guard cells change the opening of the stomatal pore."
     },
     {
@@ -129,15 +129,15 @@
         },
         {
           "label": "C",
-          "text": "All plant cells absorb glucose directly from sunlight"
+          "text": "Light energy supports conversion of carbon dioxide and water into carbohydrates",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Light energy supports conversion of carbon dioxide and water into carbohydrates",
-          "isCorrect": true
+          "text": "All plant cells absorb glucose directly from sunlight"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Chlorophyll captures light energy and the plant produces carbohydrates."
     },
     {

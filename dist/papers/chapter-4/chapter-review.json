@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Two",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "One"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Three"
+        },
+        {
+          "label": "C",
+          "text": "Two",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Four"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "An oxygen molecule contains a double covalent bond."
     },
     {
@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "CH₃CH₂CH₃"
+          "text": "CH₂=CHCH₃",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "CH₂=CHCH₃",
-          "isCorrect": true
+          "text": "CH₃CH₂CH₃"
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "CH₄"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Propene has three carbon atoms and one C=C bond."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ethanol and ethanal"
+          "text": "Ethanol and propanol",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Ethanoic acid and ethanol"
+          "text": "Ethanol and ethanal"
         },
         {
           "label": "C",
-          "text": "Ethanol and propanol",
-          "isCorrect": true
+          "text": "Ethanoic acid and ethanol"
         },
         {
           "label": "D",
           "text": "Ethene and ethyne"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Successive alcohols retain the hydroxyl group and differ by CH₂."
     },
     {

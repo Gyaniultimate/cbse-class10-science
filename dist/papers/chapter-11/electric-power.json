@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "36 W",
-          "isCorrect": true
+          "text": "15 W"
         },
         {
           "label": "D",
-          "text": "15 W"
+          "text": "36 W",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "P = VI = 12 × 3."
     },
     {
@@ -73,15 +73,15 @@
         },
         {
           "label": "C",
-          "text": "1.44 A"
+          "text": "0.25 A",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "0.25 A",
-          "isCorrect": true
+          "text": "1.44 A"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "I = P/V = 60/240."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "3.6 × 10³ J"
+          "text": "3.6 × 10⁶ J",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "10³ J"
+          "text": "3.6 × 10³ J"
         },
         {
           "label": "C",
-          "text": "60 J"
+          "text": "10³ J"
         },
         {
           "label": "D",
-          "text": "3.6 × 10⁶ J",
-          "isCorrect": true
+          "text": "60 J"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "1 kW is 1000 J/s and 1 hour contains 3600 seconds."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The kettle consumes ten times more"
+          "text": "They consume the same energy",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "The lamp consumes ten times more"
+          "text": "The kettle consumes ten times more"
         },
         {
           "label": "C",
-          "text": "The kettle consumes six times more"
+          "text": "The lamp consumes ten times more"
         },
         {
           "label": "D",
-          "text": "They consume the same energy",
-          "isCorrect": true
+          "text": "The kettle consumes six times more"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Both use 0.10 kWh."
     },
     {

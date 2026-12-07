@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Effervescence with sodium hydrogencarbonate",
-          "isCorrect": true
+          "text": "A colourless appearance"
         },
         {
           "label": "C",
-          "text": "A colourless appearance"
+          "text": "Effervescence with sodium hydrogencarbonate",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Evaporation on standing"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Ethanoic acid liberates CO₂ from the bicarbonate."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Its freezing point is around 17 °C",
-          "isCorrect": true
+          "text": "It always reacts immediately with air"
         },
         {
           "label": "C",
-          "text": "It always reacts immediately with air"
+          "text": "Its freezing point is around 17 °C",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Its freezing point is below −100 °C"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Pure ethanoic acid can solidify when the temperature is below its melting point."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It always turns it red as strongly as dilute HCl"
+          "text": "It does not turn it red",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It does not turn it red",
-          "isCorrect": true
+          "text": "It always turns it red as strongly as dilute HCl"
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "It gives a stable universal pH reading without water"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Ordinary ethanol does not show the acidic litmus reaction of ethanoic acid."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Ethanoic acid and methane"
+          "text": "Ethanol and sodium ethanoate",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Ethanol and sodium ethanoate",
-          "isCorrect": true
+          "text": "Ethanoic acid and methane"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "Ethanol and carbon dioxide"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Alkaline hydrolysis yields the alcohol and the carboxylate salt."
     },
     {

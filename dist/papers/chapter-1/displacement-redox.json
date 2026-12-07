@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Iron sulfate"
+          "text": "Copper",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Copper",
-          "isCorrect": true
+          "text": "Iron sulfate"
         },
         {
           "label": "D",
           "text": "Sulfur"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Iron displaces copper ions from the solution and metallic copper deposits."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Na₂SO₄(aq) and KCl(aq)"
+          "text": "BaCl₂(aq) and Na₂SO₄(aq)",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "BaCl₂(aq) and Na₂SO₄(aq)",
-          "isCorrect": true
+          "text": "Na₂SO₄(aq) and KCl(aq)"
         },
         {
           "label": "D",
           "text": "NaCl(aq) and KNO₃(aq)"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Ba²⁺ combines with SO₄²⁻ to form an insoluble precipitate."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Cu"
+          "text": "H₂",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "H₂",
-          "isCorrect": true
+          "text": "Cu"
         },
         {
           "label": "D",
           "text": "H₂O"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Hydrogen gains oxygen to make water."
     },
     {
@@ -129,15 +129,15 @@
         },
         {
           "label": "C",
-          "text": "Insoluble particles settle when left undisturbed",
-          "isCorrect": true
+          "text": "The colour of the liquid becomes paler"
         },
         {
           "label": "D",
-          "text": "The colour of the liquid becomes paler"
+          "text": "Insoluble particles settle when left undisturbed",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "A precipitate is an insoluble solid dispersed initially in the liquid."
     },
     {

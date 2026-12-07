@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It absorbs much of the harmful ultraviolet radiation",
-          "isCorrect": true
+          "text": "It sharply increases the season's sunlight duration"
         },
         {
           "label": "B",
-          "text": "It sharply increases the season's sunlight duration"
+          "text": "It absorbs much of the harmful ultraviolet radiation",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "It removes every greenhouse gas in the troposphere"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Ozone shields organisms from part of the Sun's ultraviolet spectrum."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Chlorofluorocarbons",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Sodium bicarbonate"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Calcium carbonate"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Cellulose"
+        },
+        {
+          "label": "D",
+          "text": "Chlorofluorocarbons",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "CFCs can release reactive chlorine in the stratosphere."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Ozone is O₃ while ordinary oxygen is O₂",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Ozone is CO₂ while oxygen is O₂"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Both are single oxygen atoms"
+        },
+        {
+          "label": "D",
+          "text": "Ozone is O₃ while ordinary oxygen is O₂",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Each ozone molecule contains three oxygen atoms."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Increasing uncontrolled release of old CFC refrigerants"
+          "text": "Reducing release of long-lived ozone-depleting refrigerants",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Reducing release of long-lived ozone-depleting refrigerants",
-          "isCorrect": true
+          "text": "Increasing uncontrolled release of old CFC refrigerants"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "Rinsing clean glass containers in water"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Reducing emissions limits the compounds that supply destructive reactive halogens."
     },
     {

@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Metal foil"
+          "text": "Vegetable peels",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Vegetable peels",
-          "isCorrect": true
+          "text": "Metal foil"
         },
         {
           "label": "D",
           "text": "A PVC bottle"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Microorganisms can break down the organic matter in peels."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "It makes all waste disposable in drains"
+          "text": "It allows composting and reduces contamination of recyclable materials",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It changes plastic into biodegradable matter instantly"
+          "text": "It makes all waste disposable in drains"
         },
         {
           "label": "C",
-          "text": "It allows composting and reduces contamination of recyclable materials",
-          "isCorrect": true
+          "text": "It changes plastic into biodegradable matter instantly"
         },
         {
           "label": "D",
           "text": "It prevents decomposition even in a composter"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Segregation enables suitable treatment for each waste stream."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "Carrying an existing refillable bottle",
-          "isCorrect": true
+          "text": "Wrapping each new bottle in extra plastic"
         },
         {
           "label": "D",
-          "text": "Wrapping each new bottle in extra plastic"
+          "text": "Carrying an existing refillable bottle",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "Avoiding new single-use purchases reduces the waste produced."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "It reacts immediately with sunlight to become pure water"
+          "text": "It decomposes slowly and may fragment while persisting in the environment",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "It decomposes slowly and may fragment while persisting in the environment",
-          "isCorrect": true
+          "text": "It reacts immediately with sunlight to become pure water"
         },
         {
           "label": "D",
           "text": "It always becomes harmless after one rain"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Persistent plastic can build up and affect living organisms."
     },
     {

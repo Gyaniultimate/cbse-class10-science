@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "The sample is definitely HCl"
+          "text": "The sample is basic",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "The sample is basic",
-          "isCorrect": true
+          "text": "The sample is definitely HCl"
         },
         {
           "label": "D",
           "text": "The sample contains no ions"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Phenolphthalein is pink in sufficiently basic solutions."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "A dry strip of red litmus alone"
+          "text": "Universal indicator with its colour chart",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Universal indicator with its colour chart",
-          "isCorrect": true
+          "text": "A dry strip of red litmus alone"
         },
         {
           "label": "D",
           "text": "A magnet"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Universal indicator gives different colours across a range of pH values."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "It gives the same pH number as a meter"
+          "text": "Its smell is reduced in a basic medium",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Its vapour forms a blue precipitate"
+          "text": "It gives the same pH number as a meter"
         },
         {
           "label": "C",
-          "text": "It turns red litmus blue by itself"
+          "text": "Its vapour forms a blue precipitate"
         },
         {
           "label": "D",
-          "text": "Its smell is reduced in a basic medium",
-          "isCorrect": true
+          "text": "It turns red litmus blue by itself"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Some indicator odours change detectably in acids and bases."
     },
     {

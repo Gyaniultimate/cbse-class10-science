@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Water molecules with no organisms"
+          "text": "Large fish",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "All groups necessarily have the same concentration"
+          "text": "Water molecules with no organisms"
         },
         {
           "label": "D",
-          "text": "Large fish",
-          "isCorrect": true
+          "text": "All groups necessarily have the same concentration"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "A slowly eliminated contaminant can become more concentrated at successive trophic levels."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Rapid breakdown to harmless products at each step"
+          "text": "Persistence and slow elimination by organisms",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Easy and complete removal from tissues"
+          "text": "Rapid breakdown to harmless products at each step"
         },
         {
           "label": "C",
-          "text": "Inability of any organism to absorb it"
+          "text": "Easy and complete removal from tissues"
         },
         {
           "label": "D",
-          "text": "Persistence and slow elimination by organisms",
-          "isCorrect": true
+          "text": "Inability of any organism to absorb it"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Accumulation depends on uptake that exceeds breakdown or elimination."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Neutralisation"
+          "text": "Bioaccumulation",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Evaporation"
+          "text": "Neutralisation"
         },
         {
           "label": "C",
-          "text": "Photosynthesis"
+          "text": "Evaporation"
         },
         {
           "label": "D",
-          "text": "Bioaccumulation",
-          "isCorrect": true
+          "text": "Photosynthesis"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Bioaccumulation occurs within an organism; biomagnification compares trophic levels."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "Birds have higher body temperatures than fish"
+          "text": "Tissue concentrations rise from algae to small fish to fish-eating birds",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Tissue concentrations rise from algae to small fish to fish-eating birds",
-          "isCorrect": true
+          "text": "Birds have higher body temperatures than fish"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Comparing tissue concentration across connected feeding levels tests the pattern."
     },
     {

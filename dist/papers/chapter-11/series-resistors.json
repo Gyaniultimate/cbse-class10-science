@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "18 V"
+          "text": "12 V",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "9 V"
+          "text": "18 V"
         },
         {
           "label": "D",
-          "text": "12 V",
-          "isCorrect": true
+          "text": "9 V"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "The current is 18/9 = 2 A, and the drop is 2 × 6 = 12 V."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "12 Ω"
+          "text": "8 Ω",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "4 Ω"
+          "text": "12 Ω"
         },
         {
           "label": "C",
-          "text": "2 Ω"
+          "text": "4 Ω"
         },
         {
           "label": "D",
-          "text": "8 Ω",
-          "isCorrect": true
+          "text": "2 Ω"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The series total is 6/0.5 = 12 Ω, leaving 8 Ω."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Current stays fixed and resistance falls"
+          "text": "Equivalent resistance rises and current falls",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Current rises and equivalent resistance rises"
+          "text": "Current stays fixed and resistance falls"
         },
         {
           "label": "D",
-          "text": "Equivalent resistance rises and current falls",
-          "isCorrect": true
+          "text": "Current rises and equivalent resistance rises"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "At fixed applied voltage, a greater resistance draws less current."
     },
     {

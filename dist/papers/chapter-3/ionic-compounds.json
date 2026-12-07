@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "Four"
+          "text": "Two",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Two",
-          "isCorrect": true
+          "text": "Four"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "One Mg²⁺ balances two Cl⁻ ions."
     },
     {
@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Its ions can move in the melt",
-          "isCorrect": true
+          "text": "The melt contains new free electrons from a battery"
         },
         {
           "label": "B",
-          "text": "The melt contains new free electrons from a battery"
+          "text": "Its ions can move in the melt",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "Its chlorine becomes a gas before melting"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Fixed ions in the solid lattice cannot carry charge through the solid."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Al₂O₃",
-          "isCorrect": true
+          "text": "AlO"
         },
         {
           "label": "B",
-          "text": "AlO"
+          "text": "Al₂O₃",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "AlO₂"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Two aluminium ions and three oxide ions give total charges +6 and −6."
     },
     {

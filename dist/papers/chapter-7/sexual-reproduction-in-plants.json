@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Stigma and anther, respectively"
+          "text": "Ovule and ovary, respectively",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Ovary and ovule, respectively"
+          "text": "Stigma and anther, respectively"
         },
         {
           "label": "C",
-          "text": "Anther and filament, respectively"
+          "text": "Ovary and ovule, respectively"
         },
         {
           "label": "D",
-          "text": "Ovule and ovary, respectively",
-          "isCorrect": true
+          "text": "Anther and filament, respectively"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The ovule develops into the seed and the ovary matures into the fruit."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "Both describe growth of the ovary after fruit dispersal"
+          "text": "Pollination moves pollen to the stigma; fertilisation fuses gametes",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Pollination moves pollen to the stigma; fertilisation fuses gametes",
-          "isCorrect": true
+          "text": "Both describe growth of the ovary after fruit dispersal"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Pollen transfer precedes pollen tube growth and gamete fusion."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The anther where the pollen formed"
+          "text": "An ovule within the ovary",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "The lower surface of a leaf"
+          "text": "The anther where the pollen formed"
         },
         {
           "label": "C",
-          "text": "A root hair in the soil"
+          "text": "The lower surface of a leaf"
         },
         {
           "label": "D",
-          "text": "An ovule within the ovary",
-          "isCorrect": true
+          "text": "A root hair in the soil"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The tube carries male gametes towards the female gamete in an ovule."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "The conversion of petals into seeds"
+          "text": "Fusion of two gametes with half the usual chromosome number each",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "The loss of all chromosomes in the pollen tube"
+          "text": "The conversion of petals into seeds"
         },
         {
           "label": "D",
-          "text": "Fusion of two gametes with half the usual chromosome number each",
-          "isCorrect": true
+          "text": "The loss of all chromosomes in the pollen tube"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "The zygote receives one set of chromosomes from each gamete."
     },
     {

@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Chemical messengers released by one neuron",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Direct contact between the nuclei of neurons"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Contraction of the receiving axon"
+        },
+        {
+          "label": "D",
+          "text": "Chemical messengers released by one neuron",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Neurotransmitters cross the small synaptic gap."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Hypothalamus"
+          "text": "Cerebellum",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Cerebellum",
-          "isCorrect": true
+          "text": "Hypothalamus"
         },
         {
           "label": "D",
           "text": "Spinal sensory receptor"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "The cerebellum refines and coordinates movement and posture."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The ribs alone"
+          "text": "The vertebral column",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "The cerebellum"
+          "text": "The ribs alone"
         },
         {
           "label": "C",
-          "text": "The vertebral column",
-          "isCorrect": true
+          "text": "The cerebellum"
         },
         {
           "label": "D",
           "text": "The small intestine"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "The spinal cord runs inside the vertebral canal."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "A cell in the eye detects light"
+          "text": "A forearm muscle contracts on receiving a nerve signal",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "A forearm muscle contracts on receiving a nerve signal",
-          "isCorrect": true
+          "text": "A cell in the eye detects light"
         },
         {
           "label": "D",
           "text": "A receptor sends sensory information towards the spinal cord"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Motor output reaches an effector such as a muscle."
     },
     {

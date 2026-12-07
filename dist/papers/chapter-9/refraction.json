@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It is parallel and may be laterally shifted",
-          "isCorrect": true
+          "text": "It always lies on the incident line"
         },
         {
           "label": "B",
-          "text": "It always lies on the incident line"
+          "text": "It is parallel and may be laterally shifted",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "It diverges permanently at twice the angle of incidence"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Bending at the second face cancels the angular deviation."
     },
     {
@@ -65,12 +65,12 @@
       "options": [
         {
           "label": "A",
-          "text": "1.50",
-          "isCorrect": true
+          "text": "0.67"
         },
         {
           "label": "B",
-          "text": "0.67"
+          "text": "1.50",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -81,7 +81,7 @@
           "text": "6.00"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Absolute refractive index equals c/v."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "1.50",
-          "isCorrect": true
+          "text": "0.67"
         },
         {
           "label": "B",
-          "text": "0.67"
+          "text": "1.50",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "1.00"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Snell's law gives n₂/n₁ = sin i/sin r."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Speed changes while direction remains the same",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Direction changes while speed must stay the same"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Both direction and speed always remain unchanged"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Direction turns through 90°"
+        },
+        {
+          "label": "D",
+          "text": "Speed changes while direction remains the same",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Normal incidence gives zero angle on both sides."
     },
     {

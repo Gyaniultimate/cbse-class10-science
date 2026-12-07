@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Glucose is not split in the aerobic pathway"
+          "text": "Glucose is broken down more completely",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Glucose is broken down more completely",
-          "isCorrect": true
+          "text": "Glucose is not split in the aerobic pathway"
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "Anaerobic respiration always stops cells from functioning"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Complete oxidation produces carbon dioxide and water and releases more usable energy."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Ethanol and carbon dioxide",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Water and oxygen"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Starch and nitrogen"
+        },
+        {
+          "label": "D",
+          "text": "Ethanol and carbon dioxide",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Alcoholic fermentation in yeast releases CO₂."
     },
     {
@@ -65,12 +65,12 @@
       "options": [
         {
           "label": "A",
-          "text": "A thick dry wall and no blood supply"
+          "text": "A thin wall and a surrounding capillary network",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "A thin wall and a surrounding capillary network",
-          "isCorrect": true
+          "text": "A thick dry wall and no blood supply"
         },
         {
           "label": "C",
@@ -81,7 +81,7 @@
           "text": "A small area and high wall thickness"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Short diffusion distance and blood flow maintain efficient exchange."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It decreases"
+          "text": "It increases",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It increases",
-          "isCorrect": true
+          "text": "It decreases"
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "It becomes zero"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Increasing thoracic volume lowers the internal pressure and air enters."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Ethanol"
+          "text": "Lactic acid",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Lactic acid",
-          "isCorrect": true
+          "text": "Ethanol"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "Glycogen newly formed by fermentation"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Some glucose breakdown proceeds anaerobically in muscle."
     },
     {

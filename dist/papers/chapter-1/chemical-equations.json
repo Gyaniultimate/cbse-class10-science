@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "4, 2, 2"
+          "text": "4, 3, 2",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "4, 3, 2",
-          "isCorrect": true
+          "text": "4, 2, 2"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Both sides must contain four aluminium and six oxygen atoms."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "(aq)",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "(l)"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "(g)"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "(s)"
+        },
+        {
+          "label": "D",
+          "text": "(aq)",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "An aqueous solution is marked (aq). The label (l) denotes a liquid state."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Ca(OH)₂(s) + CO₂(g) → CaCO₃(aq) + H₂(g)"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "CaO(aq) + CO₂(g) → CaCO₃(aq) + H₂O(l)"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Ca(OH)₂(aq) + O₂(g) → CaCO₃(s) + H₂O(l)"
+        },
+        {
+          "label": "D",
+          "text": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Solid calcium carbonate gives the initial milky appearance."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Two CO molecules react with one O₂ molecule",
-          "isCorrect": true
+          "text": "Two oxygen atoms occur in each CO molecule"
         },
         {
           "label": "B",
-          "text": "Two oxygen atoms occur in each CO molecule"
+          "text": "Two CO molecules react with one O₂ molecule",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "One CO molecule yields two CO₂ molecules"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Coefficients count reacting molecules and subscripts describe each molecule."
     },
     {

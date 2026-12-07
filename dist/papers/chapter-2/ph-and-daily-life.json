@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "pH 6"
+          "text": "pH 3",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "pH 8"
+          "text": "pH 6"
         },
         {
           "label": "C",
-          "text": "pH 3",
-          "isCorrect": true
+          "text": "pH 8"
         },
         {
           "label": "D",
           "text": "pH 11"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Lower pH corresponds to more hydronium in comparable aqueous solutions."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "An appropriate dose of agricultural lime",
-          "isCorrect": true
+          "text": "A solution of sodium chloride only"
         },
         {
           "label": "D",
-          "text": "A solution of sodium chloride only"
+          "text": "An appropriate dose of agricultural lime",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "Lime can neutralise some of the soil acidity."
     },
     {
@@ -73,15 +73,15 @@
         },
         {
           "label": "C",
-          "text": "It neutralises some of the excess acid",
-          "isCorrect": true
+          "text": "It prevents penetration of oxygen into the stomach"
         },
         {
           "label": "D",
-          "text": "It prevents penetration of oxygen into the stomach"
+          "text": "It neutralises some of the excess acid",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "A suitable mild base reacts with acid and raises the pH."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Teeth absorb more oxygen"
+          "text": "Tooth enamel begins to dissolve faster",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Tooth enamel begins to dissolve faster",
-          "isCorrect": true
+          "text": "Teeth absorb more oxygen"
         },
         {
           "label": "D",
           "text": "Enamel turns into cellulose"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Acidic conditions favour enamel mineral loss."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "The pH falls to 3"
+          "text": "The pH falls to 8",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "The pH falls to 8",
-          "isCorrect": true
+          "text": "The pH falls to 3"
         },
         {
           "label": "D",
           "text": "The pH stays at 10"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "At standard classroom conditions, pH 8 is closer to 7 and remains basic."
     },
     {

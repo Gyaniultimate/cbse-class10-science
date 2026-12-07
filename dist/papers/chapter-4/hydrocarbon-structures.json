@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "CH₃CH₂CH₃"
+          "text": "CH₂=CHCH₃",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "CH₂=CHCH₃",
-          "isCorrect": true
+          "text": "CH₃CH₂CH₃"
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "CH₄"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Propene has three carbon atoms and one C=C bond."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "CH₃CH₂CH₂CH₃ and (CH₃)₃CH",
-          "isCorrect": true
+          "text": "C₂H₄ and C₂H₆"
         },
         {
           "label": "C",
-          "text": "C₂H₄ and C₂H₆"
+          "text": "CH₃CH₂CH₂CH₃ and (CH₃)₃CH",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "C₃H₈ and CH₃CH₂CH₃"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "The two butane structures share C₄H₁₀ but differ in connectivity."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "C₅H₁₂",
-          "isCorrect": true
+          "text": "C₅H₈"
         },
         {
           "label": "C",
-          "text": "C₅H₈"
+          "text": "C₅H₁₂",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "C₅H₅"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "An open-chain alkane fits CₙH₂ₙ₊₂."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Cyclohexane has a carbon ring and two fewer hydrogen atoms",
-          "isCorrect": true
+          "text": "Cyclohexane has six carbon–carbon double bonds"
         },
         {
           "label": "C",
-          "text": "Cyclohexane has six carbon–carbon double bonds"
+          "text": "Cyclohexane has a carbon ring and two fewer hydrogen atoms",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Cyclohexane contains oxygen"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Closing a ring replaces two terminal C–H bonds with one C–C bond."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Carbon forms strong bonds with other carbon atoms",
-          "isCorrect": true
+          "text": "Carbon cannot bond to hydrogen"
         },
         {
           "label": "C",
-          "text": "Carbon cannot bond to hydrogen"
+          "text": "Carbon forms strong bonds with other carbon atoms",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Carbon forms chains only of non-covalent ions"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Carbon can form stable chains, branches and rings by catenation."
     },
     {

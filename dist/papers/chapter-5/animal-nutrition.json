@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Breaking large fat droplets into smaller droplets",
-          "isCorrect": true
+          "text": "Converting saliva to acid"
         },
         {
           "label": "B",
-          "text": "Converting saliva to acid"
+          "text": "Breaking large fat droplets into smaller droplets",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "Moving food into the oesophagus"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Bile emulsifies fat, increasing the area available to lipase."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Salivary amylase",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Pepsin"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Lipase from the pancreas"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Trypsin"
+        },
+        {
+          "label": "D",
+          "text": "Salivary amylase",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Salivary amylase begins breaking down starch while food is chewed."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "They increase the available surface area",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "They stop all blood flow in the intestine"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "They secrete hydrochloric acid into the stomach"
+        },
+        {
+          "label": "C",
+          "text": "They increase the available surface area",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "They block digested molecules from leaving the gut"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Villi provide a large surface close to blood and lymph vessels."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It protects the lining from acid and digestive activity",
-          "isCorrect": true
+          "text": "It turns stomach contents strongly alkaline"
         },
         {
           "label": "B",
-          "text": "It turns stomach contents strongly alkaline"
+          "text": "It protects the lining from acid and digestive activity",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "It prevents muscles from mixing food"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Mucus forms a protective barrier on the stomach wall."
     },
     {

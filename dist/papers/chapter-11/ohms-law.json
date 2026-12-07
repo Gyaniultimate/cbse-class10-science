@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.9 A",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "0.1 A"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "0.3 A"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "1.35 A"
+        },
+        {
+          "label": "D",
+          "text": "0.9 A",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Tripling the voltage triples the current for an unchanged resistance."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Resistance",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Reciprocal of resistance"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Electrical power"
+        },
+        {
+          "label": "C",
+          "text": "Resistance",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Charge per second"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "The slope ΔV/ΔI is R."
     },
     {

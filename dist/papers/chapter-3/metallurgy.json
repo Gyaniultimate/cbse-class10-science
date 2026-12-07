@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Calcination with very limited air"
+          "text": "Roasting in excess air",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Roasting in excess air",
-          "isCorrect": true
+          "text": "Calcination with very limited air"
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "Magnetic separation alone"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Roasting oxidises the sulfide and can release sulfur dioxide."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Electrolysis",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Reduction with carbon under normal extraction conditions"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Dissolving the salt in cold water"
+        },
+        {
+          "label": "D",
+          "text": "Electrolysis",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Very reactive metals are extracted through electrolytic reduction."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Calcination",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Alloying"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Galvanisation"
+        },
+        {
+          "label": "D",
+          "text": "Calcination",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Carbonates are often converted to oxides by calcination."
     },
     {

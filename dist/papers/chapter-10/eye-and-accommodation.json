@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The eye lens becomes more curved and its focal length decreases",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The retina moves forward permanently"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "The pupil alone changes the refractive index"
+        },
+        {
+          "label": "C",
+          "text": "The eye lens becomes more curved and its focal length decreases",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The lens becomes flatter and its focal length decreases"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Accommodation raises optical power to focus light from a near object."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Iris",
-          "isCorrect": true
+          "text": "Optic nerve"
         },
         {
           "label": "C",
-          "text": "Optic nerve"
+          "text": "Iris",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Cornea alone"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "The iris controls the pupil aperture."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Retina",
-          "isCorrect": true
+          "text": "Cornea"
         },
         {
           "label": "C",
-          "text": "Cornea"
+          "text": "Retina",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Aqueous humour"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Photoreceptors in the retina respond to light."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "The optic nerve"
+          "text": "The front surface of the cornea",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "The front surface of the cornea",
-          "isCorrect": true
+          "text": "The optic nerve"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "The pupil opening alone"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The large refractive change at the air–cornea boundary bends incoming rays."
     },
     {

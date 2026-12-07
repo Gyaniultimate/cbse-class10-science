@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "A scar from a bicycle fall"
+          "text": "A difference in natural hair texture",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "A language learned at school"
+          "text": "A scar from a bicycle fall"
         },
         {
           "label": "C",
-          "text": "Muscle developed through exercise"
+          "text": "A language learned at school"
         },
         {
           "label": "D",
-          "text": "A difference in natural hair texture",
-          "isCorrect": true
+          "text": "Muscle developed through exercise"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Inherited differences result from genetic information passed through gametes."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Every beetle changes its genes at the same moment"
+          "text": "Some individuals already have a colour better suited to the new background",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "All predators become unable to see permanently"
+          "text": "Every beetle changes its genes at the same moment"
         },
         {
           "label": "C",
-          "text": "One variety was guaranteed to survive in every environment"
+          "text": "All predators become unable to see permanently"
         },
         {
           "label": "D",
-          "text": "Some individuals already have a colour better suited to the new background",
-          "isCorrect": true
+          "text": "One variety was guaranteed to survive in every environment"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Pre-existing heritable variation can help a population cope with environmental change."
     },
     {
@@ -73,15 +73,15 @@
         },
         {
           "label": "C",
-          "text": "Blood type depends exclusively on diet"
+          "text": "They receive different combinations of genes through their parents' gametes",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "They receive different combinations of genes through their parents' gametes",
-          "isCorrect": true
+          "text": "Blood type depends exclusively on diet"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Different gametes can carry different combinations of alleles."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Every generation always reproduces by exact cloning"
+          "text": "New differences can occur on top of differences inherited earlier",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "New variation is created only after traits cannot be inherited"
+          "text": "Every generation always reproduces by exact cloning"
         },
         {
           "label": "D",
-          "text": "New differences can occur on top of differences inherited earlier",
-          "isCorrect": true
+          "text": "New variation is created only after traits cannot be inherited"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Variation can accumulate when inherited differences persist and new ones arise."
     },
     {
@@ -129,15 +129,15 @@
         },
         {
           "label": "C",
-          "text": "B cannot improve survival in a new environment"
+          "text": "A is more common in that population at that time",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "A is more common in that population at that time",
-          "isCorrect": true
+          "text": "B cannot improve survival in a new environment"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Frequency alone does not establish genetic dominance or fitness."
     },
     {

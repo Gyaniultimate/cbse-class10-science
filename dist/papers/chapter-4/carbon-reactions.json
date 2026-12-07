@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Substitution",
-          "isCorrect": true
+          "text": "Addition"
         },
         {
           "label": "B",
-          "text": "Addition"
+          "text": "Substitution",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "Precipitation"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "A chlorine atom replaces one hydrogen atom on methane."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "C₂H₆ + 2O₂ → 2CO + 3H₂O"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "C₂H₆ + 3O₂ → 2CO₂ + 3H₂O"
+        },
+        {
+          "label": "C",
+          "text": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "C₂H₆ + O₂ → 2C + 3H₂O"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Four carbon atoms and twelve hydrogen atoms require fourteen oxygen atoms in the products."
     },
     {

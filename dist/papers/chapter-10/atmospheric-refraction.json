@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Its light bends through layers of air so the eye traces it back to a higher apparent position",
-          "isCorrect": true
+          "text": "Earth's gravity moves the star up in the sky over a second"
         },
         {
           "label": "B",
-          "text": "Earth's gravity moves the star up in the sky over a second"
+          "text": "Its light bends through layers of air so the eye traces it back to a higher apparent position",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "Scattering removes the star's red colour only"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Refraction through air of varying optical density modifies the ray path."
     },
     {
@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Their apparent disks average variations from several sightlines",
-          "isCorrect": true
+          "text": "Planets never send light through Earth's atmosphere"
         },
         {
           "label": "B",
-          "text": "Planets never send light through Earth's atmosphere"
+          "text": "Their apparent disks average variations from several sightlines",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "Planet surfaces produce only red light"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Stars are effectively point sources, while light from different parts of a planetary disk averages out fluctuations."
     },
     {
@@ -65,12 +65,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Variations in air refractive index focus different amounts of light towards the observer",
-          "isCorrect": true
+          "text": "The star repeatedly stops nuclear fusion for a second"
         },
         {
           "label": "B",
-          "text": "The star repeatedly stops nuclear fusion for a second"
+          "text": "Variations in air refractive index focus different amounts of light towards the observer",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -81,7 +81,7 @@
           "text": "Its diameter changes every time the observer blinks"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Turbulent air causes changes in ray paths and received intensity."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Atmospheric refraction bends its rays towards the observer",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Only reflected moonlight arrives at that moment"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "The Sun's actual orbit jumps upwards"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "The Earth's rotation briefly reverses"
+        },
+        {
+          "label": "D",
+          "text": "Atmospheric refraction bends its rays towards the observer",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "The apparent direction differs from the source's actual geometric direction."
     },
     {

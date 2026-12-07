@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Ethanol and ethanal"
+          "text": "Ethanol and propanol",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Ethanoic acid and ethanol"
+          "text": "Ethanol and ethanal"
         },
         {
           "label": "C",
-          "text": "Ethanol and propanol",
-          "isCorrect": true
+          "text": "Ethanoic acid and ethanol"
         },
         {
           "label": "D",
           "text": "Ethene and ethyne"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Successive alcohols retain the hydroxyl group and differ by CH₂."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "Propanal",
-          "isCorrect": true
+          "text": "Propanol"
         },
         {
           "label": "D",
-          "text": "Propanol"
+          "text": "Propanal",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The terminal aldehyde group uses the suffix -al."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "A terminal –COOH group"
+          "text": "A carbonyl carbon bonded to two carbon groups",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "A terminal –CHO group"
+          "text": "A terminal –COOH group"
         },
         {
           "label": "C",
-          "text": "A carbonyl carbon bonded to two carbon groups",
-          "isCorrect": true
+          "text": "A terminal –CHO group"
         },
         {
           "label": "D",
           "text": "A halogen directly attached to oxygen"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "The carbonyl group lies within the carbon skeleton of a ketone."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "Ethanol"
+          "text": "Chloroethane",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Chloroethane",
-          "isCorrect": true
+          "text": "Ethanol"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "The parent has two carbon atoms and one chloro substituent."
     },
     {
@@ -129,15 +129,15 @@
         },
         {
           "label": "C",
-          "text": "16 u"
+          "text": "14 u",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "14 u",
-          "isCorrect": true
+          "text": "16 u"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "One CH₂ unit contributes 12 + 2 × 1 = 14 u."
     },
     {

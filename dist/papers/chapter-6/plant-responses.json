@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Negative phototropism only"
+          "text": "Positive hydrotropism",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Positive phototropism"
+          "text": "Negative phototropism only"
         },
         {
           "label": "C",
-          "text": "Touch-induced leaf folding"
+          "text": "Positive phototropism"
         },
         {
           "label": "D",
-          "text": "Positive hydrotropism",
-          "isCorrect": true
+          "text": "Touch-induced leaf folding"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The directional growth is in response to water availability."
     },
     {
@@ -73,15 +73,15 @@
         },
         {
           "label": "C",
-          "text": "A motor nerve signal to skeletal muscle"
+          "text": "A change in water pressure in cells",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "A change in water pressure in cells",
-          "isCorrect": true
+          "text": "A motor nerve signal to skeletal muscle"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Rapid changes in cell turgor cause the movement."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Light"
+          "text": "Touch",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Temperature alone"
+          "text": "Light"
         },
         {
           "label": "C",
-          "text": "Oxygen concentration"
+          "text": "Temperature alone"
         },
         {
           "label": "D",
-          "text": "Touch",
-          "isCorrect": true
+          "text": "Oxygen concentration"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Directional growth in response to touch is thigmotropism."
     },
     {

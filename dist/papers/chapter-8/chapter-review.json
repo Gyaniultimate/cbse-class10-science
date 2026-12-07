@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "A scar from a bicycle fall"
+          "text": "A difference in natural hair texture",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "A language learned at school"
+          "text": "A scar from a bicycle fall"
         },
         {
           "label": "C",
-          "text": "Muscle developed through exercise"
+          "text": "A language learned at school"
         },
         {
           "label": "D",
-          "text": "A difference in natural hair texture",
-          "isCorrect": true
+          "text": "Muscle developed through exercise"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Inherited differences result from genetic information passed through gametes."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "All Tt and tall",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Half TT and half tt"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "All tt and short"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Three tall to one short"
+        },
+        {
+          "label": "D",
+          "text": "All Tt and tall",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "TT contributes T only and tt contributes t only."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Every beetle changes its genes at the same moment"
+          "text": "Some individuals already have a colour better suited to the new background",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "All predators become unable to see permanently"
+          "text": "Every beetle changes its genes at the same moment"
         },
         {
           "label": "C",
-          "text": "One variety was guaranteed to survive in every environment"
+          "text": "All predators become unable to see permanently"
         },
         {
           "label": "D",
-          "text": "Some individuals already have a colour better suited to the new background",
-          "isCorrect": true
+          "text": "One variety was guaranteed to survive in every environment"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Pre-existing heritable variation can help a population cope with environmental change."
     },
     {

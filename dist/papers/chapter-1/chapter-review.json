@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "4, 2, 2"
+          "text": "4, 3, 2",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "4, 3, 2",
-          "isCorrect": true
+          "text": "4, 2, 2"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Both sides must contain four aluminium and six oxygen atoms."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "The beaker becomes warm",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "The temperature falls steadily"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "The oxygen fraction of air increases"
+        },
+        {
+          "label": "D",
+          "text": "The beaker becomes warm",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Formation of calcium hydroxide releases heat."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Iron sulfate"
+          "text": "Copper",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Copper",
-          "isCorrect": true
+          "text": "Iron sulfate"
         },
         {
           "label": "D",
           "text": "Sulfur"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Iron displaces copper ions from the solution and metallic copper deposits."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "(aq)",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "(l)"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "(g)"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "(s)"
+        },
+        {
+          "label": "D",
+          "text": "(aq)",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "An aqueous solution is marked (aq). The label (l) denotes a liquid state."
     },
     {

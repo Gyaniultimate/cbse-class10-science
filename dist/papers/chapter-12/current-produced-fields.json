@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "It becomes stronger"
+          "text": "It becomes weaker",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It remains unchanged"
+          "text": "It becomes stronger"
         },
         {
           "label": "C",
-          "text": "It reverses direction at every radius"
+          "text": "It remains unchanged"
         },
         {
           "label": "D",
-          "text": "It becomes weaker",
-          "isCorrect": true
+          "text": "It reverses direction at every radius"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Field strength decreases with distance from the wire."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "South"
+          "text": "North",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Neither pole"
+          "text": "South"
         },
         {
           "label": "C",
-          "text": "Both poles simultaneously"
+          "text": "Neither pole"
         },
         {
           "label": "D",
-          "text": "North",
-          "isCorrect": true
+          "text": "Both poles simultaneously"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The right-hand rule gives field lines emerging towards the observer on that side."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Just beside one pole of a small bar magnet"
+          "text": "Near the centre inside a long solenoid",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "At different radii around a single straight wire"
+          "text": "Just beside one pole of a small bar magnet"
         },
         {
           "label": "C",
-          "text": "Right outside the end turn of a short coil"
+          "text": "At different radii around a single straight wire"
         },
         {
           "label": "D",
-          "text": "Near the centre inside a long solenoid",
-          "isCorrect": true
+          "text": "Right outside the end turn of a short coil"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Near the middle of a long solenoid, field lines run approximately parallel and evenly spaced."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Larger current through its turns",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Smaller current through its turns"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Removing most turns at the same current"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Opening the circuit for a longer time"
+        },
+        {
+          "label": "D",
+          "text": "Larger current through its turns",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Fields from the turns reinforce each other, and greater current strengthens their contributions."
     },
     {

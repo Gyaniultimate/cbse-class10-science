@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Red"
+          "text": "Violet",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Yellow"
+          "text": "Red"
         },
         {
           "label": "C",
-          "text": "Orange"
+          "text": "Yellow"
         },
         {
           "label": "D",
-          "text": "Violet",
-          "isCorrect": true
+          "text": "Orange"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Typical glass has a larger refractive index for violet than for red light."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Reflection from the droplet surface only"
+          "text": "Refraction and dispersion on entry, internal reflection, then refraction on exit",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Dispersion only when the droplet evaporates"
+          "text": "Reflection from the droplet surface only"
         },
         {
           "label": "D",
-          "text": "Refraction and dispersion on entry, internal reflection, then refraction on exit",
-          "isCorrect": true
+          "text": "Dispersion only when the droplet evaporates"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "A primary rainbow uses one internal reflection together with refraction at entry and exit."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Its emergent ray must be parallel to the incident ray for all inclinations"
+          "text": "Its nonparallel faces give a net angular deviation",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "It separates light because its glass is always opaque"
+          "text": "Its emergent ray must be parallel to the incident ray for all inclinations"
         },
         {
           "label": "D",
-          "text": "Its nonparallel faces give a net angular deviation",
-          "isCorrect": true
+          "text": "It separates light because its glass is always opaque"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "The second face is at a different angle, so the first refraction is not cancelled."
     },
     {

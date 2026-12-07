@@ -1,5 +1,6 @@
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { strict as assert } from 'node:assert';
+import { createHash } from 'node:crypto';
 
 const root = new URL('./dist/', import.meta.url);
 const source = new URL('./content/', import.meta.url);
@@ -13,7 +14,7 @@ async function save(path, data) {
   await writeFile(file, JSON.stringify(data, null, 2) + '\n');
 }
 
-function question(line, index, seed) {
+function question(line, index) {
   const [kind, text, answer, ...rest] = line.split('|').map(part => part.trim());
   assert(text && answer && !prompts.has(text), `Missing or duplicate prompt: ${line}`);
   prompts.add(text);
@@ -23,7 +24,7 @@ function question(line, index, seed) {
     assert.equal(rest.length, 4, line);
     const [wrong1, wrong2, wrong3, explanation] = rest;
     const values = [wrong1, wrong2, wrong3];
-    const position = (Math.imul(seed + index * 17, 2654435761) >>> 28) % 4;
+    const position = createHash('sha256').update(text).digest()[0] % labels.length;
     values.splice(position, 0, answer);
     assert(values.every(Boolean) && new Set(values).size === 4 && explanation, line);
     const options = values.map((text, idx) => ({
@@ -92,7 +93,7 @@ for (const file of files) {
     }
     const kind = types[line[0]];
     assert(kind && latest && line[1] === '|', line);
-    topicQuestions.push(question(kind + line.slice(1), topicQuestions.length, chapters.at(-1).number * 29 + chapters.at(-1).topics.length * 7));
+    topicQuestions.push(question(kind + line.slice(1), topicQuestions.length));
   }
   finishTopic();
 }

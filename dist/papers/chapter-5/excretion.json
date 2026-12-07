@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "All excess water"
+          "text": "Glucose",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "All excess salts"
+          "text": "All excess water"
         },
         {
           "label": "D",
-          "text": "Glucose",
-          "isCorrect": true
+          "text": "All excess salts"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Selective reabsorption returns useful molecules to the blood."
     },
     {
@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Kidney → ureter → urinary bladder → urethra",
-          "isCorrect": true
+          "text": "Kidney → urethra → ureter → urinary bladder"
         },
         {
           "label": "B",
-          "text": "Kidney → urethra → ureter → urinary bladder"
+          "text": "Kidney → ureter → urinary bladder → urethra",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "Kidney → artery → urinary bladder → ureter"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Urine is made by kidneys, transported by ureters and released through the urethra."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Reabsorb more water from the filtrate",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Filter out all blood proteins"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Release more dilute urine"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Stop removing nitrogenous wastes completely"
+        },
+        {
+          "label": "D",
+          "text": "Reabsorb more water from the filtrate",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Greater water reabsorption produces a smaller volume of more concentrated urine."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Selective permeability and a concentration difference",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Active transport by dialysis fluid cells"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "A chemical bond between membrane and blood cells"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "An impermeable membrane with high pressure"
+        },
+        {
+          "label": "D",
+          "text": "Selective permeability and a concentration difference",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Small waste molecules diffuse through the membrane and larger components remain behind."
     },
     {

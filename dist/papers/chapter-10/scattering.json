@@ -9,12 +9,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Clean air emits light by itself"
+          "text": "Dust scatters some light sideways into the observer's eye",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Dust scatters some light sideways into the observer's eye",
-          "isCorrect": true
+          "text": "Clean air emits light by itself"
         },
         {
           "label": "C",
@@ -25,7 +25,7 @@
           "text": "All wavelengths speed up without changing direction"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The Tyndall effect makes a beam's path visible in a dispersion."
     },
     {
@@ -37,12 +37,12 @@
       "options": [
         {
           "label": "A",
-          "text": "The atmosphere emits blue light by burning oxygen"
+          "text": "Shorter visible wavelengths are scattered more strongly by air molecules",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Shorter visible wavelengths are scattered more strongly by air molecules",
-          "isCorrect": true
+          "text": "The atmosphere emits blue light by burning oxygen"
         },
         {
           "label": "C",
@@ -53,7 +53,7 @@
           "text": "Air contains blue dye throughout its depth"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "More blue light is redirected from the solar beam into the viewer's line of sight."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Red is scattered less by fine atmospheric particles than shorter visible wavelengths",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Red is most strongly scattered by tiny air molecules"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Red refracts only in warm air"
+        },
+        {
+          "label": "D",
+          "text": "Red is scattered less by fine atmospheric particles than shorter visible wavelengths",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Its longer wavelength can make red light less susceptible to scattering along the path."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Pure distilled water under the same lighting"
+          "text": "A dilute milk-water mixture",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "A dilute milk-water mixture",
-          "isCorrect": true
+          "text": "Pure distilled water under the same lighting"
         },
         {
           "label": "D",
           "text": "A uniformly transparent glass block viewed away from edges"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Colloidal particles scatter a visible fraction of the light."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Lunar soil absorbs all sunlight before it reaches the observer"
+          "text": "There is too little atmosphere to scatter appreciable sunlight into the line of sight",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "There is too little atmosphere to scatter appreciable sunlight into the line of sight",
-          "isCorrect": true
+          "text": "Lunar soil absorbs all sunlight before it reaches the observer"
         },
         {
           "label": "D",
           "text": "All sunlight bends around the Moon and misses its surface"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Without a substantial atmosphere, there is little diffuse sky light."
     },
     {

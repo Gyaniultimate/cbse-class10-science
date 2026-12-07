@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Dissolved sugar does not furnish appreciable mobile ions",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Dissolved sugar removes all water molecules"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "HCl conducts through free electrons moving in the liquid"
+        },
+        {
+          "label": "D",
+          "text": "Dissolved sugar does not furnish appreciable mobile ions",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "In these aqueous liquids, mobile ions carry the current."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "OH⁻",
-          "isCorrect": true
+          "text": "H₃O⁺"
         },
         {
           "label": "C",
-          "text": "H₃O⁺"
+          "text": "OH⁻",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "H₂ gas"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Dissolved NaOH yields hydroxide ions."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "The mixture releases heat, and the larger amount of water helps absorb it",
-          "isCorrect": true
+          "text": "Water would prevent the acid from dissolving"
         },
         {
           "label": "C",
-          "text": "Water would prevent the acid from dissolving"
+          "text": "The mixture releases heat, and the larger amount of water helps absorb it",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The acid becomes a gas on contact with water"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Controlled addition helps limit local overheating and splashing."
     },
     {

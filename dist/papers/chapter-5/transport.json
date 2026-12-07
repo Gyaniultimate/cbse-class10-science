@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Right atrium → vena cava → lungs → aorta"
+          "text": "Right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium",
-          "isCorrect": true
+          "text": "Right atrium → vena cava → lungs → aorta"
         },
         {
           "label": "D",
           "text": "Left atrium → pulmonary veins → lungs → right ventricle"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "The right ventricle pumps to the lungs and oxygenated blood returns to the left atrium."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "It pumps blood through a longer systemic circuit at higher pressure",
-          "isCorrect": true
+          "text": "It has no outlet valve"
         },
         {
           "label": "D",
-          "text": "It has no outlet valve"
+          "text": "It pumps blood through a longer systemic circuit at higher pressure",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The systemic circuit carries blood around the body."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Epidermis"
+          "text": "Phloem",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Phloem",
-          "isCorrect": true
+          "text": "Epidermis"
         },
         {
           "label": "D",
           "text": "Guard cells"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Phloem translocates soluble products of photosynthesis to tissues that use or store them."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "Vigorous evaporation from roots into soil"
+          "text": "Transpiration pull",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Transpiration pull",
-          "isCorrect": true
+          "text": "Vigorous evaporation from roots into soil"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Water loss from leaves creates tension in the continuous water column."
     },
     {

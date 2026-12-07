@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Low density and good thermal conductivity",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "High density and poor thermal conductivity"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Low melting point and electrical insulation"
+        },
+        {
+          "label": "D",
+          "text": "Low density and good thermal conductivity",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Aluminium transfers heat to the food and is relatively light."
     },
     {
@@ -73,15 +73,15 @@
         },
         {
           "label": "C",
-          "text": "Four"
+          "text": "Two",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Two",
-          "isCorrect": true
+          "text": "Four"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "One Mg²⁺ balances two Cl⁻ ions."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Sodium chloride, formed by electrolysis"
+          "text": "Basic copper carbonate, formed by weathering in moist air",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Basic copper carbonate, formed by weathering in moist air",
-          "isCorrect": true
+          "text": "Sodium chloride, formed by electrolysis"
         },
         {
           "label": "D",
           "text": "Copper sulfide, formed by boiling in pure water"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Copper reacts with components of moist air including carbon dioxide."
     },
     {

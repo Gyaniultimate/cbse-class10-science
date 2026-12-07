@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "XY",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "YY"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "XO"
+        },
+        {
+          "label": "D",
+          "text": "XY",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "The zygote receives one sex chromosome from each gamete."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "In every animal the mother alone determines offspring sex"
+          "text": "Incubation temperature influences sex in some reptiles",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Incubation temperature influences sex in some reptiles",
-          "isCorrect": true
+          "text": "In every animal the mother alone determines offspring sex"
         },
         {
           "label": "D",
           "text": "Plant roots always determine human sex"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Some species use an environmental cue during development."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Twenty-three"
+          "text": "One",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "One",
-          "isCorrect": true
+          "text": "Twenty-three"
         },
         {
           "label": "D",
           "text": "Zero"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "A normal gamete has one sex chromosome in its haploid set."
     },
     {

@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Insulin",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Adrenaline"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Thyroxine directly"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Testosterone"
+        },
+        {
+          "label": "D",
+          "text": "Insulin",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Insulin promotes glucose uptake and storage."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Hormones can travel in blood to distant targets",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Hormones act only where two neurons touch"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Hormones are always faster than electrical signalling"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Hormones have no specific target cells"
+        },
+        {
+          "label": "D",
+          "text": "Hormones can travel in blood to distant targets",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Endocrine glands release chemicals into the bloodstream."
     },
     {

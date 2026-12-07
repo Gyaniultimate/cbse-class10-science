@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Sodium chloride, formed by electrolysis"
+          "text": "Basic copper carbonate, formed by weathering in moist air",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Basic copper carbonate, formed by weathering in moist air",
-          "isCorrect": true
+          "text": "Sodium chloride, formed by electrolysis"
         },
         {
           "label": "D",
           "text": "Copper sulfide, formed by boiling in pure water"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Copper reacts with components of moist air including carbon dioxide."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Zinc absorbs all water in the building"
+          "text": "Zinc is more readily oxidised than iron",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Zinc is more readily oxidised than iron",
-          "isCorrect": true
+          "text": "Zinc absorbs all water in the building"
         },
         {
           "label": "D",
           "text": "Zinc is less reactive and rusts the iron first"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Zinc can offer sacrificial protection where both metals are in electrical contact."
     },
     {

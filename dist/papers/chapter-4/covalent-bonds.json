@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Two",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "One"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Three"
+        },
+        {
+          "label": "C",
+          "text": "Two",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Four"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "An oxygen molecule contains a double covalent bond."
     },
     {
@@ -65,12 +65,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Graphite has electrons able to move along its layers",
-          "isCorrect": true
+          "text": "Graphite has more protons per carbon atom"
         },
         {
           "label": "B",
-          "text": "Graphite has more protons per carbon atom"
+          "text": "Graphite has electrons able to move along its layers",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -81,7 +81,7 @@
           "text": "Diamond consists of loosely joined molecules"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Diamond's valence electrons largely participate in the covalent network."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Two single bonds",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "One double bond"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "One triple bond"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Four single bonds"
+        },
+        {
+          "label": "D",
+          "text": "Two single bonds",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Oxygen shares one pair of electrons with each hydrogen."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Relatively weak attractions between separate molecules",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The covalent bonds inside molecules must be broken to boil them"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Their molecules are always ionic"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Every covalent compound is a continuous solid network"
+        },
+        {
+          "label": "D",
+          "text": "Relatively weak attractions between separate molecules",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Boiling small molecular substances mainly overcomes intermolecular attractions."
     },
     {

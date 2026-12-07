@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Low density and good thermal conductivity",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "High density and poor thermal conductivity"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Low melting point and electrical insulation"
+        },
+        {
+          "label": "D",
+          "text": "Low density and good thermal conductivity",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Aluminium transfers heat to the food and is relatively light."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It is a liquid at room temperature"
+          "text": "It conducts electricity",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It conducts electricity",
-          "isCorrect": true
+          "text": "It is a liquid at room temperature"
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "It forms thin metal sheets"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Graphite has electrons that can move within its layers."
     },
     {

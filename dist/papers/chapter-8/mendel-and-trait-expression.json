@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "All Tt and tall",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Half TT and half tt"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "All tt and short"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Three tall to one short"
+        },
+        {
+          "label": "D",
+          "text": "All Tt and tall",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "TT contributes T only and tt contributes t only."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It replaces sunlight as a source of energy"
+          "text": "It can affect an enzyme involved in making a growth-related substance",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It can affect an enzyme involved in making a growth-related substance",
-          "isCorrect": true
+          "text": "It replaces sunlight as a source of energy"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "It prevents any DNA from being copied"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Genes can alter protein function, which can influence observable traits."
     },
     {

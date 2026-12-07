@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "A dry cell in a closed circuit",
-          "isCorrect": true
+          "text": "A mains transformer secondary on AC"
         },
         {
           "label": "D",
-          "text": "A mains transformer secondary on AC"
+          "text": "A dry cell in a closed circuit",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The dry cell's terminal polarity stays fixed during ordinary use."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "0.010 s"
+          "text": "0.020 s",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "0.050 s"
+          "text": "0.010 s"
         },
         {
           "label": "C",
-          "text": "0.020 s",
-          "isCorrect": true
+          "text": "0.050 s"
         },
         {
           "label": "D",
           "text": "50 s"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "One cycle takes 1/50 of a second."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "50"
+          "text": "100",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "100",
-          "isCorrect": true
+          "text": "50"
         },
         {
           "label": "D",
           "text": "200"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "There are two direction reversals in each complete cycle."
     },
     {
@@ -129,15 +129,15 @@
         },
         {
           "label": "C",
-          "text": "It crosses zero and repeatedly reverses sign",
-          "isCorrect": true
+          "text": "It is unchanged by time or circuit conditions"
         },
         {
           "label": "D",
-          "text": "It is unchanged by time or circuit conditions"
+          "text": "It crosses zero and repeatedly reverses sign",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The defining feature is periodic reversal of current direction."
     },
     {

@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "200 J",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "50 J"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "20 J"
+        },
+        {
+          "label": "D",
+          "text": "200 J",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "H = I²Rt = 4 × 5 × 10."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "Joule heating melts its thin low-melting-point element",
-          "isCorrect": true
+          "text": "A chemical reaction in the battery opens the mains circuit"
         },
         {
           "label": "D",
-          "text": "A chemical reaction in the battery opens the mains circuit"
+          "text": "Joule heating melts its thin low-melting-point element",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "Melting creates a gap and disconnects the protected circuit."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "It softens below room temperature"
+          "text": "It resists oxidation at operating temperature",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "It resists oxidation at operating temperature",
-          "isCorrect": true
+          "text": "It softens below room temperature"
         },
         {
           "label": "D",
           "text": "It undergoes vigorous corrosion on heating"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "A stable heating element must retain its integrity at its operating temperature."
     },
     {

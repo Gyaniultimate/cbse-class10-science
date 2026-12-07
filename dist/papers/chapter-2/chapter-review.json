@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Oxygen"
+          "text": "Hydrogen",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Chlorine"
+          "text": "Oxygen"
         },
         {
           "label": "D",
-          "text": "Hydrogen",
-          "isCorrect": true
+          "text": "Chlorine"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Zinc displaces hydrogen from dilute HCl."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "pH 6"
+          "text": "pH 3",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "pH 8"
+          "text": "pH 6"
         },
         {
           "label": "C",
-          "text": "pH 3",
-          "isCorrect": true
+          "text": "pH 8"
         },
         {
           "label": "D",
           "text": "pH 11"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Lower pH corresponds to more hydronium in comparable aqueous solutions."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Na₂SO₄ and NaCl"
+          "text": "Na₂SO₄ and K₂SO₄",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "CaCl₂ and CaCO₃"
+          "text": "Na₂SO₄ and NaCl"
         },
         {
           "label": "C",
-          "text": "KNO₃ and KCl"
+          "text": "CaCl₂ and CaCO₃"
         },
         {
           "label": "D",
-          "text": "Na₂SO₄ and K₂SO₄",
-          "isCorrect": true
+          "text": "KNO₃ and KCl"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "A salt family can be grouped by a common positive or negative ion."
     },
     {

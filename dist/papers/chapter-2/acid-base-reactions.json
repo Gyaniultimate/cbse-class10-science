@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Oxygen"
+          "text": "Hydrogen",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Chlorine"
+          "text": "Oxygen"
         },
         {
           "label": "D",
-          "text": "Hydrogen",
-          "isCorrect": true
+          "text": "Chlorine"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Zinc displaces hydrogen from dilute HCl."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Na₂SO₄ and 2H₂O",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "NaHSO₄ and H₂"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Na₂SO₄ and O₂"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "NaCl and 2H₂O"
+        },
+        {
+          "label": "D",
+          "text": "Na₂SO₄ and 2H₂O",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Two hydroxide ions react with the two acidic hydrogens to form water."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Copper(II) oxide",
-          "isCorrect": true
+          "text": "Carbon dioxide"
         },
         {
           "label": "B",
-          "text": "Carbon dioxide"
+          "text": "Copper(II) oxide",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "Magnesium oxide"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "CuO is a basic oxide that gives a copper salt and water."
     },
     {

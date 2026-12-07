@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "It continues approximately undeviated",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "It always passes through the near focus afterwards"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "It emerges parallel to the axis regardless of its entry direction"
+        },
+        {
+          "label": "D",
+          "text": "It continues approximately undeviated",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "The optical centre is used for the straight-through ray in the thin lens approximation."
     },
     {
@@ -65,12 +65,12 @@
       "options": [
         {
           "label": "A",
-          "text": "It converges through the focus on the far side"
+          "text": "It diverges as if from the principal focus on the incident side",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It diverges as if from the principal focus on the incident side",
-          "isCorrect": true
+          "text": "It converges through the focus on the far side"
         },
         {
           "label": "C",
@@ -81,7 +81,7 @@
           "text": "It travels through the optical centre regardless of its height"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Extending the outgoing ray back locates the near virtual focus."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "A convex lens with the object within its focal length",
-          "isCorrect": true
+          "text": "A concave lens with the object exactly at F"
         },
         {
           "label": "D",
-          "text": "A concave lens with the object exactly at F"
+          "text": "A convex lens with the object within its focal length",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "The convex lens then forms an upright enlarged virtual image."
     },
     {

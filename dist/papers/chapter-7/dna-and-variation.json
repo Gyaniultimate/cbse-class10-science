@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "DNA carries instructions needed to build and maintain the new cell",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The copy replaces all cytoplasm in the parent"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "DNA copying makes the new individual the same age"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "A DNA copy permanently prevents all variation"
+        },
+        {
+          "label": "D",
+          "text": "DNA carries instructions needed to build and maintain the new cell",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "DNA preserves inherited biological information across generations."
     },
     {
@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "DNA copying is highly accurate but occasional differences arise",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Asexual reproduction always mixes genes from two parents"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "All offspring inherit half a chromosome"
+        },
+        {
+          "label": "C",
+          "text": "DNA copying is highly accurate but occasional differences arise",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Differences require an external food source to change all genes"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Small copying variations can occur even without combining two gametes."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "It improves the chance that some individuals survive the environmental change",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "It ensures every member survives equally"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "It stops environmental change from happening"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "It means the surviving plants could not reproduce previously"
+        },
+        {
+          "label": "D",
+          "text": "It improves the chance that some individuals survive the environmental change",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "A varied population may include individuals suited to new conditions."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "They could disrupt essential instructions and reduce survival",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "They would guarantee beneficial traits"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "They would remove the need for cell machinery"
+        },
+        {
+          "label": "C",
+          "text": "They could disrupt essential instructions and reduce survival",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "They would always produce exact parental copies"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Large changes may disrupt the functions specified by DNA."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Cellular components must be distributed as the cell divides",
-          "isCorrect": true
+          "text": "All water must evaporate from the cell"
         },
         {
           "label": "C",
-          "text": "All water must evaporate from the cell"
+          "text": "Cellular components must be distributed as the cell divides",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The cell must stop making proteins permanently"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "The daughter cells need both DNA and cytoplasmic machinery."
     },
     {

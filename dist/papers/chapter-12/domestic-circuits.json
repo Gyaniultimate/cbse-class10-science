@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "The live wire is always at earth potential"
+          "text": "Opening the live connection isolates the downstream circuit from the live supply",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Opening the live connection isolates the downstream circuit from the live supply",
-          "isCorrect": true
+          "text": "The live wire is always at earth potential"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Disconnecting only neutral may leave a load connected to live voltage."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "The appliance receives exactly zero current and the supply experiences no fault"
+          "text": "A low-resistance path permits a very large current",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Only the earth wire becomes a power source"
+          "text": "The appliance receives exactly zero current and the supply experiences no fault"
         },
         {
           "label": "D",
-          "text": "A low-resistance path permits a very large current",
-          "isCorrect": true
+          "text": "Only the earth wire becomes a power source"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "High current can overheat wiring until protection disconnects it."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "A lamp is turned off using its switch"
+          "text": "Several high-power loads share a circuit and draw too much total current",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "An earth wire is connected on a metal case"
+          "text": "A lamp is turned off using its switch"
         },
         {
           "label": "D",
-          "text": "Several high-power loads share a circuit and draw too much total current",
-          "isCorrect": true
+          "text": "An earth wire is connected on a metal case"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Currents of parallel loads add in the supply conductors."
     },
     {

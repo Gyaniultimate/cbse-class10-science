@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Algae and dissolved oxygen",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Water and sediment"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Fish and aquatic plants"
+        },
+        {
+          "label": "D",
+          "text": "Algae and dissolved oxygen",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Algae are living and dissolved oxygen is a nonliving environmental factor."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Dead matter accumulates and nutrient recycling slows",
-          "isCorrect": true
+          "text": "Producers receive infinitely many mineral nutrients"
         },
         {
           "label": "C",
-          "text": "Producers receive infinitely many mineral nutrients"
+          "text": "Dead matter accumulates and nutrient recycling slows",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The food web no longer depends on living organisms"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Decomposers break down dead material and return nutrients."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "A photosynthesising alga",
-          "isCorrect": true
+          "text": "A fish eating small animals"
         },
         {
           "label": "C",
-          "text": "A fish eating small animals"
+          "text": "A photosynthesising alga",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "A fungus breaking down dead leaves"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "The producer uses light to make organic food."
     },
     {

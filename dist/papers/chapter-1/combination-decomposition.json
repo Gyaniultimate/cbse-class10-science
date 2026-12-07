@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "The beaker becomes warm",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "The temperature falls steadily"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "The oxygen fraction of air increases"
+        },
+        {
+          "label": "D",
+          "text": "The beaker becomes warm",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Formation of calcium hydroxide releases heat."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Electrolytic decomposition",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Photochemical combination"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Double displacement"
+        },
+        {
+          "label": "D",
+          "text": "Electrolytic decomposition",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "An electric current supplies energy to decompose the compound."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Formation of metallic silver",
-          "isCorrect": true
+          "text": "Condensation of water"
         },
         {
           "label": "C",
-          "text": "Condensation of water"
+          "text": "Formation of metallic silver",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Absorption of oxygen by bromine"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Light decomposes AgBr and the fine silver particles darken it."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Combination and heat release"
+          "text": "Decomposition and heat input",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Decomposition and heat input",
-          "isCorrect": true
+          "text": "Combination and heat release"
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "Precipitation and electricity input"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "Heating limestone splits one compound into two products."
     },
     {

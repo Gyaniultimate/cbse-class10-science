@@ -17,15 +17,15 @@
         },
         {
           "label": "C",
-          "text": "A diverging lens reduces the convergence of light entering the eye",
-          "isCorrect": true
+          "text": "A plane glass sheet supplies strong positive power"
         },
         {
           "label": "D",
-          "text": "A plane glass sheet supplies strong positive power"
+          "text": "A diverging lens reduces the convergence of light entering the eye",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "In myopia, distant objects tend to focus in front of the retina."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "Hypermetropia",
-          "isCorrect": true
+          "text": "A normal far point change with no near vision effect"
         },
         {
           "label": "D",
-          "text": "A normal far point change with no near vision effect"
+          "text": "Hypermetropia",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "A hypermetropic eye needs additional convergence for nearby objects."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "−0.5 D"
+          "text": "−2.0 D",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "−2.0 D",
-          "isCorrect": true
+          "text": "−0.5 D"
         },
         {
           "label": "D",
           "text": "+0.5 D"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "The lens makes distant rays appear to originate 0.50 m in front, so f = −0.50 m."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "A sudden increase in transparency of the cornea"
+          "text": "Reduced flexibility of the lens and weaker accommodation",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Loss of all colour vision"
+          "text": "A sudden increase in transparency of the cornea"
         },
         {
           "label": "C",
-          "text": "Reduced flexibility of the lens and weaker accommodation",
-          "isCorrect": true
+          "text": "Loss of all colour vision"
         },
         {
           "label": "D",
           "text": "The retina becoming a second lens"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "The eye's ability to focus on nearby objects declines with age."
     },
     {
@@ -129,15 +129,15 @@
         },
         {
           "label": "C",
-          "text": "A converging spectacle lens",
-          "isCorrect": true
+          "text": "A mirror near the object"
         },
         {
           "label": "D",
-          "text": "A mirror near the object"
+          "text": "A converging spectacle lens",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "Additional convergence moves the focus forward."
     },
     {

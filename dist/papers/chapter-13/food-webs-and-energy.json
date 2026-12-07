@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Second"
+          "text": "Third",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Third",
-          "isCorrect": true
+          "text": "Second"
         },
         {
           "label": "D",
           "text": "Fourth"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Grass is level 1, the herbivore is level 2 and the frog is level 3."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "10 J"
+          "text": "100 J",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "100 J",
-          "isCorrect": true
+          "text": "10 J"
         },
         {
           "label": "D",
           "text": "9000 J"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Two transfers at approximately 10% give 10,000 × 0.1 × 0.1."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "The trophic level of algae decreases to zero"
+          "text": "Transfer of food energy to the zooplankton",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Transfer of food energy to the zooplankton",
-          "isCorrect": true
+          "text": "The trophic level of algae decreases to zero"
         },
         {
           "label": "D",
           "text": "Transfer of energy from zooplankton to the Sun"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Arrows point from the food source towards the consumer."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Energy is created faster at each new level"
+          "text": "Less usable energy is available at each higher trophic level",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "There are no consumers above herbivores"
+          "text": "Energy is created faster at each new level"
         },
         {
           "label": "C",
-          "text": "Less usable energy is available at each higher trophic level",
-          "isCorrect": true
+          "text": "There are no consumers above herbivores"
         },
         {
           "label": "D",
           "text": "Producers are never eaten by primary consumers"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Energy transfer is inefficient, so upper levels have less available energy."
     },
     {
@@ -125,19 +125,19 @@
         },
         {
           "label": "B",
-          "text": "Nutrient cycling without feeding"
+          "text": "Interconnected pathways in a food web",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Interconnected pathways in a food web",
-          "isCorrect": true
+          "text": "Nutrient cycling without feeding"
         },
         {
           "label": "D",
           "text": "A chain beginning with a top predator"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Multiple feeding relationships create a web."
     },
     {

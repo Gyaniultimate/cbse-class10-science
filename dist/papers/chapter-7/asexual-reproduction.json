@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Leishmania divides in a definite orientation relative to its body organisation",
-          "isCorrect": true
+          "text": "Amoeba must form a specialised bud before dividing"
         },
         {
           "label": "C",
-          "text": "Amoeba must form a specialised bud before dividing"
+          "text": "Leishmania divides in a definite orientation relative to its body organisation",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Amoeba makes multiple spores instead of two cells"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "Leishmania has an elongated organisation and flagellar end that influence its division plane."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Growing a new rose plant from a stem cutting",
-          "isCorrect": true
+          "text": "Crossing pea lines by applying pollen"
         },
         {
           "label": "C",
-          "text": "Crossing pea lines by applying pollen"
+          "text": "Growing a new rose plant from a stem cutting",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "Growing fungus from an airborne spore"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": "A new rose can grow using tissues from an existing plant."
     },
     {
@@ -69,19 +69,19 @@
         },
         {
           "label": "B",
-          "text": "Spirogyra develops true seeds; Hydra splits lengthwise"
+          "text": "A bud grows from Hydra; new filaments can grow from fragments of Spirogyra",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "A bud grows from Hydra; new filaments can grow from fragments of Spirogyra",
-          "isCorrect": true
+          "text": "Spirogyra develops true seeds; Hydra splits lengthwise"
         },
         {
           "label": "D",
           "text": "Hydra reproduces only through spores; Spirogyra forms eggs in flowers"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "The new organism develops in different ways in budding and fragmentation."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "It keeps the spore permanently inactive"
+          "text": "It can protect the spore until conditions favour germination",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "It can protect the spore until conditions favour germination",
-          "isCorrect": true
+          "text": "It keeps the spore permanently inactive"
         },
         {
           "label": "D",
           "text": "It ensures fertilisation before dispersal"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Resistant spores can survive adverse conditions."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "One Hydra forms a small bud"
+          "text": "One Plasmodium cell gives rise to many daughter cells",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "One Spirogyra filament breaks into two pieces"
+          "text": "One Hydra forms a small bud"
         },
         {
           "label": "C",
-          "text": "One Plasmodium cell gives rise to many daughter cells",
-          "isCorrect": true
+          "text": "One Spirogyra filament breaks into two pieces"
         },
         {
           "label": "D",
           "text": "One potato tuber produces a shoot from an eye"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Multiple fission produces several progeny from a single parent cell."
     },
     {

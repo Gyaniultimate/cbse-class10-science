@@ -13,19 +13,19 @@
         },
         {
           "label": "B",
-          "text": "Chemical messengers released by one neuron",
-          "isCorrect": true
-        },
-        {
-          "label": "C",
           "text": "Direct contact between the nuclei of neurons"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Contraction of the receiving axon"
+        },
+        {
+          "label": "D",
+          "text": "Chemical messengers released by one neuron",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": "Neurotransmitters cross the small synaptic gap."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Negative phototropism only"
+          "text": "Positive hydrotropism",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Positive phototropism"
+          "text": "Negative phototropism only"
         },
         {
           "label": "C",
-          "text": "Touch-induced leaf folding"
+          "text": "Positive phototropism"
         },
         {
           "label": "D",
-          "text": "Positive hydrotropism",
-          "isCorrect": true
+          "text": "Touch-induced leaf folding"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "The directional growth is in response to water availability."
     },
     {

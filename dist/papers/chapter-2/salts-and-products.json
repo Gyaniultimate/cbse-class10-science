@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Na₂SO₄ and NaCl"
+          "text": "Na₂SO₄ and K₂SO₄",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "CaCl₂ and CaCO₃"
+          "text": "Na₂SO₄ and NaCl"
         },
         {
           "label": "C",
-          "text": "KNO₃ and KCl"
+          "text": "CaCl₂ and CaCO₃"
         },
         {
           "label": "D",
-          "text": "Na₂SO₄ and K₂SO₄",
-          "isCorrect": true
+          "text": "KNO₃ and KCl"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "A salt family can be grouped by a common positive or negative ion."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "Potassium nitrate"
+          "text": "Sodium carbonate",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "Sodium carbonate",
-          "isCorrect": true
+          "text": "Potassium nitrate"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Sodium carbonate comes from a strong base and a weak acid."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Hydrogen"
+          "text": "Chlorine",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Nitrogen"
+          "text": "Hydrogen"
         },
         {
           "label": "C",
-          "text": "Carbon dioxide"
+          "text": "Nitrogen"
         },
         {
           "label": "D",
-          "text": "Chlorine",
-          "isCorrect": true
+          "text": "Carbon dioxide"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Chloride ions are oxidised at the anode."
     },
     {
@@ -101,15 +101,15 @@
         },
         {
           "label": "C",
-          "text": "NaOH"
+          "text": "NaHCO₃",
+          "isCorrect": true
         },
         {
           "label": "D",
-          "text": "NaHCO₃",
-          "isCorrect": true
+          "text": "NaOH"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "C",
       "explanation": "Sodium hydrogencarbonate releases carbon dioxide when it reacts with an acid."
     },
     {

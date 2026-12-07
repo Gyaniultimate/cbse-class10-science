@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Its charged head only"
+          "text": "Its long hydrocarbon tail",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Its sodium counter-ion only"
+          "text": "Its charged head only"
         },
         {
           "label": "C",
-          "text": "Its long hydrocarbon tail",
-          "isCorrect": true
+          "text": "Its sodium counter-ion only"
         },
         {
           "label": "D",
           "text": "The entire molecule equally"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "The hydrocarbon tail is hydrophobic and interacts with grease."
     },
     {
@@ -41,19 +41,19 @@
         },
         {
           "label": "B",
-          "text": "Both ends only towards air"
+          "text": "Tails towards grease and heads towards water",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Tails towards grease and heads towards water",
-          "isCorrect": true
+          "text": "Both ends only towards air"
         },
         {
           "label": "D",
           "text": "The molecules form a solid biological membrane"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": "Hydrophilic heads remain in water while hydrocarbon tails interact with oil."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "They react to create more calcium ions"
+          "text": "Their calcium and magnesium salts are generally more soluble",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "They contain insoluble iron particles"
+          "text": "They react to create more calcium ions"
         },
         {
           "label": "C",
-          "text": "Their calcium and magnesium salts are generally more soluble",
-          "isCorrect": true
+          "text": "They contain insoluble iron particles"
         },
         {
           "label": "D",
           "text": "They lack a water-attracting portion"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Less cleansing agent is lost as an insoluble deposit."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "A larger volume of stable foam with the same soap dose"
+          "text": "Persistent scum and little lather",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Soap disappears before mixing"
+          "text": "A larger volume of stable foam with the same soap dose"
         },
         {
           "label": "C",
-          "text": "Persistent scum and little lather",
-          "isCorrect": true
+          "text": "Soap disappears before mixing"
         },
         {
           "label": "D",
           "text": "The water immediately boils"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Hardness ions consume soap and reduce lather."
     },
     {

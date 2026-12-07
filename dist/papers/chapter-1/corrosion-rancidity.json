@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "It converts the iron into zinc"
+          "text": "It limits contact with water and oxygen",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "It cools the metal below freezing"
+          "text": "It converts the iron into zinc"
         },
         {
           "label": "C",
-          "text": "It causes iron to evaporate"
+          "text": "It cools the metal below freezing"
         },
         {
           "label": "D",
-          "text": "It limits contact with water and oxygen",
-          "isCorrect": true
+          "text": "It causes iron to evaporate"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Paint forms a physical barrier to the reactants needed for rusting."
     },
     {
@@ -97,19 +97,19 @@
         },
         {
           "label": "B",
-          "text": "Grinding them finer and spreading them out"
+          "text": "Keeping them refrigerated in a sealed container",
+          "isCorrect": true
         },
         {
           "label": "C",
-          "text": "Storing them uncovered near a heater"
+          "text": "Grinding them finer and spreading them out"
         },
         {
           "label": "D",
-          "text": "Keeping them refrigerated in a sealed container",
-          "isCorrect": true
+          "text": "Storing them uncovered near a heater"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": "Lower temperature slows oxidation and a sealed container limits oxygen exchange."
     },
     {

@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "4.5 A",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "3 A"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "1.5 A"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "1 A"
+        },
+        {
+          "label": "D",
+          "text": "4.5 A",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "Branch currents of 3 A and 1.5 A add."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "It decreases",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "It increases"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "It remains unchanged"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "It becomes the sum of the three resistances"
+        },
+        {
+          "label": "D",
+          "text": "It decreases",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "The extra branch increases total conductance."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "5 Ω",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "2 Ω"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "8 Ω"
+        },
+        {
+          "label": "C",
+          "text": "5 Ω",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "14 Ω"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Two equal 6 Ω branches give 3 Ω, added to the series 2 Ω."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "They have equal voltage drops",
-          "isCorrect": true
+          "text": "They must have equal branch currents"
         },
         {
           "label": "B",
-          "text": "They must have equal branch currents"
+          "text": "They have equal voltage drops",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "The equivalent resistance exceeds the largest resistor"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Both branches connect to the same two potentials."
     },
     {

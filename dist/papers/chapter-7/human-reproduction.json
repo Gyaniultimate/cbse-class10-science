@@ -37,23 +37,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Placenta",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Vas deferens"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Urinary bladder"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Fallopian tube cilia"
+        },
+        {
+          "label": "D",
+          "text": "Placenta",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "The placenta transfers nutrients and oxygen and allows fetal wastes to move to the maternal side."
     },
     {
@@ -93,23 +93,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The thickened uterine lining breaks down and is shed",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The vaginal wall changes into a placenta"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "The ovary begins producing sperm"
+        },
+        {
+          "label": "C",
+          "text": "The thickened uterine lining breaks down and is shed",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The oviduct detaches from the uterus"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "The cycle ends with shedding of the lining prepared for possible implantation."
     },
     {
@@ -121,23 +121,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Condoms",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "Copper IUD alone"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "Oral contraceptive pills alone"
         },
         {
-          "label": "D",
+          "label": "C",
           "text": "Vasectomy alone"
+        },
+        {
+          "label": "D",
+          "text": "Condoms",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "explanation": "A condom acts as a physical barrier to exchange of bodily fluids."
     },
     {

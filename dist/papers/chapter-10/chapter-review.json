@@ -9,23 +9,23 @@
       "options": [
         {
           "label": "A",
-          "text": "The eye lens becomes more curved and its focal length decreases",
-          "isCorrect": true
-        },
-        {
-          "label": "B",
           "text": "The retina moves forward permanently"
         },
         {
-          "label": "C",
+          "label": "B",
           "text": "The pupil alone changes the refractive index"
+        },
+        {
+          "label": "C",
+          "text": "The eye lens becomes more curved and its focal length decreases",
+          "isCorrect": true
         },
         {
           "label": "D",
           "text": "The lens becomes flatter and its focal length decreases"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "explanation": "Accommodation raises optical power to focus light from a near object."
     },
     {
@@ -45,15 +45,15 @@
         },
         {
           "label": "C",
-          "text": "A diverging lens reduces the convergence of light entering the eye",
-          "isCorrect": true
+          "text": "A plane glass sheet supplies strong positive power"
         },
         {
           "label": "D",
-          "text": "A plane glass sheet supplies strong positive power"
+          "text": "A diverging lens reduces the convergence of light entering the eye",
+          "isCorrect": true
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": "In myopia, distant objects tend to focus in front of the retina."
     },
     {
@@ -65,23 +65,23 @@
       "options": [
         {
           "label": "A",
-          "text": "Red"
+          "text": "Violet",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Yellow"
+          "text": "Red"
         },
         {
           "label": "C",
-          "text": "Orange"
+          "text": "Yellow"
         },
         {
           "label": "D",
-          "text": "Violet",
-          "isCorrect": true
+          "text": "Orange"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": "Typical glass has a larger refractive index for violet than for red light."
     },
     {
@@ -93,12 +93,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Its light bends through layers of air so the eye traces it back to a higher apparent position",
-          "isCorrect": true
+          "text": "Earth's gravity moves the star up in the sky over a second"
         },
         {
           "label": "B",
-          "text": "Earth's gravity moves the star up in the sky over a second"
+          "text": "Its light bends through layers of air so the eye traces it back to a higher apparent position",
+          "isCorrect": true
         },
         {
           "label": "C",
@@ -109,7 +109,7 @@
           "text": "Scattering removes the star's red colour only"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": "Refraction through air of varying optical density modifies the ray path."
     },
     {
@@ -121,12 +121,12 @@
       "options": [
         {
           "label": "A",
-          "text": "Clean air emits light by itself"
+          "text": "Dust scatters some light sideways into the observer's eye",
+          "isCorrect": true
         },
         {
           "label": "B",
-          "text": "Dust scatters some light sideways into the observer's eye",
-          "isCorrect": true
+          "text": "Clean air emits light by itself"
         },
         {
           "label": "C",
@@ -137,7 +137,7 @@
           "text": "All wavelengths speed up without changing direction"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": "The Tyndall effect makes a beam's path visible in a dispersion."
     },
     {
