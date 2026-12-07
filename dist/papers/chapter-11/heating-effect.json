@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A resistor of 5 Ω carries 2 A for 10 s. How much heat is produced?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "100 J"
+        },
+        {
+          "label": "B",
+          "text": "200 J",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "50 J"
+        },
+        {
+          "label": "D",
+          "text": "20 J"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "H = I²Rt = 4 × 5 × 10."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What happens to heat generated in the same resistor over the same time if current doubles?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It doubles"
+        },
+        {
+          "label": "B",
+          "text": "It becomes four times as large",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It becomes half as large"
+        },
+        {
+          "label": "D",
+          "text": "It stays the same"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Joule heating is proportional to the square of current at fixed resistance and time."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Two filaments of different resistance carry the same current for the same duration. Which generates more heat?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The lower-resistance filament"
+        },
+        {
+          "label": "B",
+          "text": "The higher-resistance filament",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Both generate equal heat regardless of resistance"
+        },
+        {
+          "label": "D",
+          "text": "Whichever has the lower voltage drop"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "At fixed current, H = I²Rt increases with R."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why does a fuse element open the circuit when excessive current flows?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its resistance drops to zero and blocks all flow"
+        },
+        {
+          "label": "B",
+          "text": "It increases the supply voltage until appliances stop"
+        },
+        {
+          "label": "C",
+          "text": "Joule heating melts its thin low-melting-point element",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A chemical reaction in the battery opens the mains circuit"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Melting creates a gap and disconnects the protected circuit."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which material property makes a heater coil suitable for prolonged use at high temperature?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It dissolves in humid air"
+        },
+        {
+          "label": "B",
+          "text": "It softens below room temperature"
+        },
+        {
+          "label": "C",
+          "text": "It resists oxidation at operating temperature",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It undergoes vigorous corrosion on heating"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A stable heating element must retain its integrity at its operating temperature."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Two different positive resistors connected separately to the same fixed voltage heat at a higher rate in the lower-resistance resistor.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "For fixed V, the power V²/R is greater when R is smaller."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Doubling the current has the same effect on Joule heat as doubling the time with all other quantities fixed.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Doubling current multiplies heat by four, while doubling time multiplies it by two."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A 12 Ω resistor carries 0.50 A for 4 minutes. Find the heat produced.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "720 J.",
+      "explanation": "H = (0.50)² × 12 × 240."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain why a heater's coil becomes hot while its connecting wires remain relatively cool despite carrying the same current.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The coil has much greater resistance than the connecting wires. At the same current, heat generated per second is proportional to resistance.",
+      "explanation": "The wires are chosen to conduct with relatively small power loss."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Compare heat generated in 2 Ω and 8 Ω resistors over equal times when connected separately to the same 4 V ideal source.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The 2 Ω resistor produces four times as much heat. The powers are 8 W and 2 W respectively.",
+      "explanation": "At fixed voltage, heat is V²t/R."
+    }
+  ]
+}

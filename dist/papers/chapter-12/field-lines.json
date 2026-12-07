@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What does the tangent to a magnetic field line show at a point?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The speed of the compass needle"
+        },
+        {
+          "label": "B",
+          "text": "The direction of electric current in every nearby wire"
+        },
+        {
+          "label": "C",
+          "text": "The direction a small compass's north pole points",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The strength of the field by itself"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Field line direction represents the local direction of the field."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Where on a standard bar magnet diagram is the field depicted as strongest?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Farthest from the magnet where lines spread out"
+        },
+        {
+          "label": "B",
+          "text": "Everywhere equally"
+        },
+        {
+          "label": "C",
+          "text": "Where field lines crowd near the poles",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Only at one point halfway between the poles"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Close spacing represents greater field strength."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why do two magnetic field lines never cross?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Crossing would create two separate north poles"
+        },
+        {
+          "label": "B",
+          "text": "The field outside a magnet has no direction"
+        },
+        {
+          "label": "C",
+          "text": "Crossing would assign two magnetic field directions to one point",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Magnetic poles always repel iron filings"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "At any nonzero field point there is one resultant direction."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What is the direction of field lines inside a bar magnet in the field-line model?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "From north pole to south pole"
+        },
+        {
+          "label": "B",
+          "text": "Always straight up"
+        },
+        {
+          "label": "C",
+          "text": "From south pole to north pole",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Only across and never along the magnet"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Inside the magnet the field closes the loop traced outside."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "At the same location, what changes when a bar magnet is rotated end for end in a setup where its field dominates Earth's field?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The compass usually gains mass"
+        },
+        {
+          "label": "B",
+          "text": "The needle points along its original direction regardless"
+        },
+        {
+          "label": "C",
+          "text": "The compass needle generally reverses direction",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The new poles exchange physical materials and disappear"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Reversing the magnet reverses its field at the location."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Iron filings show an approximate pattern of the field, while a compass can also show which way the field points.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Filings align as pieces of temporary magnet, and a marked compass pole identifies direction."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Magnetic field lines start at the north pole and stop permanently at the south pole.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Field lines are continuous closed curves."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain how to use a plotting compass to draw one line outside a bar magnet.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Mark the positions of both compass ends, move the compass so its south end sits at the previous north mark, then repeat. Join the successive positions and mark the north-pointing direction.",
+      "explanation": "The compass aligns with the local field at each step."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A drawing shows two equally long regions of field lines, more closely spaced in region A. Compare field strength and state how direction is read.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The field is stronger in A. At a chosen point, read the direction from the tangent and the line's arrow.",
+      "explanation": "Spacing and tangent represent different quantities."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why a compass can be deflected even though it does not touch a nearby magnet.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The magnet produces a field in the surrounding space, and the field exerts a turning effect on the magnetic needle.",
+      "explanation": "Contact is unnecessary for a magnetic interaction."
+    }
+  ]
+}

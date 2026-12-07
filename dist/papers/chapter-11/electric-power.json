@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A device draws 3 A at 12 V. What is its power?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 W"
+        },
+        {
+          "label": "B",
+          "text": "9 W"
+        },
+        {
+          "label": "C",
+          "text": "36 W",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "15 W"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "P = VI = 12 × 3."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "How much electrical energy does a 750 W heater use in 2 hours?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.375 kWh"
+        },
+        {
+          "label": "B",
+          "text": "1500 kWh"
+        },
+        {
+          "label": "C",
+          "text": "2.75 kWh"
+        },
+        {
+          "label": "D",
+          "text": "1.5 kWh",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Convert to 0.75 kW then multiply by 2 h."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A device is rated 60 W, 240 V. What current does it draw at its rated voltage?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "4 A"
+        },
+        {
+          "label": "B",
+          "text": "14.4 A"
+        },
+        {
+          "label": "C",
+          "text": "1.44 A"
+        },
+        {
+          "label": "D",
+          "text": "0.25 A",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "I = P/V = 60/240."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "How many joules are equal to 1 kWh?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "3.6 × 10³ J"
+        },
+        {
+          "label": "B",
+          "text": "10³ J"
+        },
+        {
+          "label": "C",
+          "text": "60 J"
+        },
+        {
+          "label": "D",
+          "text": "3.6 × 10⁶ J",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "1 kW is 1000 J/s and 1 hour contains 3600 seconds."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which consumes more energy: a 1000 W kettle for 6 minutes or a 100 W lamp for 1 hour?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The kettle consumes ten times more"
+        },
+        {
+          "label": "B",
+          "text": "The lamp consumes ten times more"
+        },
+        {
+          "label": "C",
+          "text": "The kettle consumes six times more"
+        },
+        {
+          "label": "D",
+          "text": "They consume the same energy",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Both use 0.10 kWh."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "An appliance's watt rating describes its rate of energy conversion, and kWh records energy used over time.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Power multiplied by operating time gives energy."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "For two resistive devices at the same voltage, the device with the lower resistance always draws less power.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "P = V²/R at a fixed voltage."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Calculate energy used by an 800 W appliance operating 30 minutes per day for 5 days.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "2.0 kWh.",
+      "explanation": "Total running time is 2.5 h, so energy is 0.8 × 2.5."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A resistive bulb is rated 40 W at 200 V. Calculate its rated current and effective operating resistance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "I = 0.20 A and R = 1000 Ω.",
+      "explanation": "Use I = P/V and R = V/I at the rated operating point."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Two resistive devices on a 230 V supply draw 1 A and 3 A for 10 minutes. Find the total power and energy consumed in joules.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Total power is 920 W and the energy is 552,000 J.",
+      "explanation": "Currents add to 4 A, and energy is 230 × 4 × 600."
+    }
+  ]
+}

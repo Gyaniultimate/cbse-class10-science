@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "How many chloride ions accompany one magnesium ion in magnesium chloride?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One"
+        },
+        {
+          "label": "B",
+          "text": "Three"
+        },
+        {
+          "label": "C",
+          "text": "Four"
+        },
+        {
+          "label": "D",
+          "text": "Two",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "One Mg²⁺ balances two Cl⁻ ions."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why does molten sodium chloride conduct whereas dry solid sodium chloride does not?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its ions can move in the melt",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The melt contains new free electrons from a battery"
+        },
+        {
+          "label": "C",
+          "text": "Its ions disappear in the melt"
+        },
+        {
+          "label": "D",
+          "text": "Its chlorine becomes a gas before melting"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Fixed ions in the solid lattice cannot carry charge through the solid."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "In forming CaCl₂ from the elements, what happens to the two outer electrons of calcium?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One is transferred to each of two chlorine atoms",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Both go to one chlorine atom to form Cl²⁻"
+        },
+        {
+          "label": "C",
+          "text": "They are shared equally between calcium and inert gas atoms"
+        },
+        {
+          "label": "D",
+          "text": "They are transferred from chlorine to calcium"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Calcium loses two electrons and each chlorine gains one."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which accounts for the high melting point of many ionic solids?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Strong electrostatic attractions between opposite ions",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Very weak attraction between ions"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen gas trapped between ions"
+        },
+        {
+          "label": "D",
+          "text": "No bonds between their particles"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "A large amount of energy is needed to disrupt the ionic lattice."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What formula follows from combining Al³⁺ with O²⁻?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al₂O₃",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "AlO"
+        },
+        {
+          "label": "C",
+          "text": "Al₃O₂"
+        },
+        {
+          "label": "D",
+          "text": "AlO₂"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Two aluminium ions and three oxide ions give total charges +6 and −6."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A compound may carry an electric current in water even if its dry crystals do not conduct.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dissolving a suitable ionic compound frees its ions to move."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The conductivity of molten KCl requires K⁺ to change back to neutral potassium throughout the liquid.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mobile ions carry current through the bulk liquid."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain formation of Na₂O in terms of electron transfer and charge balance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Two sodium atoms each lose one electron. An oxygen atom gains both electrons, so two Na⁺ ions balance one O²⁻ ion.",
+      "explanation": "The empirical ionic formula describes the simplest neutral ratio."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare the movement of ions in solid and molten calcium chloride.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Solid ions vibrate around largely fixed lattice positions. Molten ions move through the liquid and can carry charge.",
+      "explanation": "The charge is present in both states, while mobility differs."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A solid is hard and brittle and its melt conducts electricity. Give a likely bonding type and connect one observation to particle behaviour.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Ionic bonding is likely. In the melt, oppositely charged ions can move in response to an electric field.",
+      "explanation": "The behaviour is consistent with a lattice of charged particles."
+    }
+  ]
+}

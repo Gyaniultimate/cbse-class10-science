@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Red litmus stays red in liquid X. Which statement is justified by this test alone?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "X must be basic"
+        },
+        {
+          "label": "B",
+          "text": "X must be strongly acidic"
+        },
+        {
+          "label": "C",
+          "text": "X could be acidic or neutral",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "X must be neutral"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Red litmus remains red in acids and in neutral solutions."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which gas is expected when dilute hydrochloric acid reacts with zinc?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon dioxide"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine"
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Zinc displaces hydrogen from dilute HCl."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Dry HCl gas leaves dry blue litmus unchanged but reddens moist blue litmus. Why?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water makes hydrogen chloride a base"
+        },
+        {
+          "label": "B",
+          "text": "HCl forms hydronium ions in water",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Dry litmus contains too much water"
+        },
+        {
+          "label": "D",
+          "text": "The paper changes colour only because it dissolves"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aqueous HCl supplies H₃O⁺ ions that produce the acidic response."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which sample has the greater hydronium concentration?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "pH 6"
+        },
+        {
+          "label": "B",
+          "text": "pH 8"
+        },
+        {
+          "label": "C",
+          "text": "pH 3",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "pH 11"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lower pH corresponds to more hydronium in comparable aqueous solutions."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which pair belongs to the same family of salts by sharing a sulfate ion?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂SO₄ and NaCl"
+        },
+        {
+          "label": "B",
+          "text": "CaCl₂ and CaCO₃"
+        },
+        {
+          "label": "C",
+          "text": "KNO₃ and KCl"
+        },
+        {
+          "label": "D",
+          "text": "Na₂SO₄ and K₂SO₄",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "A salt family can be grouped by a common positive or negative ion."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A crystal containing water of crystallisation may look completely dry.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The water is part of the crystal structure and need not be surface moisture."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A colourless solution may be either acidic or basic, so its initial colour cannot establish its pH.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Indicators reveal a response that the appearance of the original solution may not show."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write a balanced equation for hydrochloric acid and sodium carbonate. Name the gaseous product.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. The gas is carbon dioxide.",
+      "explanation": "Acid supplies the hydrogen ions that convert carbonate to CO₂ and water."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Write an equation showing HCl reacting with water and name the ion responsible for the acidic response.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "HCl + H₂O → H₃O⁺ + Cl⁻. Hydronium produces the acidic response.",
+      "explanation": "Water accepts a proton from HCl."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "After eating sugary food, the pH of plaque drops. Connect this change to tooth decay and the role of a mildly basic toothpaste.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Bacteria produce acids from sugars. Low pH can dissolve enamel minerals, and a mildly basic toothpaste helps neutralise the acids.",
+      "explanation": "Neutralisation supports a return towards a less acidic environment."
+    }
+  ]
+}

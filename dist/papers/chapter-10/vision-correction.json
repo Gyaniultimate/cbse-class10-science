@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A student reads a book clearly but distant lettering looks blurred. Which optical change can correct typical myopia?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A converging lens increases the convergence of distant rays"
+        },
+        {
+          "label": "B",
+          "text": "A prism splits the light into colours"
+        },
+        {
+          "label": "C",
+          "text": "A diverging lens reduces the convergence of light entering the eye",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A plane glass sheet supplies strong positive power"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "In myopia, distant objects tend to focus in front of the retina."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which condition commonly gives a near point farther away than 25 cm while distant vision remains fairly clear?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Myopia only"
+        },
+        {
+          "label": "B",
+          "text": "A smaller pupil in sunlight"
+        },
+        {
+          "label": "C",
+          "text": "Hypermetropia",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A normal far point change with no near vision effect"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A hypermetropic eye needs additional convergence for nearby objects."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A myopic eye has a far point of 0.50 m. What power is needed for a spectacle lens close to the eye to view a distant object?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "+2.0 D"
+        },
+        {
+          "label": "B",
+          "text": "−0.5 D"
+        },
+        {
+          "label": "C",
+          "text": "−2.0 D",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "+0.5 D"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The lens makes distant rays appear to originate 0.50 m in front, so f = −0.50 m."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What usually causes age-related presbyopia?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A sudden increase in transparency of the cornea"
+        },
+        {
+          "label": "B",
+          "text": "Loss of all colour vision"
+        },
+        {
+          "label": "C",
+          "text": "Reduced flexibility of the lens and weaker accommodation",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The retina becoming a second lens"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The eye's ability to focus on nearby objects declines with age."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which correction helps when rays from a near object would focus behind the retina?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A diverging spectacle lens"
+        },
+        {
+          "label": "B",
+          "text": "An opaque screen before the eye"
+        },
+        {
+          "label": "C",
+          "text": "A converging spectacle lens",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A mirror near the object"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Additional convergence moves the focus forward."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A diverging lens for myopia is chosen so rays from a distant object can appear to come from the eye's far point.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The virtual image produced by the spectacle lens lies where the eye can focus it."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A reading lens that helps presbyopia must always have negative power.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Reading additions usually provide positive power to assist near focusing."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A learner has myopia. State one possible structural cause and show how correction moves the focus.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "An eyeball that is too long can cause distant rays to focus in front of the retina. A concave lens makes incoming rays more divergent so the eye focuses them farther back on the retina.",
+      "explanation": "A diverging lens offsets excess convergence for distant vision."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A person can see distant objects clearly and must hold reading text well beyond the normal near point. Where would near-object light tend to focus, and what lens helps?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It would tend to focus behind the retina, and a convex lens helps bring the focus forward.",
+      "explanation": "The extra positive power aids near vision."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "For a near point of 50 cm, explain the image a close spectacle lens should make of a book held 25 cm away. Compute its power.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The lens makes a virtual image at −50 cm. With u = −25 cm, 1/f = −1/50 + 1/25 = 1/50 cm⁻¹, so the power is +2 D.",
+      "explanation": "The corrected eye can focus the virtual image at its own near point."
+    }
+  ]
+}

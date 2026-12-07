@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172f28">
+  <meta name="description" content="Medium-difficulty CBSE Class 10 Science practice papers organised by NCERT chapter and topic.">
+  <title>Class 10 Science Practice Papers</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to practice papers</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="./" aria-label="Class 10 Science home"><span class="wordmark-icon" aria-hidden="true">S</span><span>Science Practice</span></a>
+      <div class="header-links">
+        <span class="edition">CBSE Class 10 · 2026–27</span>
+        <a href="./science-practice-papers.zip" download>Download all JSON</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap layout">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <h1 id="page-title">Class 10 Science<br>practice papers</h1>
+        <p>Pick an NCERT topic, work through 10 questions, and check your answers.</p>
+      </div>
+      <dl id="stats" class="stats" aria-label="Paper library totals"></dl>
+    </section>
+
+    <aside class="sidebar" aria-labelledby="chapters-title">
+      <div class="sidebar-heading">
+        <h2 id="chapters-title">Chapters</h2>
+        <label class="sr-only" for="chapter-search">Find a chapter or topic</label>
+        <input id="chapter-search" type="search" placeholder="Find a chapter or topic" autocomplete="off">
+      </div>
+      <nav id="chapter-nav" aria-label="NCERT chapters"></nav>
+    </aside>
+
+    <section id="workspace" class="workspace" aria-label="Practice workspace" aria-busy="true">
+      <p role="status">Loading the practice library…</p>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>Original practice questions based on the 2026–27 textbook.</span>
+    <div>
+      <a href="https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11">NCERT textbook contents</a>
+      <a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf">CBSE syllabus</a>
+      <a href="https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-SQP.pdf">CBSE sample paper</a>
+    </div>
+  </footer>
+
+  <template id="paper-tools">
+    <div class="toolbar">
+      <a class="button secondary download" download>Download JSON</a>
+      <button class="button secondary print" type="button">Print</button>
+      <button class="button secondary reset" type="button" hidden>Reset answers</button>
+    </div>
+  </template>
+</body>
+</html>

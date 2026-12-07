@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What carries the signal across a typical chemical synapse?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red blood cells transferred to the next neuron"
+        },
+        {
+          "label": "B",
+          "text": "Chemical messengers released by one neuron",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Direct contact between the nuclei of neurons"
+        },
+        {
+          "label": "D",
+          "text": "Contraction of the receiving axon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Neurotransmitters cross the small synaptic gap."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A seedling bends towards a side lamp. On which side of its shoot does auxin normally promote greater elongation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The side facing the lamp"
+        },
+        {
+          "label": "B",
+          "text": "Only at the root tip"
+        },
+        {
+          "label": "C",
+          "text": "Both sides equally throughout bending"
+        },
+        {
+          "label": "D",
+          "text": "The shaded side",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Faster elongation on the shaded side bends the shoot towards light."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which response is expected shortly after adrenaline is released in a frightening situation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heart rate rises and more blood is directed towards muscles",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Blood supply to skeletal muscles stops"
+        },
+        {
+          "label": "C",
+          "text": "Breathing becomes permanently absent"
+        },
+        {
+          "label": "D",
+          "text": "Blood sugar always falls immediately because of insulin"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Adrenaline prepares the body for rapid physical action."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which pathway best describes a simple withdrawal reflex?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Muscle → sensory neuron → skin → motor neuron"
+        },
+        {
+          "label": "B",
+          "text": "Receptor → sensory neuron → spinal cord → motor neuron → muscle",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Brain → receptor → blood → muscle"
+        },
+        {
+          "label": "D",
+          "text": "Receptor → muscle → spinal cord → sensory neuron"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A short spinal circuit can trigger movement promptly."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A root bends towards a moist patch even when moisture and gravity point in different directions. Which response is illustrated?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Negative phototropism only"
+        },
+        {
+          "label": "B",
+          "text": "Positive phototropism"
+        },
+        {
+          "label": "C",
+          "text": "Touch-induced leaf folding"
+        },
+        {
+          "label": "D",
+          "text": "Positive hydrotropism",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The directional growth is in response to water availability."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A circulating hormone may reach many tissues but primarily affects cells that can respond to it.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Target cells have the appropriate receptors or response machinery."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A foot can begin withdrawing from a sharp stimulus before a person consciously recognises the pain.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The spinal reflex can be initiated while information also travels to the brain."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Define positive phototropism in a shoot and explain its cellular basis.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A shoot grows towards light. Auxin accumulates more on the shaded side and promotes greater cell elongation there.",
+      "explanation": "Unequal elongation bends the tip towards the source."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain negative feedback in the control of blood sugar following a meal.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Rising blood sugar stimulates insulin release. Insulin helps lower it, reducing the stimulus for insulin secretion.",
+      "explanation": "The response counteracts the original change."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Trace a signal from contact with a hot object to contraction of an arm muscle, naming the two neuron types.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A receptor activates a sensory neuron leading to the spinal cord. A spinal circuit activates a motor neuron leading to the muscle.",
+      "explanation": "This reflex arc reduces the time required for withdrawal."
+    }
+  ]
+}

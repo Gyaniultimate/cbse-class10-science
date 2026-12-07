@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pair identifies a typical green coating on old copper roofs?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron oxide, formed by magnetisation"
+        },
+        {
+          "label": "B",
+          "text": "Sodium chloride, formed by electrolysis"
+        },
+        {
+          "label": "C",
+          "text": "Basic copper carbonate, formed by weathering in moist air",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Copper sulfide, formed by boiling in pure water"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Copper reacts with components of moist air including carbon dioxide."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "How can zinc protect galvanised iron even at some small scratches?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zinc makes exposed iron impervious to oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Zinc absorbs all water in the building"
+        },
+        {
+          "label": "C",
+          "text": "Zinc is more readily oxidised than iron",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Zinc is less reactive and rusts the iron first"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Zinc can offer sacrificial protection where both metals are in electrical contact."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which ingredients make up ordinary brass?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper and tin"
+        },
+        {
+          "label": "B",
+          "text": "Lead and tin"
+        },
+        {
+          "label": "C",
+          "text": "Copper and zinc",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Iron and carbon only"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Brass is a copper-zinc alloy."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which effect makes stainless steel useful for cutlery?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Very low hardness at room temperature"
+        },
+        {
+          "label": "B",
+          "text": "High solubility in water"
+        },
+        {
+          "label": "C",
+          "text": "Greater resistance to corrosion than ordinary iron",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Electrical insulation comparable to rubber"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Chromium in the alloy helps form a protective surface layer."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why are traditional low-melting solder alloys useful for joining metal pieces?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pieces vaporise before the filler"
+        },
+        {
+          "label": "B",
+          "text": "The filler cannot harden after cooling"
+        },
+        {
+          "label": "C",
+          "text": "The filler can melt without melting the pieces",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The filler prevents any heating of the joint"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The molten filler can flow into a joint and solidify."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Forming an alloy can change properties such as hardness or conductivity compared with its pure metals.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "A mixture of elements changes how the solid responds mechanically and electrically."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Galvanising means adding a coat of copper over iron.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Galvanising coats iron or steel with zinc."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Compare painting and galvanising as protection for steel.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Both limit exposure to air and water. Galvanising adds a zinc layer that can also offer sacrificial protection at small defects.",
+      "explanation": "Paint is primarily a physical barrier."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "State the main components of bronze and brass and name the metal common to both.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Bronze is mainly copper and tin; brass is mainly copper and zinc. Copper is common to both.",
+      "explanation": "Changing the alloying partner gives a different alloy."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why should a steel garden tool be dried before storage and lightly coated with oil?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Drying removes water. Oil reduces renewed contact with water and oxygen, slowing rust.",
+      "explanation": "Moisture and oxygen are both involved in rust formation."
+    }
+  ]
+}

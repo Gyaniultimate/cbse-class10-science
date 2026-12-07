@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pair belongs to the same family of salts by sharing a sulfate ion?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂SO₄ and NaCl"
+        },
+        {
+          "label": "B",
+          "text": "CaCl₂ and CaCO₃"
+        },
+        {
+          "label": "C",
+          "text": "KNO₃ and KCl"
+        },
+        {
+          "label": "D",
+          "text": "Na₂SO₄ and K₂SO₄",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "A salt family can be grouped by a common positive or negative ion."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which salt solution is usually basic in water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ammonium chloride"
+        },
+        {
+          "label": "B",
+          "text": "Sodium chloride"
+        },
+        {
+          "label": "C",
+          "text": "Potassium nitrate"
+        },
+        {
+          "label": "D",
+          "text": "Sodium carbonate",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sodium carbonate comes from a strong base and a weak acid."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "During electrolysis of brine, which gas is produced at the anode?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "B",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "label": "D",
+          "text": "Chlorine",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Chloride ions are oxidised at the anode."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which compound is the bicarbonate in a baking powder mixture?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂CO₃·10H₂O"
+        },
+        {
+          "label": "B",
+          "text": "CaSO₄·2H₂O"
+        },
+        {
+          "label": "C",
+          "text": "NaOH"
+        },
+        {
+          "label": "D",
+          "text": "NaHCO₃",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sodium hydrogencarbonate releases carbon dioxide when it reacts with an acid."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What makes washing soda useful for softening hard water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbonate removes dissolved calcium or magnesium ions as precipitates",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Sodium decomposes water into hydrogen and oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Carbonate increases the amount of dissolved calcium"
+        },
+        {
+          "label": "D",
+          "text": "It works by adding chlorine to the water"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Removing hardness ions reduces their interference with soap."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Obtaining NaOH, Cl₂ and H₂ from brine uses water as well as dissolved sodium chloride.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The balanced equation includes water among the reactants."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "All salts made by neutralisation give pH 7 when dissolved in water.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The resulting pH depends on the ions and the strengths of the parent acid and base."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write the balanced overall equation for the chlor-alkali process and name its products.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g). The products are sodium hydroxide, chlorine and hydrogen.",
+      "explanation": "Electrolysis of brine yields chlorine at the anode and hydrogen at the cathode."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Why does a dough containing baking powder become porous during heating?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Sodium hydrogencarbonate helps produce CO₂, which forms bubbles that expand and leave pores.",
+      "explanation": "The gas makes the baked product lighter and more porous."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Give one use each of bleaching powder and washing soda, naming the property that makes each useful.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Bleaching powder disinfects water by releasing active chlorine species. Washing soda softens hard water by precipitating hardness ions.",
+      "explanation": "The two substances serve different purposes through different chemical reactions."
+    }
+  ]
+}

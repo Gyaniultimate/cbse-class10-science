@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Where does a convex lens image form for a real object between F and 2F?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Between F and the lens on the far side"
+        },
+        {
+          "label": "B",
+          "text": "Beyond 2F on the far side",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "At 2F on the object's side"
+        },
+        {
+          "label": "D",
+          "text": "Between F and 2F on the far side"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The real image is enlarged and inverted."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What happens to a paraxial ray through the optical centre of a thin lens?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is reflected back to the object"
+        },
+        {
+          "label": "B",
+          "text": "It continues approximately undeviated",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It always passes through the near focus afterwards"
+        },
+        {
+          "label": "D",
+          "text": "It emerges parallel to the axis regardless of its entry direction"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The optical centre is used for the straight-through ray in the thin lens approximation."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "How does a ray entering a concave lens parallel to the axis emerge?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It converges through the focus on the far side"
+        },
+        {
+          "label": "B",
+          "text": "It diverges as if from the principal focus on the incident side",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It is reflected straight back"
+        },
+        {
+          "label": "D",
+          "text": "It travels through the optical centre regardless of its height"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Extending the outgoing ray back locates the near virtual focus."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which lens arrangement acts as a simple magnifying glass?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A convex lens with the object exactly at 2F"
+        },
+        {
+          "label": "B",
+          "text": "A concave lens with the object beyond 2F"
+        },
+        {
+          "label": "C",
+          "text": "A convex lens with the object within its focal length",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A concave lens with the object exactly at F"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The convex lens then forms an upright enlarged virtual image."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What type of image does a concave lens form for a real object at a finite distance?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Real, inverted and enlarged"
+        },
+        {
+          "label": "B",
+          "text": "Real, erect and same-sized"
+        },
+        {
+          "label": "C",
+          "text": "Virtual, erect and diminished",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Virtual, inverted and diminished"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Diverging rays appear to meet on the object's side."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A convex lens can bring nearly parallel rays from a distant object to a small image near its far principal focus.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The parallel-ray construction places the image near the focus."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A real object at 2F of a convex lens gives a virtual image of the same size.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "It gives a real, inverted, same-sized image at 2F on the far side."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Describe two standard rays for finding the image with a convex lens and an object beyond 2F.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A ray parallel to the main axis is bent through the far focus. A ray through the optical centre continues straight. They intersect between F and 2F on the far side.",
+      "explanation": "The ray intersection places the real, inverted and diminished image."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "How could a classroom demonstrator quickly distinguish a convex lens from a concave lens using a distant window and a screen?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The convex lens can focus a real image of the window on the screen. The concave lens cannot form that real image by itself.",
+      "explanation": "A single concave lens diverges the incoming rays."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "As a real object moves from beyond 2F towards F of a convex lens, how do the real image position and size generally change?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The image moves farther away and gets larger, becoming very distant as the object reaches F.",
+      "explanation": "The refracted rays intersect progressively farther from the lens."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A seedling bends towards a side lamp. On which side of its shoot does auxin normally promote greater elongation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The side facing the lamp"
+        },
+        {
+          "label": "B",
+          "text": "Only at the root tip"
+        },
+        {
+          "label": "C",
+          "text": "Both sides equally throughout bending"
+        },
+        {
+          "label": "D",
+          "text": "The shaded side",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Faster elongation on the shaded side bends the shoot towards light."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A root bends towards a moist patch even when moisture and gravity point in different directions. Which response is illustrated?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Negative phototropism only"
+        },
+        {
+          "label": "B",
+          "text": "Positive phototropism"
+        },
+        {
+          "label": "C",
+          "text": "Touch-induced leaf folding"
+        },
+        {
+          "label": "D",
+          "text": "Positive hydrotropism",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The directional growth is in response to water availability."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What causes rapid closing of Mimosa leaves after touch?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "New growth on one side over several weeks"
+        },
+        {
+          "label": "B",
+          "text": "Digestion of leaf cellulose by enzymes"
+        },
+        {
+          "label": "C",
+          "text": "A motor nerve signal to skeletal muscle"
+        },
+        {
+          "label": "D",
+          "text": "A change in water pressure in cells",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Rapid changes in cell turgor cause the movement."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which hormone is associated with inhibiting growth and closing stomata under water stress?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gibberellin"
+        },
+        {
+          "label": "B",
+          "text": "Auxin only"
+        },
+        {
+          "label": "C",
+          "text": "Insulin"
+        },
+        {
+          "label": "D",
+          "text": "Abscisic acid",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Abscisic acid coordinates several stress responses."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A tendril wraps around a support partly because growth is slower on its contact side. Which stimulus directs the growth?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Light"
+        },
+        {
+          "label": "B",
+          "text": "Temperature alone"
+        },
+        {
+          "label": "C",
+          "text": "Oxygen concentration"
+        },
+        {
+          "label": "D",
+          "text": "Touch",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Directional growth in response to touch is thigmotropism."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A horizontally placed seedling can show opposite root and shoot responses to gravity.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Roots usually grow towards gravity while shoots grow away from it."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The rapid folding of sensitive-plant leaves must involve permanent growth in the same sense as bending towards light.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Rapid folding is due to reversible changes in cell water pressure."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Define positive phototropism in a shoot and explain its cellular basis.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A shoot grows towards light. Auxin accumulates more on the shaded side and promotes greater cell elongation there.",
+      "explanation": "Unequal elongation bends the tip towards the source."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Distinguish the movement of a tendril around a support from Mimosa leaf folding by the role of growth.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Tendril coiling involves unequal growth in response to touch. Mimosa folds through a rapid change in water pressure in cells.",
+      "explanation": "Directional growth responses and turgor movements work differently."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Name two plant hormones besides auxin and give a function for each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Gibberellins promote stem growth, and cytokinins promote cell division.",
+      "explanation": "Different hormones regulate different aspects of growth and development."
+    }
+  ]
+}

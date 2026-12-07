@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which observation is strongest evidence that a motionless germinating seed is alive?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It casts a shadow"
+        },
+        {
+          "label": "B",
+          "text": "It contains water"
+        },
+        {
+          "label": "C",
+          "text": "It has a greater mass than air"
+        },
+        {
+          "label": "D",
+          "text": "It respires and builds new tissue",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respiration and growth show ongoing metabolism."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "If bile cannot reach the small intestine, which function is directly impaired?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Breaking large fat droplets into smaller droplets",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Converting saliva to acid"
+        },
+        {
+          "label": "C",
+          "text": "Absorbing oxygen in alveoli"
+        },
+        {
+          "label": "D",
+          "text": "Moving food into the oesophagus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bile emulsifies fat, increasing the area available to lipase."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why does oxygenated breakdown of glucose yield more energy than anaerobic breakdown?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glucose is not split in the aerobic pathway"
+        },
+        {
+          "label": "B",
+          "text": "Glucose is broken down more completely",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Oxygen increases the mass of glucose produced"
+        },
+        {
+          "label": "D",
+          "text": "Anaerobic respiration always stops cells from functioning"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Complete oxidation produces carbon dioxide and water and releases more usable energy."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which pathway is correct for blood moving from the heart to the lungs and back?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Left ventricle → aorta → lungs → right atrium"
+        },
+        {
+          "label": "B",
+          "text": "Right atrium → vena cava → lungs → aorta"
+        },
+        {
+          "label": "C",
+          "text": "Right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Left atrium → pulmonary veins → lungs → right ventricle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The right ventricle pumps to the lungs and oxygenated blood returns to the left atrium."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which substance is normally reclaimed from nephron fluid in healthy kidneys because the body needs it?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All urea"
+        },
+        {
+          "label": "B",
+          "text": "All excess water"
+        },
+        {
+          "label": "C",
+          "text": "All excess salts"
+        },
+        {
+          "label": "D",
+          "text": "Glucose",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Selective reabsorption returns useful molecules to the blood."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A green plant still performs cellular respiration during daylight.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Cells continuously need energy even while photosynthesis is taking place."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Chewing can improve digestion by increasing the surface area of food exposed to enzymes.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Smaller pieces provide a larger total contact surface."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Compare the end products of aerobic respiration and yeast fermentation and identify which releases more energy per glucose.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Aerobic respiration gives carbon dioxide and water and releases more energy. Yeast fermentation gives ethanol and carbon dioxide and releases less.",
+      "explanation": "The aerobic pathway oxidises glucose more completely."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Track an oxygen molecule from the lungs to a foot muscle through the heart and major vessel types.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It enters lung capillaries, travels through pulmonary veins to the left atrium and left ventricle, then through the aorta and systemic arteries to muscle capillaries.",
+      "explanation": "Pulmonary and systemic circulation meet at the heart."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain the difference between filtration and selective reabsorption in a nephron.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Filtration moves water and small solutes out of blood into the nephron. Reabsorption returns needed water and solutes from the tubule to blood.",
+      "explanation": "The processes move material in opposite directions and serve different roles."
+    }
+  ]
+}

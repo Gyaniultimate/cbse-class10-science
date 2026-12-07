@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A charge of 150 C passes a point in 50 s. What is the average current?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.33 A"
+        },
+        {
+          "label": "B",
+          "text": "100 A"
+        },
+        {
+          "label": "C",
+          "text": "7500 A"
+        },
+        {
+          "label": "D",
+          "text": "3 A",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "I = Q/t = 150/50."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A wire draws 0.3 A at 1.5 V at constant temperature. What current is expected at 4.5 V if the wire is ohmic?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.9 A",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "0.1 A"
+        },
+        {
+          "label": "C",
+          "text": "0.3 A"
+        },
+        {
+          "label": "D",
+          "text": "1.35 A"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tripling the voltage triples the current for an unchanged resistance."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A wire is replaced by a wire of the same material and length but twice the cross-sectional area. What happens to R?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It doubles"
+        },
+        {
+          "label": "B",
+          "text": "It quadruples"
+        },
+        {
+          "label": "C",
+          "text": "It becomes half as large",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It stays unchanged"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "R is inversely proportional to area for a fixed length and resistivity."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What is the equivalent resistance of 3 Ω, 5 Ω and 7 Ω connected in series?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "35 Ω"
+        },
+        {
+          "label": "B",
+          "text": "5 Ω"
+        },
+        {
+          "label": "C",
+          "text": "1 Ω"
+        },
+        {
+          "label": "D",
+          "text": "15 Ω",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Series resistances add directly."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What is the equivalent resistance of 6 Ω and 3 Ω in parallel?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 Ω",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "9 Ω"
+        },
+        {
+          "label": "C",
+          "text": "4.5 Ω"
+        },
+        {
+          "label": "D",
+          "text": "3 Ω"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Add reciprocals: 1/6 + 1/3 = 1/2 Ω⁻¹."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Two different positive resistors connected separately to the same fixed voltage heat at a higher rate in the lower-resistance resistor.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "For fixed V, the power V²/R is greater when R is smaller."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "An appliance's watt rating describes its rate of energy conversion, and kWh records energy used over time.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Power multiplied by operating time gives energy."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A battery transfers 9 J of energy per coulomb. Calculate the energy transferred for 35 C and give the voltage.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "315 J is transferred, and the potential difference is 9 V.",
+      "explanation": "W = VQ = 9 × 35."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A resistor gives 0.25 A at 2 V and 0.50 A at 4 V. Find its resistance and estimate the current at 6 V if conditions stay fixed.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The resistance is 8 Ω and the predicted current is 0.75 A.",
+      "explanation": "Both measured pairs give V/I = 8 Ω."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Find the resistivity of a 5 m wire with area 0.5 mm² and resistance 2 Ω.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "2.0 × 10⁻⁷ Ω m.",
+      "explanation": "Use A = 5.0 × 10⁻⁷ m² and ρ = RA/L."
+    }
+  ]
+}

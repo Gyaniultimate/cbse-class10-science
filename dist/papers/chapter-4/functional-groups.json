@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pair differs by one CH₂ unit and is in the same homologous series?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanol and ethanal"
+        },
+        {
+          "label": "B",
+          "text": "Ethanoic acid and ethanol"
+        },
+        {
+          "label": "C",
+          "text": "Ethanol and propanol",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Ethene and ethyne"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Successive alcohols retain the hydroxyl group and differ by CH₂."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What is the IUPAC name for CH₃CH₂CHO?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Propanone"
+        },
+        {
+          "label": "B",
+          "text": "Propanoic acid"
+        },
+        {
+          "label": "C",
+          "text": "Propanal",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Propanol"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The terminal aldehyde group uses the suffix -al."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What identifies CH₃COCH₃ as a ketone?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A terminal –COOH group"
+        },
+        {
+          "label": "B",
+          "text": "A terminal –CHO group"
+        },
+        {
+          "label": "C",
+          "text": "A carbonyl carbon bonded to two carbon groups",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A halogen directly attached to oxygen"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The carbonyl group lies within the carbon skeleton of a ketone."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which name fits CH₃CH₂Cl?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chloromethane"
+        },
+        {
+          "label": "B",
+          "text": "Ethanoic acid"
+        },
+        {
+          "label": "C",
+          "text": "Ethanol"
+        },
+        {
+          "label": "D",
+          "text": "Chloroethane",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The parent has two carbon atoms and one chloro substituent."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What mass difference is expected between consecutive members of a homologous series?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 u"
+        },
+        {
+          "label": "B",
+          "text": "2 u"
+        },
+        {
+          "label": "C",
+          "text": "16 u"
+        },
+        {
+          "label": "D",
+          "text": "14 u",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "One CH₂ unit contributes 12 + 2 × 1 = 14 u."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Two successive members of the alcohol homologous series can have different boiling points while retaining chemically similar behaviour.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "They have the same functional group but different molecular masses."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Ethanoic acid and ethanol must belong to the same homologous series because both have two carbons.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Their functional groups are different."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Name CH₃CH₂COOH and CH₃CHO and identify their functional groups.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CH₃CH₂COOH is propanoic acid with a carboxyl group. CH₃CHO is ethanal with an aldehyde group.",
+      "explanation": "The suffix depends on the functional group and the carbon count sets the root."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Give the molecular formulas of the members of the alkene series containing two and three carbon atoms and state their difference.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Ethene is C₂H₄ and propene is C₃H₆. The second has one additional CH₂ unit.",
+      "explanation": "Open-chain alkenes with one double bond fit CₙH₂ₙ."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Name CH₃CH=CHCH₃ and explain how the name indicates the position of the double bond.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "But-2-ene. The longest chain has four carbons and the C=C bond starts at carbon 2.",
+      "explanation": "The number locates the multiple bond in the parent chain."
+    }
+  ]
+}

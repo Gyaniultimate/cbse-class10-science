@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What does the tangent to a magnetic field line show at a point?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The speed of the compass needle"
+        },
+        {
+          "label": "B",
+          "text": "The direction of electric current in every nearby wire"
+        },
+        {
+          "label": "C",
+          "text": "The direction a small compass's north pole points",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The strength of the field by itself"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Field line direction represents the local direction of the field."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A wire carries current directly out of the page towards you. What is the field-line direction around it as viewed by you?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clockwise"
+        },
+        {
+          "label": "B",
+          "text": "Radially outward"
+        },
+        {
+          "label": "C",
+          "text": "Radially inward"
+        },
+        {
+          "label": "D",
+          "text": "Anticlockwise",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Point the right thumb towards yourself and follow the curl of the fingers."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "When is the magnetic force on a current-carrying wire greatest for fixed current, length and field strength?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "When the wire is perpendicular to the field",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "When the wire is parallel to the field"
+        },
+        {
+          "label": "C",
+          "text": "When the wire is antiparallel to the field"
+        },
+        {
+          "label": "D",
+          "text": "At every angle equally"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The sideways force is greatest at a right angle."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which source supplies direct current under normal operation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A standard domestic AC outlet"
+        },
+        {
+          "label": "B",
+          "text": "An AC generator without rectification"
+        },
+        {
+          "label": "C",
+          "text": "A dry cell in a closed circuit",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A mains transformer secondary on AC"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The dry cell's terminal polarity stays fixed during ordinary use."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What is the basic purpose of an earth connection on a metal-cased appliance?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carry intended operating current in place of neutral"
+        },
+        {
+          "label": "B",
+          "text": "Increase supply voltage during normal use"
+        },
+        {
+          "label": "C",
+          "text": "Prevent the fuse from operating during faults"
+        },
+        {
+          "label": "D",
+          "text": "Provide a low-resistance path for fault current so protection can disconnect supply",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Earthing helps keep an exposed metal case close to earth potential."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Iron filings show an approximate pattern of the field, while a compass can also show which way the field points.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Filings align as pieces of temporary magnet, and a marked compass pole identifies direction."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Reversing current through a solenoid interchanges the ends that act as its north and south poles.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The magnetic field reverses with the current."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "State Fleming's left-hand rule and identify the direction represented by each finger.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Keep thumb, forefinger and middle finger mutually perpendicular. Forefinger gives field direction, middle finger conventional current and thumb force.",
+      "explanation": "The rule predicts the deflection of the conductor in the field."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Calculate the number of complete cycles and direction reversals in 0.2 s for a 50 Hz sinusoidal AC supply.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It completes 10 cycles corresponding to 20 direction reversals.",
+      "explanation": "Multiply time by frequency and use two direction changes per cycle."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Distinguish overloading from a short circuit in domestic wiring.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Overloading means loads demand more total current than a circuit is rated for. A short circuit is an unintended low-resistance connection that produces a large current.",
+      "explanation": "Both can heat wires, but arise from different conditions."
+    }
+  ]
+}

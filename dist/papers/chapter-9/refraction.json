@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A ray goes obliquely from air into glass of index 1.50. What happens at entry?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It slows and bends towards the normal",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It speeds up and bends towards the normal"
+        },
+        {
+          "label": "C",
+          "text": "It slows and bends away from the normal"
+        },
+        {
+          "label": "D",
+          "text": "It maintains its speed and always turns parallel to the interface"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Light slows on entering glass from air and the refracted angle to the normal is smaller."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "In a parallel-sided slab surrounded by air, how is the emergent ray related to the incident ray?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is parallel and may be laterally shifted",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It always lies on the incident line"
+        },
+        {
+          "label": "C",
+          "text": "It is perpendicular to the incident ray"
+        },
+        {
+          "label": "D",
+          "text": "It diverges permanently at twice the angle of incidence"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bending at the second face cancels the angular deviation."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Light speed in a material is 2.0 × 10⁸ m/s. With c = 3.0 × 10⁸ m/s, what is its absolute refractive index?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.50",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "0.67"
+        },
+        {
+          "label": "C",
+          "text": "2.00"
+        },
+        {
+          "label": "D",
+          "text": "6.00"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Absolute refractive index equals c/v."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "If sin i = 0.60 and sin r = 0.40 for a ray entering a material from air, what is the material's refractive index relative to air?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "1.50",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "0.67"
+        },
+        {
+          "label": "C",
+          "text": "0.20"
+        },
+        {
+          "label": "D",
+          "text": "1.00"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Snell's law gives n₂/n₁ = sin i/sin r."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "When a ray enters a different medium exactly along the normal, which change is possible?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Speed changes while direction remains the same",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Direction changes while speed must stay the same"
+        },
+        {
+          "label": "C",
+          "text": "Both direction and speed always remain unchanged"
+        },
+        {
+          "label": "D",
+          "text": "Direction turns through 90°"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Normal incidence gives zero angle on both sides."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "The refractive index of glass relative to water is the reciprocal of that of water relative to glass.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The two ratios compare the same optical speeds in opposite orders."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "For refraction into another transparent material, optical density is determined solely by mass density.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Optical density is related to the speed of light, and is not set by mass density alone."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A medium has absolute refractive index 1.25. Find the speed of light in it using c = 3.0 × 10⁸ m/s.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "2.4 × 10⁸ m/s.",
+      "explanation": "Use v = c/n and divide 3.0 × 10⁸ by 1.25."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain why an oblique ray emerging from a rectangular slab can be parallel to the incident ray without overlapping its line.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The parallel faces cause equal and opposite angular bending when the outside medium is the same on both sides. The path across the slab shifts the exit point.",
+      "explanation": "The result is lateral displacement without net angular deviation."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "If n for medium A is 1.6 and n for medium B is 1.2, compare light speeds and state the bending for an oblique ray entering B from A.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Light is faster in B, and the ray bends away from the normal if it refracts out.",
+      "explanation": "A smaller refractive index means a higher speed. The transmission qualification allows for total internal reflection at large angles."
+    }
+  ]
+}

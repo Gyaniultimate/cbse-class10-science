@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A wire is replaced by a wire of the same material and length but twice the cross-sectional area. What happens to R?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It doubles"
+        },
+        {
+          "label": "B",
+          "text": "It quadruples"
+        },
+        {
+          "label": "C",
+          "text": "It becomes half as large",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It stays unchanged"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "R is inversely proportional to area for a fixed length and resistivity."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "How do the resistances compare for same-material wires with dimensions A: L and a, B: 2L and a/2?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "B has twice the resistance of A"
+        },
+        {
+          "label": "B",
+          "text": "B has the same resistance as A"
+        },
+        {
+          "label": "C",
+          "text": "B has four times the resistance of A",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "B has one quarter of A's resistance"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Doubling length and halving area each double the resistance."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What is the SI unit of resistivity?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ω/m"
+        },
+        {
+          "label": "B",
+          "text": "V m⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "Ω m",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A m"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "From ρ = RA/L, the unit is Ω m²/m."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "When comparing same-size copper and nichrome wires at the same temperature, which quantity accounts for their different resistance?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Length"
+        },
+        {
+          "label": "B",
+          "text": "Cross-sectional area"
+        },
+        {
+          "label": "C",
+          "text": "Resistivity",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Charge of an electron"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Resistivity depends on the material and physical conditions."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A uniform wire is cut into three equal pieces. What is the resistance of each piece compared with the original?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Three times"
+        },
+        {
+          "label": "B",
+          "text": "Nine times"
+        },
+        {
+          "label": "C",
+          "text": "One third",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The same"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Each piece has one third of the original length and the same area."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "For equal length and material, doubling a wire's diameter makes its resistance one quarter as large.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The cross-sectional area increases by a factor of four."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Cutting a uniform conductor into shorter lengths changes the material's resistivity at the same temperature.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The dimensions change the resistance, while resistivity remains a material property."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Find the resistivity of a 5 m wire with area 0.5 mm² and resistance 2 Ω.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "2.0 × 10⁻⁷ Ω m.",
+      "explanation": "Use A = 5.0 × 10⁻⁷ m² and ρ = RA/L."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A wire is stretched uniformly to twice its length while its volume and resistivity stay constant. How does resistance change?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The resistance becomes four times as large.",
+      "explanation": "The area halves to preserve volume, so L/A increases by a factor of four."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why copper is useful for connecting wires and nichrome for heating elements.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Copper has low resistivity and minimises loss in connecting wires. Nichrome has higher resistivity and withstands high temperatures.",
+      "explanation": "The desirable material properties depend on the component's function."
+    }
+  ]
+}

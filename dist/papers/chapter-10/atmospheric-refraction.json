@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Why is a star near the horizon usually seen a little higher than its actual position?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its light bends through layers of air so the eye traces it back to a higher apparent position",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Earth's gravity moves the star up in the sky over a second"
+        },
+        {
+          "label": "C",
+          "text": "The eye lens enlarges only the vertical part of the image"
+        },
+        {
+          "label": "D",
+          "text": "Scattering removes the star's red colour only"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Refraction through air of varying optical density modifies the ray path."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What is a principal reason planets usually twinkle less than stars?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Their apparent disks average variations from several sightlines",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Planets never send light through Earth's atmosphere"
+        },
+        {
+          "label": "C",
+          "text": "Planet light moves more slowly in a vacuum"
+        },
+        {
+          "label": "D",
+          "text": "Planet surfaces produce only red light"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Stars are effectively point sources, while light from different parts of a planetary disk averages out fluctuations."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which change accounts for a star varying rapidly in apparent brightness?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Variations in air refractive index focus different amounts of light towards the observer",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The star repeatedly stops nuclear fusion for a second"
+        },
+        {
+          "label": "C",
+          "text": "The Earth's crust blocks it many times each second"
+        },
+        {
+          "label": "D",
+          "text": "Its diameter changes every time the observer blinks"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Turbulent air causes changes in ray paths and received intensity."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why can the Sun be visible just before it is geometrically above the horizon?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atmospheric refraction bends its rays towards the observer",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Only reflected moonlight arrives at that moment"
+        },
+        {
+          "label": "C",
+          "text": "The Sun's actual orbit jumps upwards"
+        },
+        {
+          "label": "D",
+          "text": "The Earth's rotation briefly reverses"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The apparent direction differs from the source's actual geometric direction."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Where is atmospheric refraction generally more apparent for a star at the same time and location?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Closer to the horizon",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Exactly overhead only"
+        },
+        {
+          "label": "C",
+          "text": "At a position independent of angle"
+        },
+        {
+          "label": "D",
+          "text": "Only behind a glass window"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Light near the horizon travels obliquely through a longer span of atmospheric layers."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Atmospheric refraction can lengthen the apparent time between sunrise and sunset.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "It makes the Sun appear above the horizon earlier at sunrise and later at sunset."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Twinkling proves that a star repeatedly changes its total light output over a few seconds.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Fluctuating refraction in Earth's atmosphere can cause the apparent changes."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain why a rising star's apparent position is usually different from its true position.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Its rays bend as they travel through layers of air of changing refractive index. The eye extends the arriving ray in a straight line, giving a higher apparent position.",
+      "explanation": "The observer sees the arrival direction and cannot directly see the curved path."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare the twinkling of a distant star and a planet under ordinary viewing conditions.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A star acts roughly as a point source, so atmospheric fluctuations strongly affect its brightness. A planet's apparent disk averages fluctuations from different directions.",
+      "explanation": "The same atmosphere acts on both but the apparent source sizes differ."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why can the solar disk appear somewhat flattened close to the horizon?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Light from the lower edge is refracted more than light from the upper edge. The lower edge appears lifted more, so the vertical extent shrinks.",
+      "explanation": "The degree of atmospheric refraction changes with elevation."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A charge of 150 C passes a point in 50 s. What is the average current?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.33 A"
+        },
+        {
+          "label": "B",
+          "text": "100 A"
+        },
+        {
+          "label": "C",
+          "text": "7500 A"
+        },
+        {
+          "label": "D",
+          "text": "3 A",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "I = Q/t = 150/50."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A source transfers 48 J to 8 C of charge. What is the potential difference?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "8 V"
+        },
+        {
+          "label": "B",
+          "text": "40 V"
+        },
+        {
+          "label": "C",
+          "text": "384 V"
+        },
+        {
+          "label": "D",
+          "text": "6 V",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Voltage is energy transferred per coulomb."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "How should a student connect an ammeter and voltmeter to measure a resistor's current and voltage?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both in series with the resistor"
+        },
+        {
+          "label": "B",
+          "text": "Both directly across the resistor"
+        },
+        {
+          "label": "C",
+          "text": "Ammeter across the resistor and voltmeter in series"
+        },
+        {
+          "label": "D",
+          "text": "Ammeter in series and voltmeter across the resistor",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The ammeter measures current through the resistor and the voltmeter measures potential difference between its terminals."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "In a metal wire outside a cell, how does electron drift compare with conventional current?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "They always point in the same direction"
+        },
+        {
+          "label": "B",
+          "text": "Their directions must be at 90°"
+        },
+        {
+          "label": "C",
+          "text": "Only electron drift has a direction"
+        },
+        {
+          "label": "D",
+          "text": "They point in opposite directions",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Conventional current is defined in the direction positive charge would move."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A circuit drawing has two wires crossing with no junction dot and a clear crossing-without-connection symbol. What should you infer?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The wires are not electrically joined at the crossing",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The wires are fused at the crossing"
+        },
+        {
+          "label": "C",
+          "text": "The crossing is a closed switch"
+        },
+        {
+          "label": "D",
+          "text": "The crossing is a voltmeter"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Diagram symbols distinguish a crossing from a circuit junction."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Opening the only switch in a simple single-loop circuit stops sustained current through its resistor.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The opening breaks the conducting path."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A voltmeter is placed in series because it measures the charge crossing a point per second.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "A voltmeter measures potential difference across two points and is connected in parallel."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A battery transfers 9 J of energy per coulomb. Calculate the energy transferred for 35 C and give the voltage.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "315 J is transferred, and the potential difference is 9 V.",
+      "explanation": "W = VQ = 9 × 35."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A steady 0.4 A flows for 3 minutes. Calculate the charge that passes a point and state the unit.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "72 C.",
+      "explanation": "Convert 3 minutes to 180 s, then use Q = It = 0.4 × 180."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Describe how to draw a battery, switch and resistor in a closed loop, with meters measuring current through and voltage across the resistor.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Put the battery, closed switch, resistor and ammeter in one series loop. Add a separate parallel branch with the voltmeter across the resistor.",
+      "explanation": "The voltmeter compares terminal potentials and the ammeter carries the loop current."
+    }
+  ]
+}

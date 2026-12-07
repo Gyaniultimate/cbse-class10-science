@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What is the basic purpose of an earth connection on a metal-cased appliance?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carry intended operating current in place of neutral"
+        },
+        {
+          "label": "B",
+          "text": "Increase supply voltage during normal use"
+        },
+        {
+          "label": "C",
+          "text": "Prevent the fuse from operating during faults"
+        },
+        {
+          "label": "D",
+          "text": "Provide a low-resistance path for fault current so protection can disconnect supply",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Earthing helps keep an exposed metal case close to earth potential."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why is a fuse or breaker installed in the live wire?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The neutral wire never carries current"
+        },
+        {
+          "label": "B",
+          "text": "The device will only work if earth is also disconnected"
+        },
+        {
+          "label": "C",
+          "text": "The live wire is always at earth potential"
+        },
+        {
+          "label": "D",
+          "text": "Opening the live connection isolates the downstream circuit from the live supply",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Disconnecting only neutral may leave a load connected to live voltage."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What happens during a short circuit between live and neutral?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The effective resistance suddenly rises to infinity"
+        },
+        {
+          "label": "B",
+          "text": "The appliance receives exactly zero current and the supply experiences no fault"
+        },
+        {
+          "label": "C",
+          "text": "Only the earth wire becomes a power source"
+        },
+        {
+          "label": "D",
+          "text": "A low-resistance path permits a very large current",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "High current can overheat wiring until protection disconnects it."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What can cause overloading even if appliances have no internal fault?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "An unplugged appliance changes its colour"
+        },
+        {
+          "label": "B",
+          "text": "A lamp is turned off using its switch"
+        },
+        {
+          "label": "C",
+          "text": "An earth wire is connected on a metal case"
+        },
+        {
+          "label": "D",
+          "text": "Several high-power loads share a circuit and draw too much total current",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Currents of parallel loads add in the supply conductors."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What is one function of a miniature circuit breaker?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Convert all AC to DC"
+        },
+        {
+          "label": "B",
+          "text": "Boost low domestic voltage under load"
+        },
+        {
+          "label": "C",
+          "text": "Replace insulation around bare conductors"
+        },
+        {
+          "label": "D",
+          "text": "Disconnect a circuit when excessive current flows",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Protective breakers open the circuit during a fault or overload."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A fuse is normally connected in series with the protected circuit.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The protected current must pass through the fuse for it to interrupt excessive current."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Earthing and overload protection perform exactly the same job and one can always replace the other.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Earthing provides a fault-current path, and protection disconnects excess current."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Distinguish overloading from a short circuit in domestic wiring.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Overloading means loads demand more total current than a circuit is rated for. A short circuit is an unintended low-resistance connection that produces a large current.",
+      "explanation": "Both can heat wires, but arise from different conditions."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Why should the metal body of an appliance be earthed in the classroom circuit model?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "If a live conductor touches the body, the earth path helps hold the case near earth potential and allows fault current to trip protection.",
+      "explanation": "This reduces the chance that a person becomes the main path for current."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A room's lamp and fan can be switched independently while each receives the mains voltage. Explain the arrangement.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "They are connected in separate parallel branches across the supply, with independent switches.",
+      "explanation": "Parallel branches have the same voltage and do not depend on one another for continuity."
+    }
+  ]
+}

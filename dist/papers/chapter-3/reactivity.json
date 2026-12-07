@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which oxide is amphoteric and can react with both acids and bases?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂O"
+        },
+        {
+          "label": "B",
+          "text": "CO₂"
+        },
+        {
+          "label": "C",
+          "text": "Al₂O₃",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "SO₂"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Aluminium oxide shows both acidic and basic behaviour."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Metal X displaces zinc from its salt, and zinc displaces iron. What relative order follows?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zn > X > Fe"
+        },
+        {
+          "label": "B",
+          "text": "Fe > Zn > X"
+        },
+        {
+          "label": "C",
+          "text": "X > Zn > Fe",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "X > Fe > Zn"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A displacement occurs in this comparison when the free metal is more reactive."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which result fits the reaction of magnesium with steam?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnesium chloride and oxygen form"
+        },
+        {
+          "label": "B",
+          "text": "Magnesium carbonate and oxygen form"
+        },
+        {
+          "label": "C",
+          "text": "Magnesium oxide and hydrogen form",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Only liquid magnesium forms"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hot magnesium reacts with steam to give MgO and H₂."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why is sodium stored under kerosene?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "To lower the density of sodium"
+        },
+        {
+          "label": "B",
+          "text": "To dissolve sodium into an ionic salt"
+        },
+        {
+          "label": "C",
+          "text": "To make sodium unreactive after removal"
+        },
+        {
+          "label": "D",
+          "text": "To keep it away from air and moisture",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The oil acts as a barrier to substances that react vigorously with sodium."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which metal gives no hydrogen with dilute HCl under ordinary conditions?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnesium"
+        },
+        {
+          "label": "B",
+          "text": "Zinc"
+        },
+        {
+          "label": "C",
+          "text": "Iron"
+        },
+        {
+          "label": "D",
+          "text": "Copper",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Copper lies below hydrogen in the reactivity series."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A strip of zinc displacing copper while copper fails to displace zinc supports zinc being more reactive.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The paired tests give complementary evidence for the same reactivity order."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Hydrogen is always released when any metal reacts with nitric acid.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Nitric acid is an oxidising acid and commonly gives nitrogen oxides instead of hydrogen."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Sodium and magnesium behave differently in cold water. Compare them and name a product common to their reactions with water or steam.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Sodium reacts vigorously with cold water. Magnesium reacts much more readily with hot water or steam. Both can give hydrogen.",
+      "explanation": "The difference shows sodium is more reactive under comparable conditions."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Write the balanced equation when iron reacts with dilute hydrochloric acid, and identify the salt.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Fe + 2HCl → FeCl₂ + H₂. Iron(II) chloride forms.",
+      "explanation": "Iron displaces hydrogen from this dilute acid."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why does aluminium usually resist further air corrosion even though it is reactive?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It rapidly forms a thin adherent aluminium oxide layer. This blocks continued contact of the underlying metal with air and moisture.",
+      "explanation": "The oxide passivates the surface."
+    }
+  ]
+}

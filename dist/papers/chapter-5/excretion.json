@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which substance is normally reclaimed from nephron fluid in healthy kidneys because the body needs it?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All urea"
+        },
+        {
+          "label": "B",
+          "text": "All excess water"
+        },
+        {
+          "label": "C",
+          "text": "All excess salts"
+        },
+        {
+          "label": "D",
+          "text": "Glucose",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Selective reabsorption returns useful molecules to the blood."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which sequence traces urine from its site of production to outside the body?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kidney → ureter → urinary bladder → urethra",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Kidney → urethra → ureter → urinary bladder"
+        },
+        {
+          "label": "C",
+          "text": "Urinary bladder → kidney → ureter → urethra"
+        },
+        {
+          "label": "D",
+          "text": "Kidney → artery → urinary bladder → ureter"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Urine is made by kidneys, transported by ureters and released through the urethra."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "If a person takes in very little water, what kidney adjustment conserves water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reabsorb more water from the filtrate",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Filter out all blood proteins"
+        },
+        {
+          "label": "C",
+          "text": "Release more dilute urine"
+        },
+        {
+          "label": "D",
+          "text": "Stop removing nitrogenous wastes completely"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Greater water reabsorption produces a smaller volume of more concentrated urine."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What allows blood waste to cross a dialysis membrane while blood cells remain in the blood?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Selective permeability and a concentration difference",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Active transport by dialysis fluid cells"
+        },
+        {
+          "label": "C",
+          "text": "A chemical bond between membrane and blood cells"
+        },
+        {
+          "label": "D",
+          "text": "An impermeable membrane with high pressure"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Small waste molecules diffuse through the membrane and larger components remain behind."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which plant process removes some wastes stored in older tissues?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Shedding old leaves",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Taking in carbon dioxide only"
+        },
+        {
+          "label": "C",
+          "text": "Translocating sugars to fruit only"
+        },
+        {
+          "label": "D",
+          "text": "Absorbing all of the soil solution"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Waste products can be isolated in tissues and shed as leaves fall."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "The first fluid filtered in a nephron has a different composition from final urine.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Tubule transport reabsorbs useful substances and adjusts water and solutes."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The ureter carries urine directly from the bladder to the outside of the body.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The urethra carries urine to the outside; a ureter connects a kidney to the bladder."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain the difference between filtration and selective reabsorption in a nephron.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Filtration moves water and small solutes out of blood into the nephron. Reabsorption returns needed water and solutes from the tubule to blood.",
+      "explanation": "The processes move material in opposite directions and serve different roles."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A sample of kidney filtrate contains glucose but final urine in a healthy person has little or none. Explain why.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Glucose passes into the initial filtrate and is normally reabsorbed in the tubule.",
+      "explanation": "Filtration alone does not determine what is lost from the body."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Give two ways in which plants handle metabolic wastes and an example of each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "They may store wastes as resins or gums in older tissues, and may remove wastes by shedding leaves or releasing substances into surrounding soil.",
+      "explanation": "Plants use several storage and disposal mechanisms without a kidney-like organ."
+    }
+  ]
+}

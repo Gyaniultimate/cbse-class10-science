@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pair is produced by reacting ethanoic acid with ethanol in acid-catalysed esterification?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethane and carbon dioxide"
+        },
+        {
+          "label": "B",
+          "text": "Ethyl ethanoate and water",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Sodium ethanoate and hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "Ethene and oxygen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The acid and alcohol combine to make an ester and eliminate water."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which observation identifies dilute ethanoic acid among samples of ethanol and ethanoic acid?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Complete mixing with water"
+        },
+        {
+          "label": "B",
+          "text": "Effervescence with sodium hydrogencarbonate",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "A colourless appearance"
+        },
+        {
+          "label": "D",
+          "text": "Evaporation on standing"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ethanoic acid liberates CO₂ from the bicarbonate."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why can concentrated pure ethanoic acid form crystals in a cool room?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dissolved sodium creates a salt"
+        },
+        {
+          "label": "B",
+          "text": "Its freezing point is around 17 °C",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It always reacts immediately with air"
+        },
+        {
+          "label": "D",
+          "text": "Its freezing point is below −100 °C"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pure ethanoic acid can solidify when the temperature is below its melting point."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "How does ethanol behave towards blue litmus under usual school test conditions?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It always turns it red as strongly as dilute HCl"
+        },
+        {
+          "label": "B",
+          "text": "It does not turn it red",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It turns it green due to copper ions"
+        },
+        {
+          "label": "D",
+          "text": "It gives a stable universal pH reading without water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ordinary ethanol does not show the acidic litmus reaction of ethanoic acid."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "An ester is hydrolysed with aqueous sodium hydroxide. Which products fit ethyl ethanoate?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanoic acid and methane"
+        },
+        {
+          "label": "B",
+          "text": "Ethanol and sodium ethanoate",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Ethene and sodium chloride"
+        },
+        {
+          "label": "D",
+          "text": "Ethanol and carbon dioxide"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Alkaline hydrolysis yields the alcohol and the carboxylate salt."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Vinegar can react with sodium hydrogencarbonate because vinegar contains ethanoic acid.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The acid reacts with bicarbonate to release CO₂."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Ethanol and ethanoic acid have identical reactions with sodium hydrogencarbonate because both contain an O–H bond.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The O–H in a carboxyl group has different acidic behaviour from the O–H in an alcohol group."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write the equation for ethanoic acid reacting with sodium hydrogencarbonate and name the salt.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂. The salt is sodium ethanoate.",
+      "explanation": "The acid converts bicarbonate into carbon dioxide and water."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Write the balanced esterification equation using formulas and name the ester.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. The ester is ethyl ethanoate.",
+      "explanation": "The ethyl group comes from ethanol and the ethanoate portion comes from ethanoic acid."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Give one property-based use each of ethanol and dilute ethanoic acid.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Ethanol acts as a solvent because it dissolves many substances. Dilute ethanoic acid is used in vinegar and gives it acidity.",
+      "explanation": "Each use follows from a characteristic property."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What is the equivalent resistance of 6 Ω and 3 Ω in parallel?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "2 Ω",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "9 Ω"
+        },
+        {
+          "label": "C",
+          "text": "4.5 Ω"
+        },
+        {
+          "label": "D",
+          "text": "3 Ω"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Add reciprocals: 1/6 + 1/3 = 1/2 Ω⁻¹."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Two resistors of 4 Ω and 8 Ω are separately across a 12 V battery. What is the total current?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "4.5 A",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "3 A"
+        },
+        {
+          "label": "C",
+          "text": "1.5 A"
+        },
+        {
+          "label": "D",
+          "text": "1 A"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Branch currents of 3 A and 1.5 A add."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What happens to the equivalent resistance when a third branch is connected in parallel?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It decreases",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It increases"
+        },
+        {
+          "label": "C",
+          "text": "It remains unchanged"
+        },
+        {
+          "label": "D",
+          "text": "It becomes the sum of the three resistances"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The extra branch increases total conductance."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "A 2 Ω resistor is in series with a parallel pair of 6 Ω resistors. What is the total resistance?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 Ω",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "2 Ω"
+        },
+        {
+          "label": "C",
+          "text": "8 Ω"
+        },
+        {
+          "label": "D",
+          "text": "14 Ω"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Two equal 6 Ω branches give 3 Ω, added to the series 2 Ω."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which relation holds for unequal resistors across the same two junctions?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "They have equal voltage drops",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "They must have equal branch currents"
+        },
+        {
+          "label": "C",
+          "text": "The source voltage divides in proportion to each resistance"
+        },
+        {
+          "label": "D",
+          "text": "The equivalent resistance exceeds the largest resistor"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Both branches connect to the same two potentials."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "The equivalent resistance of two positive resistances in parallel is smaller than either one alone.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The sum of their conductances exceeds each single conductance."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Disconnecting one of two parallel lamps always turns off the other lamp connected to the same ideal source.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The remaining lamp still has an independent path through the source."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Two branches of 12 Ω and 4 Ω are connected across 12 V. Find both currents, total current and effective resistance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Branch currents are 1 A and 3 A, total current is 4 A, and effective resistance is 3 Ω.",
+      "explanation": "The same 12 V applies to each branch and I(total) is the sum."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A 3 Ω resistor and a parallel pair of 4 Ω and 4 Ω are connected in series across 10 V. Find source current and the voltage across the pair.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The pair is 2 Ω and total is 5 Ω, so current is 2 A. The 2 Ω equivalent drops 4 V.",
+      "explanation": "Calculate the pair first, then treat it as a single series resistance."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain two advantages of wiring household lamps in parallel.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Each lamp receives the supply voltage, and each has its own path so switching one off leaves the others working.",
+      "explanation": "Independent branches make both outcomes possible."
+    }
+  ]
+}

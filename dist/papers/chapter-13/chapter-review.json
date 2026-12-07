@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pair includes one biotic and one abiotic pond component, respectively?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sunlight and fish"
+        },
+        {
+          "label": "B",
+          "text": "Algae and dissolved oxygen",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Water and sediment"
+        },
+        {
+          "label": "D",
+          "text": "Fish and aquatic plants"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Algae are living and dissolved oxygen is a nonliving environmental factor."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "In grass → grasshopper → frog → snake, what is the frog's trophic level?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "First"
+        },
+        {
+          "label": "B",
+          "text": "Second"
+        },
+        {
+          "label": "C",
+          "text": "Third",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Fourth"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Grass is level 1, the herbivore is level 2 and the frog is level 3."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A persistent chemical contaminates algae eaten by small fish, which are eaten by larger fish. Which group is likeliest to have the highest tissue concentration?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Algae"
+        },
+        {
+          "label": "B",
+          "text": "Water molecules with no organisms"
+        },
+        {
+          "label": "C",
+          "text": "All groups necessarily have the same concentration"
+        },
+        {
+          "label": "D",
+          "text": "Large fish",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "A slowly eliminated contaminant can become more concentrated at successive trophic levels."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why is stratospheric ozone beneficial for life at the surface?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It absorbs much of the harmful ultraviolet radiation",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It sharply increases the season's sunlight duration"
+        },
+        {
+          "label": "C",
+          "text": "It blocks all visible light but transmits UV"
+        },
+        {
+          "label": "D",
+          "text": "It removes every greenhouse gas in the troposphere"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Ozone shields organisms from part of the Sun's ultraviolet spectrum."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which household waste is most suitable for composting under appropriate conditions?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Broken glass"
+        },
+        {
+          "label": "B",
+          "text": "Metal foil"
+        },
+        {
+          "label": "C",
+          "text": "Vegetable peels",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A PVC bottle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Microorganisms can break down the organic matter in peels."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A garden managed by people can still be an ecosystem with interacting living and nonliving components.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Human management does not remove its biotic and abiotic interactions."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A consumer can occupy different trophic positions depending on the food it eats.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "An omnivore may eat producers or other consumers in different feeding paths."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Distinguish bioaccumulation and biomagnification using contaminated fish as an example.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A fish gradually retaining a chemical is bioaccumulation. Higher concentration in a large predatory fish than in its prey is biomagnification.",
+      "explanation": "The first describes an organism over time and the second compares feeding levels."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Describe a causal chain from CFC emissions to increased ultraviolet exposure at the surface.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Some CFCs reach the stratosphere and release reactive chlorine under UV light. Chlorine helps destroy ozone, so less incoming UV is absorbed.",
+      "explanation": "Depleting the protective ozone reduces UV shielding."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A home has vegetable peels, a clean glass jar and a broken plastic wrapper. Give a reasonable disposal or reuse choice for each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Compost the peels where practical, reuse the jar or send it to glass recycling, and follow local dry waste collection rules for the wrapper.",
+      "explanation": "Sorting by material helps route each item to a suitable treatment."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which condensed formula contains a carbon–carbon double bond?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃CH₂CH₃"
+        },
+        {
+          "label": "B",
+          "text": "CH₂=CHCH₃",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "CH₃CH₃"
+        },
+        {
+          "label": "D",
+          "text": "CH₄"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Propene has three carbon atoms and one C=C bond."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which pair represents structural isomers?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₄ and C₂H₆"
+        },
+        {
+          "label": "B",
+          "text": "CH₃CH₂CH₂CH₃ and (CH₃)₃CH",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "C₂H₄ and C₂H₆"
+        },
+        {
+          "label": "D",
+          "text": "C₃H₈ and CH₃CH₂CH₃"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The two butane structures share C₄H₁₀ but differ in connectivity."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which molecular formula fits an open-chain alkane with five carbon atoms?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "C₅H₁₀"
+        },
+        {
+          "label": "B",
+          "text": "C₅H₁₂",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "C₅H₈"
+        },
+        {
+          "label": "D",
+          "text": "C₅H₅"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "An open-chain alkane fits CₙH₂ₙ₊₂."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What distinguishes cyclohexane from hexane?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cyclohexane has one fewer carbon atom"
+        },
+        {
+          "label": "B",
+          "text": "Cyclohexane has a carbon ring and two fewer hydrogen atoms",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Cyclohexane has six carbon–carbon double bonds"
+        },
+        {
+          "label": "D",
+          "text": "Cyclohexane contains oxygen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Closing a ring replaces two terminal C–H bonds with one C–C bond."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which feature best supports a large number of stable carbon chains?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon typically forms only one bond"
+        },
+        {
+          "label": "B",
+          "text": "Carbon forms strong bonds with other carbon atoms",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Carbon cannot bond to hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "Carbon forms chains only of non-covalent ions"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Carbon can form stable chains, branches and rings by catenation."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A compound with only C–C single bonds can still have fewer hydrogen atoms than an open-chain alkane with the same carbon count if it contains a ring.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "A ring reduces the hydrogen count by two without requiring a multiple bond."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Two compounds are structural isomers merely because they have different counts of carbon atoms.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Structural isomers share a molecular formula but differ in connectivity."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write the condensed structures of the two isomers with formula C₄H₁₀.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CH₃CH₂CH₂CH₃ and CH₃CH(CH₃)CH₃.",
+      "explanation": "One chain is continuous and the other is branched."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare bonding in ethane and ethyne and relate the difference to their hydrogen counts.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Ethane has a C–C single bond and six hydrogens. Ethyne has a C≡C triple bond and two hydrogens.",
+      "explanation": "The extra shared pairs between carbons leave fewer bonds available for hydrogen."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain how tetravalency and catenation together account for a variety of carbon compounds.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Tetravalency allows carbon to form four covalent bonds. Catenation allows strong carbon–carbon bonding in chains, branches and rings.",
+      "explanation": "Many carbon skeletons and combinations with other elements become possible."
+    }
+  ]
+}

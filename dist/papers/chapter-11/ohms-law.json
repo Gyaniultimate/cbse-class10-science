@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A wire draws 0.3 A at 1.5 V at constant temperature. What current is expected at 4.5 V if the wire is ohmic?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.9 A",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "0.1 A"
+        },
+        {
+          "label": "C",
+          "text": "0.3 A"
+        },
+        {
+          "label": "D",
+          "text": "1.35 A"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tripling the voltage triples the current for an unchanged resistance."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What is the slope of a graph with voltage on the vertical axis and current on the horizontal axis for an ohmic resistor?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Resistance",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Reciprocal of resistance"
+        },
+        {
+          "label": "C",
+          "text": "Electrical power"
+        },
+        {
+          "label": "D",
+          "text": "Charge per second"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The slope ΔV/ΔI is R."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which data support ohmic behaviour at fixed temperature?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "1 V at 0.2 A and 2 V at 0.2 A"
+        },
+        {
+          "label": "B",
+          "text": "1 V at 0.2 A and 2 V at 0.4 A",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "1 V at 0.4 A and 2 V at 0.2 A"
+        },
+        {
+          "label": "D",
+          "text": "1 V at 0.2 A and 2 V at 0.6 A"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Only the first data pair keeps V/I constant at 5 Ω."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Two straight V-against-I lines pass through the origin. Line X is steeper. What follows?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "X represents lower resistance"
+        },
+        {
+          "label": "B",
+          "text": "X represents greater resistance",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Both represent the same resistance"
+        },
+        {
+          "label": "D",
+          "text": "Only Y can be an ohmic conductor"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Greater slope on that choice of axes means greater resistance."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why might an incandescent lamp give a curved V–I graph?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its battery always transfers zero energy"
+        },
+        {
+          "label": "B",
+          "text": "Its filament temperature and resistance change as current changes",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Its filament has fixed resistance at all temperatures"
+        },
+        {
+          "label": "D",
+          "text": "Its terminals always have equal potential during operation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Heating affects the filament's resistance."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "With current on the vertical axis and voltage on the horizontal axis, a straight-line slope equals 1/R for an ohmic resistor.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Switching the axes takes the reciprocal of the original slope."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A wire that obeys Ohm's law at constant temperature must keep the same resistance when heated strongly.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Ohm's law compares measurements with physical conditions such as temperature fixed."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A resistor gives 0.25 A at 2 V and 0.50 A at 4 V. Find its resistance and estimate the current at 6 V if conditions stay fixed.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The resistance is 8 Ω and the predicted current is 0.75 A.",
+      "explanation": "Both measured pairs give V/I = 8 Ω."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "State how you would recognise an ohmic resistor from a graph of V against I and find its resistance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Look for a straight line through the origin at constant temperature. Calculate the slope ΔV/ΔI.",
+      "explanation": "A constant slope expresses direct proportionality."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Resistors A and B draw 0.4 A and 0.2 A respectively at 6 V. Find both resistances and state which is greater.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A is 15 Ω and B is 30 Ω, so B is greater.",
+      "explanation": "At the same voltage, the lower current indicates the higher resistance."
+    }
+  ]
+}

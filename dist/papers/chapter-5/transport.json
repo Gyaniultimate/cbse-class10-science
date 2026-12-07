@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pathway is correct for blood moving from the heart to the lungs and back?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Left ventricle → aorta → lungs → right atrium"
+        },
+        {
+          "label": "B",
+          "text": "Right atrium → vena cava → lungs → aorta"
+        },
+        {
+          "label": "C",
+          "text": "Right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Left atrium → pulmonary veins → lungs → right ventricle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The right ventricle pumps to the lungs and oxygenated blood returns to the left atrium."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why is the wall of the left ventricle usually thicker than the right?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It receives air from the windpipe"
+        },
+        {
+          "label": "B",
+          "text": "It pumps into the pulmonary veins"
+        },
+        {
+          "label": "C",
+          "text": "It pumps blood through a longer systemic circuit at higher pressure",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It has no outlet valve"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The systemic circuit carries blood around the body."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which tissue mainly transports sugars from a mature leaf to a growing root?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Xylem"
+        },
+        {
+          "label": "B",
+          "text": "Epidermis"
+        },
+        {
+          "label": "C",
+          "text": "Phloem",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Guard cells"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Phloem translocates soluble products of photosynthesis to tissues that use or store them."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which mechanism is a major driver of daytime water movement through xylem in a tall plant?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Food movement through phloem"
+        },
+        {
+          "label": "B",
+          "text": "Active pumping by the stem like a heart"
+        },
+        {
+          "label": "C",
+          "text": "Vigorous evaporation from roots into soil"
+        },
+        {
+          "label": "D",
+          "text": "Transpiration pull",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Water loss from leaves creates tension in the continuous water column."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What is one function of valves in veins?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Adding oxygen to blood"
+        },
+        {
+          "label": "B",
+          "text": "Removing urea from blood"
+        },
+        {
+          "label": "C",
+          "text": "Pushing blood directly into alveoli"
+        },
+        {
+          "label": "D",
+          "text": "Preventing backflow under low pressure",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Valves support one-way movement towards the heart."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A pulmonary artery can carry oxygen-poor blood even though it is an artery.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Arteries are defined by carrying blood away from the heart."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Phloem transport always proceeds from the roots to the leaves regardless of which tissues produce sugars.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sugars move from sources to sinks, whose relative positions vary."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Track an oxygen molecule from the lungs to a foot muscle through the heart and major vessel types.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It enters lung capillaries, travels through pulmonary veins to the left atrium and left ventricle, then through the aorta and systemic arteries to muscle capillaries.",
+      "explanation": "Pulmonary and systemic circulation meet at the heart."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Contrast xylem and phloem by stating a cargo and usual direction or route for each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Xylem carries water and mineral ions mostly from roots to shoots. Phloem carries sugars from source tissues to sink tissues.",
+      "explanation": "Phloem flow may be upwards or downwards in different conducting tubes."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why a major decrease in transpiration can slow mineral transport to leaves.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Reduced evaporation weakens transpiration pull. Slower xylem flow carries dissolved mineral ions upward less quickly.",
+      "explanation": "Water and mineral ions share the xylem pathway."
+    }
+  ]
+}

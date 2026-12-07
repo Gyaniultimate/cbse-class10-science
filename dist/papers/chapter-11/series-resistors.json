@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What is the equivalent resistance of 3 Ω, 5 Ω and 7 Ω connected in series?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "35 Ω"
+        },
+        {
+          "label": "B",
+          "text": "5 Ω"
+        },
+        {
+          "label": "C",
+          "text": "1 Ω"
+        },
+        {
+          "label": "D",
+          "text": "15 Ω",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Series resistances add directly."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A 3 Ω resistor and a 6 Ω resistor are in series across 18 V. What is the voltage across the 6 Ω resistor?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "6 V"
+        },
+        {
+          "label": "B",
+          "text": "18 V"
+        },
+        {
+          "label": "C",
+          "text": "9 V"
+        },
+        {
+          "label": "D",
+          "text": "12 V",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The current is 18/9 = 2 A, and the drop is 2 × 6 = 12 V."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Two resistors carry 0.5 A in series. One measures 4 Ω and the total voltage is 6 V. Find the other resistor.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "12 Ω"
+        },
+        {
+          "label": "B",
+          "text": "4 Ω"
+        },
+        {
+          "label": "C",
+          "text": "2 Ω"
+        },
+        {
+          "label": "D",
+          "text": "8 Ω",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The series total is 6/0.5 = 12 Ω, leaving 8 Ω."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What happens when a third positive resistance is inserted in series with two resistors across a fixed battery?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Equivalent resistance falls and current rises"
+        },
+        {
+          "label": "B",
+          "text": "Current stays fixed and resistance falls"
+        },
+        {
+          "label": "C",
+          "text": "Current rises and equivalent resistance rises"
+        },
+        {
+          "label": "D",
+          "text": "Equivalent resistance rises and current falls",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "At fixed applied voltage, a greater resistance draws less current."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Across which component is the larger voltage drop in a series branch containing 2 Ω and 6 Ω resistors?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The 2 Ω component"
+        },
+        {
+          "label": "B",
+          "text": "Both equally"
+        },
+        {
+          "label": "C",
+          "text": "It depends on the order in the branch"
+        },
+        {
+          "label": "D",
+          "text": "The 6 Ω component",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Current is shared in series and the voltage drop is IR."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "If a resistor is removed leaving a gap in a single series loop, the other resistors no longer carry steady current.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The gap breaks the only continuous path."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A 2 Ω and an 8 Ω resistor in series carry four times more current through the 2 Ω resistor.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The same current passes through each part of the series branch."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Two series resistors of 3 Ω and 9 Ω connect to a 24 V ideal supply. Find current and both voltage drops.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "I = 2 A. The drops are 6 V and 18 V respectively.",
+      "explanation": "The total is 12 Ω and the voltage drops add to 24 V."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "An unknown resistor is put in series with 10 Ω. The circuit draws 0.5 A from 9 V. Find the unknown resistance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "8 Ω.",
+      "explanation": "The total is 9/0.5 = 18 Ω, so the unknown contributes 8 Ω."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Three equal resistors connected in series have a total of 27 Ω. Find the resistance of each and voltage per resistor across a 15 V source.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Each is 9 Ω and drops 5 V.",
+      "explanation": "Identical series resistors carry the same current and divide the voltage equally."
+    }
+  ]
+}

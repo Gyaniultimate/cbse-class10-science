@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which response is expected shortly after adrenaline is released in a frightening situation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heart rate rises and more blood is directed towards muscles",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Blood supply to skeletal muscles stops"
+        },
+        {
+          "label": "C",
+          "text": "Breathing becomes permanently absent"
+        },
+        {
+          "label": "D",
+          "text": "Blood sugar always falls immediately because of insulin"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Adrenaline prepares the body for rapid physical action."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which hormone normally lowers blood glucose after a meal?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Adrenaline"
+        },
+        {
+          "label": "C",
+          "text": "Thyroxine directly"
+        },
+        {
+          "label": "D",
+          "text": "Testosterone"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Insulin promotes glucose uptake and storage."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why can insufficient dietary iodine affect thyroid function?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iodine is used to make thyroxine",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Iodine converts blood glucose into insulin"
+        },
+        {
+          "label": "C",
+          "text": "Iodine carries nerve messages along motor neurons"
+        },
+        {
+          "label": "D",
+          "text": "Iodine is produced only by muscles"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Thyroxine synthesis requires iodine."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which feature distinguishes hormonal signalling from a direct nerve impulse to a muscle?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hormones can travel in blood to distant targets",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Hormones act only where two neurons touch"
+        },
+        {
+          "label": "C",
+          "text": "Hormones are always faster than electrical signalling"
+        },
+        {
+          "label": "D",
+          "text": "Hormones have no specific target cells"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Endocrine glands release chemicals into the bloodstream."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which response demonstrates feedback after insulin has lowered a high blood glucose level?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Insulin secretion can decrease as glucose returns towards normal",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Insulin secretion must continue increasing indefinitely"
+        },
+        {
+          "label": "C",
+          "text": "Glucose can never rise again"
+        },
+        {
+          "label": "D",
+          "text": "The pancreas switches to releasing thyroxine"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The stimulus for greater insulin secretion falls when blood glucose falls."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A circulating hormone may reach many tissues but primarily affects cells that can respond to it.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Target cells have the appropriate receptors or response machinery."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Reduced growth hormone output in childhood typically causes unusually rapid linear growth.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Insufficient growth hormone can reduce the growth rate."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain negative feedback in the control of blood sugar following a meal.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Rising blood sugar stimulates insulin release. Insulin helps lower it, reducing the stimulus for insulin secretion.",
+      "explanation": "The response counteracts the original change."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare one common advantage of nervous control with one advantage of hormonal control.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Nervous impulses can produce very rapid, targeted responses. Hormones can coordinate effects in several tissues over a longer time.",
+      "explanation": "The two systems work on different spatial and temporal scales."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Trace one way adrenaline helps a person respond to a sudden threat.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Adrenal glands release adrenaline into the blood. It increases heart and breathing rates, supporting oxygen supply to skeletal muscles.",
+      "explanation": "These changes prepare the body for immediate action."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Why does a side observer see a beam pass through dusty air?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clean air emits light by itself"
+        },
+        {
+          "label": "B",
+          "text": "Dust scatters some light sideways into the observer's eye",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "The beam is fully absorbed before it travels"
+        },
+        {
+          "label": "D",
+          "text": "All wavelengths speed up without changing direction"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The Tyndall effect makes a beam's path visible in a dispersion."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why does the clear daytime sky look blue to an observer away from the Sun?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The atmosphere emits blue light by burning oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Shorter visible wavelengths are scattered more strongly by air molecules",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Long red wavelengths are scattered most by air molecules"
+        },
+        {
+          "label": "D",
+          "text": "Air contains blue dye throughout its depth"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "More blue light is redirected from the solar beam into the viewer's line of sight."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What is one reason red is useful for distant warning signals in standard textbook reasoning?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red always travels faster than every colour in vacuum"
+        },
+        {
+          "label": "B",
+          "text": "Red is scattered less by fine atmospheric particles than shorter visible wavelengths",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Red is most strongly scattered by tiny air molecules"
+        },
+        {
+          "label": "D",
+          "text": "Red refracts only in warm air"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Its longer wavelength can make red light less susceptible to scattering along the path."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which sample best shows the Tyndall effect in a classroom comparison?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A clear sugar solution"
+        },
+        {
+          "label": "B",
+          "text": "Pure distilled water under the same lighting"
+        },
+        {
+          "label": "C",
+          "text": "A dilute milk-water mixture",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A uniformly transparent glass block viewed away from edges"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Colloidal particles scatter a visible fraction of the light."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why is the daytime sky dark to an observer on the Moon, away from direct sunlight?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Sun emits only ultraviolet light near the Moon"
+        },
+        {
+          "label": "B",
+          "text": "Lunar soil absorbs all sunlight before it reaches the observer"
+        },
+        {
+          "label": "C",
+          "text": "There is too little atmosphere to scatter appreciable sunlight into the line of sight",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "All sunlight bends around the Moon and misses its surface"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Without a substantial atmosphere, there is little diffuse sky light."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Scattering can let an observer see a beam from the side even when looking away from the source.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Particles redirect some of the light towards the observer."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "In ordinary air, long red wavelengths are scattered more strongly by molecules than short blue wavelengths.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The shorter visible wavelengths scatter more strongly in this regime."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Compare what is seen when the same light beam passes through a clear salt solution and a dilute milk suspension.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The path is much more visible in diluted milk because colloidal particles scatter the beam. The salt solution gives little visible side scattering.",
+      "explanation": "The particles of a true solution are too small to produce a strong classroom Tyndall effect."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Why can the Sun appear red near the horizon? Use path length and scattering in your explanation.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Sunlight travels through a longer path in air. More short-wavelength light scatters out of the direct beam, leaving a greater fraction of red light.",
+      "explanation": "Red wavelengths are scattered less by the fine particles and molecules."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why small atmospheric molecules and larger cloud droplets can give different sky colours.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Small molecules preferentially scatter shorter visible wavelengths. Larger cloud droplets scatter visible wavelengths more evenly, so bright clouds commonly appear white.",
+      "explanation": "The wavelength dependence changes with particle size."
+    }
+  ]
+}

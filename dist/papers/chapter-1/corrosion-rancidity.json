@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "An iron nail rusts fastest in which setup?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Covered with dry oil in a sealed jar"
+        },
+        {
+          "label": "B",
+          "text": "In dry air with a drying agent"
+        },
+        {
+          "label": "C",
+          "text": "In boiled water covered with oil"
+        },
+        {
+          "label": "D",
+          "text": "Partly immersed in ordinary aerated water",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "With ordinary water and exposed air, both moisture and oxygen are available."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why does an intact paint layer slow rusting?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It converts the iron into zinc"
+        },
+        {
+          "label": "B",
+          "text": "It cools the metal below freezing"
+        },
+        {
+          "label": "C",
+          "text": "It causes iron to evaporate"
+        },
+        {
+          "label": "D",
+          "text": "It limits contact with water and oxygen",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Paint forms a physical barrier to the reactants needed for rusting."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What is the main purpose of nitrogen in an unopened packet of crisps?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neutralise excess acid"
+        },
+        {
+          "label": "B",
+          "text": "Increase the oxygen supply"
+        },
+        {
+          "label": "C",
+          "text": "Dissolve water in the snacks"
+        },
+        {
+          "label": "D",
+          "text": "Reduce oxidation of oils",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Nitrogen displaces much of the oxygen in the pack."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which storage change most directly reduces rancidity in ground nuts?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Keeping them open beside a warm window"
+        },
+        {
+          "label": "B",
+          "text": "Grinding them finer and spreading them out"
+        },
+        {
+          "label": "C",
+          "text": "Storing them uncovered near a heater"
+        },
+        {
+          "label": "D",
+          "text": "Keeping them refrigerated in a sealed container",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Lower temperature slows oxidation and a sealed container limits oxygen exchange."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A silver ornament blackens even though it is dry. Which surface product commonly accounts for this?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Silver sulfide",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Silver chloride"
+        },
+        {
+          "label": "C",
+          "text": "Sodium sulfide"
+        },
+        {
+          "label": "D",
+          "text": "Iron oxide"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Sulfur-containing gases in air can tarnish silver as Ag₂S."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "An intact coating of grease can help protect an iron tool by separating it from moisture.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The barrier also limits oxygen contact and slows rusting."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Oxidative rancidity is prevented by increasing the exposure of oily food to air.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "More oxygen exposure can promote oxidation of fats and oils."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "One nail is in dry air and another is in aerated water. Predict which rusts faster and state the conditions responsible.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The nail in aerated water rusts faster. Iron needs both water and oxygen to rust.",
+      "explanation": "In dry air, moisture is missing even though oxygen is available."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain why tightly sealing a bottle of cooking oil and storing it in a cool cupboard helps preserve it.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Sealing limits renewed oxygen supply, and cooler storage slows oxidation of the oil.",
+      "explanation": "Rancid odours develop more slowly when oxidation is suppressed."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why can a painted iron railing rust at a deep scratch, and how does touching up the scratch help?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The scratch exposes iron to air and moisture. New paint restores the barrier.",
+      "explanation": "Corrosion can start at defects that allow the reactants to reach the metal."
+    }
+  ]
+}

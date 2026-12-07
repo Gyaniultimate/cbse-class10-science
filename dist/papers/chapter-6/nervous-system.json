@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What carries the signal across a typical chemical synapse?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red blood cells transferred to the next neuron"
+        },
+        {
+          "label": "B",
+          "text": "Chemical messengers released by one neuron",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Direct contact between the nuclei of neurons"
+        },
+        {
+          "label": "D",
+          "text": "Contraction of the receiving axon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Neurotransmitters cross the small synaptic gap."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which pathway best describes a simple withdrawal reflex?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Muscle → sensory neuron → skin → motor neuron"
+        },
+        {
+          "label": "B",
+          "text": "Receptor → sensory neuron → spinal cord → motor neuron → muscle",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Brain → receptor → blood → muscle"
+        },
+        {
+          "label": "D",
+          "text": "Receptor → muscle → spinal cord → sensory neuron"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A short spinal circuit can trigger movement promptly."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which region most directly coordinates posture and balance?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Medulla"
+        },
+        {
+          "label": "B",
+          "text": "Hypothalamus"
+        },
+        {
+          "label": "C",
+          "text": "Cerebellum",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Spinal sensory receptor"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The cerebellum refines and coordinates movement and posture."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What protects the spinal cord from mechanical injury?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ribs alone"
+        },
+        {
+          "label": "B",
+          "text": "The cerebellum"
+        },
+        {
+          "label": "C",
+          "text": "The vertebral column",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The small intestine"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The spinal cord runs inside the vertebral canal."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which action most directly illustrates a response from a motor neuron to an effector?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A skin receptor detects heat"
+        },
+        {
+          "label": "B",
+          "text": "A cell in the eye detects light"
+        },
+        {
+          "label": "C",
+          "text": "A forearm muscle contracts on receiving a nerve signal",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A receptor sends sensory information towards the spinal cord"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Motor output reaches an effector such as a muscle."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A foot can begin withdrawing from a sharp stimulus before a person consciously recognises the pain.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The spinal reflex can be initiated while information also travels to the brain."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Nervous impulses normally pass along a neuron from an axon terminal directly back to its own dendrites.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Typical impulse flow is from the receptive end towards the axon terminals."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Trace a signal from contact with a hot object to contraction of an arm muscle, naming the two neuron types.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A receptor activates a sensory neuron leading to the spinal cord. A spinal circuit activates a motor neuron leading to the muscle.",
+      "explanation": "This reflex arc reduces the time required for withdrawal."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Distinguish a voluntary action from a reflex with an example of each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Deliberately picking up a pencil is voluntary. Pulling away from a hot surface is a rapid automatic reflex.",
+      "explanation": "Voluntary actions involve conscious choice and reflexes can occur without it."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain two different roles played by the cerebellum and medulla.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The cerebellum coordinates balance and precision. The medulla helps regulate involuntary functions such as breathing and blood pressure.",
+      "explanation": "Both are parts of the hindbrain with distinct functions."
+    }
+  ]
+}

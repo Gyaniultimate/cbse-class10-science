@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Where does fertilisation usually occur in humans?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "An oviduct",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The ovary"
+        },
+        {
+          "label": "C",
+          "text": "The uterus lining"
+        },
+        {
+          "label": "D",
+          "text": "The vagina"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The egg released from an ovary meets sperm in an oviduct."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which structure supports exchange between maternal blood and the developing embryo?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Placenta",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Vas deferens"
+        },
+        {
+          "label": "C",
+          "text": "Urinary bladder"
+        },
+        {
+          "label": "D",
+          "text": "Fallopian tube cilia"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The placenta transfers nutrients and oxygen and allows fetal wastes to move to the maternal side."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why do the testes ordinarily lie outside the abdominal cavity in the scrotum?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sperm formation is supported by a slightly lower temperature",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Sperm need exposure to daylight"
+        },
+        {
+          "label": "C",
+          "text": "The testes cannot receive blood inside the body"
+        },
+        {
+          "label": "D",
+          "text": "The scrotum supplies the embryo with nutrients"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The cooler location helps support normal sperm production."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which change causes menstruation when pregnancy does not occur?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The thickened uterine lining breaks down and is shed",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The vaginal wall changes into a placenta"
+        },
+        {
+          "label": "C",
+          "text": "The ovary begins producing sperm"
+        },
+        {
+          "label": "D",
+          "text": "The oviduct detaches from the uterus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The cycle ends with shedding of the lining prepared for possible implantation."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which contraceptive method can also reduce the risk of sexually transmitted infections when used correctly?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Condoms",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Copper IUD alone"
+        },
+        {
+          "label": "C",
+          "text": "Oral contraceptive pills alone"
+        },
+        {
+          "label": "D",
+          "text": "Vasectomy alone"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "A condom acts as a physical barrier to exchange of bodily fluids."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Fertilisation in an oviduct and implantation in the uterus are distinct events.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The developing embryo reaches the uterus after fertilisation."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The role of a vasectomy is to stop sperm production by removing the testes.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "It blocks sperm transport by interrupting the vas deferens."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Trace the path of a human egg from release to the likely location of implantation following fertilisation.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "An ovary releases the egg into an oviduct. If fertilisation occurs there, the developing embryo moves to the uterus and implants in its lining.",
+      "explanation": "The location of fertilisation differs from that of implantation."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "State two functions of the placenta in supporting a developing embryo.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It allows nutrients and oxygen to pass to the embryo and helps transfer carbon dioxide and other wastes towards the maternal circulation.",
+      "explanation": "Exchange occurs across the placental interface."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Compare a barrier method of contraception with an oral contraceptive in terms of how each can prevent pregnancy.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A condom acts as a physical barrier to sperm. Hormonal oral contraceptives can suppress ovulation.",
+      "explanation": "The methods act at different points in reproduction."
+    }
+  ]
+}

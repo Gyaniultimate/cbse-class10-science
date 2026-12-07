@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A concave mirror has focal length −15 cm. An object is 30 cm in front. What is v?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "+30 cm"
+        },
+        {
+          "label": "B",
+          "text": "−10 cm"
+        },
+        {
+          "label": "C",
+          "text": "−45 cm"
+        },
+        {
+          "label": "D",
+          "text": "−30 cm",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Substituting in 1/f = 1/v + 1/u gives v = −30 cm."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A convex mirror has f = +20 cm and u = −20 cm. What is v?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "−10 cm"
+        },
+        {
+          "label": "B",
+          "text": "+20 cm"
+        },
+        {
+          "label": "C",
+          "text": "−40 cm"
+        },
+        {
+          "label": "D",
+          "text": "+10 cm",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "1/v = 1/20 + 1/20 = 1/10."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "With the usual Cartesian convention and incident rays moving left to right, what sign is the object distance for a real object to the left of the pole?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Positive"
+        },
+        {
+          "label": "B",
+          "text": "Always zero"
+        },
+        {
+          "label": "C",
+          "text": "It depends only on object height"
+        },
+        {
+          "label": "D",
+          "text": "Negative",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Distances measured opposite to incident light are negative."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "A mirror gives m = −0.5. What does that tell us?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The image is erect and half the object's height"
+        },
+        {
+          "label": "B",
+          "text": "The image is inverted and twice the object's height"
+        },
+        {
+          "label": "C",
+          "text": "The image is erect and twice the object's height"
+        },
+        {
+          "label": "D",
+          "text": "The image is inverted and half the object's height",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The sign gives orientation and the magnitude gives the size ratio."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A spherical mirror has radius of curvature of magnitude 36 cm. What is the magnitude of its focal length?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "36 cm"
+        },
+        {
+          "label": "B",
+          "text": "72 cm"
+        },
+        {
+          "label": "C",
+          "text": "12 cm"
+        },
+        {
+          "label": "D",
+          "text": "18 cm",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "For the school spherical-mirror model, f = R/2."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "For fixed object position, a positive mirror magnification means image and object have the same orientation.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The magnification equals image height divided by object height."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The mirror formula for Cartesian distances is 1/f = 1/v − 1/u.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The mirror formula is 1/f = 1/v + 1/u."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A 3 cm object is 24 cm in front of a concave mirror with focal length 8 cm. Find the image distance and height.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "v = −12 cm. m = −v/u = −0.5, so image height is −1.5 cm.",
+      "explanation": "With f = −8 cm and u = −24 cm, 1/v = −1/8 + 1/24 = −1/12."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A 5 cm object has a virtual image of height 2 cm in a mirror. The object is 30 cm in front. Find m and v.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "m = +0.4 and v = +12 cm.",
+      "explanation": "Using m = −v/u and u = −30 cm gives a positive distance behind the mirror."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "For a concave mirror with f = −12 cm, an object is at u = −8 cm. Find v and interpret its sign.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "v = +24 cm, so the virtual image is behind the mirror.",
+      "explanation": "1/v = −1/12 + 1/8 = 1/24."
+    }
+  ]
+}

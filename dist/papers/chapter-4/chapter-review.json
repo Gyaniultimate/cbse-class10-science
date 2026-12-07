@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "How many electron pairs are shared between the two atoms in an O₂ molecule?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One"
+        },
+        {
+          "label": "C",
+          "text": "Three"
+        },
+        {
+          "label": "D",
+          "text": "Four"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "An oxygen molecule contains a double covalent bond."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which condensed formula contains a carbon–carbon double bond?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "CH₃CH₂CH₃"
+        },
+        {
+          "label": "B",
+          "text": "CH₂=CHCH₃",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "CH₃CH₃"
+        },
+        {
+          "label": "D",
+          "text": "CH₄"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Propene has three carbon atoms and one C=C bond."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which pair differs by one CH₂ unit and is in the same homologous series?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanol and ethanal"
+        },
+        {
+          "label": "B",
+          "text": "Ethanoic acid and ethanol"
+        },
+        {
+          "label": "C",
+          "text": "Ethanol and propanol",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Ethene and ethyne"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Successive alcohols retain the hydroxyl group and differ by CH₂."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What causes a yellow, sooty flame when an otherwise clean-burning fuel burns with restricted oxygen?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Complete combustion produces only carbon particles"
+        },
+        {
+          "label": "B",
+          "text": "Excess oxygen condenses as yellow droplets"
+        },
+        {
+          "label": "C",
+          "text": "Water evaporates into solid carbon"
+        },
+        {
+          "label": "D",
+          "text": "Incomplete combustion leaves hot carbon particles",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Incomplete combustion can leave incandescent carbon particles."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which pair is produced by reacting ethanoic acid with ethanol in acid-catalysed esterification?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethane and carbon dioxide"
+        },
+        {
+          "label": "B",
+          "text": "Ethyl ethanoate and water",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Sodium ethanoate and hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "Ethene and oxygen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The acid and alcohol combine to make an ester and eliminate water."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A soap micelle can help carry a tiny grease droplet away in rinse water.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Its outer water-attracting surface helps disperse the grease."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A carbon atom may complete its outer shell by sharing an electron pair with each of four other atoms.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Methane is an example of four shared electron pairs around carbon."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write the condensed structures of the two isomers with formula C₄H₁₀.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CH₃CH₂CH₂CH₃ and CH₃CH(CH₃)CH₃.",
+      "explanation": "One chain is continuous and the other is branched."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Name CH₃CH₂COOH and CH₃CHO and identify their functional groups.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CH₃CH₂COOH is propanoic acid with a carboxyl group. CH₃CHO is ethanal with an aldehyde group.",
+      "explanation": "The suffix depends on the functional group and the carbon count sets the root."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Write the balanced equation for complete combustion of propane. Contrast the products with those possible in limited oxygen.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Limited oxygen can give carbon monoxide and soot.",
+      "explanation": "Complete combustion converts carbon to CO₂, while incomplete combustion may stop short of that."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which difference between siblings who share the same parents could be inherited?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A scar from a bicycle fall"
+        },
+        {
+          "label": "B",
+          "text": "A language learned at school"
+        },
+        {
+          "label": "C",
+          "text": "Muscle developed through exercise"
+        },
+        {
+          "label": "D",
+          "text": "A difference in natural hair texture",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Inherited differences result from genetic information passed through gametes."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A beetle population includes both light and dark beetles. What makes it likelier that the population persists if background colour changes?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every beetle changes its genes at the same moment"
+        },
+        {
+          "label": "B",
+          "text": "All predators become unable to see permanently"
+        },
+        {
+          "label": "C",
+          "text": "One variety was guaranteed to survive in every environment"
+        },
+        {
+          "label": "D",
+          "text": "Some individuals already have a colour better suited to the new background",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pre-existing heritable variation can help a population cope with environmental change."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why may two children in one family have different combinations of inherited traits?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each child receives genes from only one parent"
+        },
+        {
+          "label": "B",
+          "text": "A child changes all its genes by growing taller"
+        },
+        {
+          "label": "C",
+          "text": "Blood type depends exclusively on diet"
+        },
+        {
+          "label": "D",
+          "text": "They receive different combinations of genes through their parents' gametes",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Different gametes can carry different combinations of alleles."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which comparison explains why repeated reproduction can build up variation over generations?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All earlier variation disappears before DNA is copied"
+        },
+        {
+          "label": "B",
+          "text": "Every generation always reproduces by exact cloning"
+        },
+        {
+          "label": "C",
+          "text": "New variation is created only after traits cannot be inherited"
+        },
+        {
+          "label": "D",
+          "text": "New differences can occur on top of differences inherited earlier",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Variation can accumulate when inherited differences persist and new ones arise."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A population contains more individuals with trait A than trait B. What can be concluded from frequency alone?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A must be dominant"
+        },
+        {
+          "label": "B",
+          "text": "B cannot be inherited"
+        },
+        {
+          "label": "C",
+          "text": "B cannot improve survival in a new environment"
+        },
+        {
+          "label": "D",
+          "text": "A is more common in that population at that time",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Frequency alone does not establish genetic dominance or fitness."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A recessive inherited trait can pass through generations even if some individuals carrying its allele do not show it.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "A dominant allele can mask a recessive allele in a heterozygote."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A parent's acquired scar is transmitted through gametes because it alters the shape of body tissue.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The change to skin does not generally change inherited DNA in gametes."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Use an example to distinguish a potentially inherited trait from a change acquired during an individual's life.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Natural eye colour is influenced by inherited genes; a suntan is acquired after light exposure.",
+      "explanation": "An acquired change need not be encoded in gametes."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain why observing trait A in most individuals does not prove it is genetically dominant.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Dominance describes allele expression in a heterozygote. Frequency can arise from the history or circumstances of a population.",
+      "explanation": "A controlled cross or genetic evidence is required to determine dominance."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why can offspring inherit information from both parents without receiving twice the usual chromosome count?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Each parent contributes a gamete with half the usual chromosome set. Fusion restores the standard diploid count.",
+      "explanation": "Reduction during gamete formation balances fertilisation."
+    }
+  ]
+}

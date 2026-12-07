@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which household waste is most suitable for composting under appropriate conditions?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Broken glass"
+        },
+        {
+          "label": "B",
+          "text": "Metal foil"
+        },
+        {
+          "label": "C",
+          "text": "Vegetable peels",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A PVC bottle"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Microorganisms can break down the organic matter in peels."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why can biodegradable waste still cause problems if dumped in excessive quantities?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It becomes completely inert on disposal"
+        },
+        {
+          "label": "B",
+          "text": "It cannot interact with microorganisms"
+        },
+        {
+          "label": "C",
+          "text": "Its decomposition can consume oxygen or produce unpleasant and harmful gases",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It creates new mineral elements from nothing"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Biodegradability does not eliminate impacts from unmanaged decomposition."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What is a direct benefit of separating wet food waste from dry recyclables?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes all waste disposable in drains"
+        },
+        {
+          "label": "B",
+          "text": "It changes plastic into biodegradable matter instantly"
+        },
+        {
+          "label": "C",
+          "text": "It allows composting and reduces contamination of recyclable materials",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It prevents decomposition even in a composter"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Segregation enables suitable treatment for each waste stream."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which example primarily reduces waste at its source?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Collecting single-use bottles for disposal"
+        },
+        {
+          "label": "B",
+          "text": "Mixing all bottles with food scraps"
+        },
+        {
+          "label": "C",
+          "text": "Carrying an existing refillable bottle",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Wrapping each new bottle in extra plastic"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Avoiding new single-use purchases reduces the waste produced."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why is littering with plastic film a long-term problem?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It becomes plant nutrient within hours"
+        },
+        {
+          "label": "B",
+          "text": "It reacts immediately with sunlight to become pure water"
+        },
+        {
+          "label": "C",
+          "text": "It decomposes slowly and may fragment while persisting in the environment",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It always becomes harmless after one rain"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Persistent plastic can build up and affect living organisms."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Clean glass does not biodegrade readily, but it can still be recyclable.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Recycling and biological decomposability are different properties."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Composting is suited equally to food scraps and ordinary polyethylene film.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Typical polyethylene film does not biodegrade in a household compost system."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A home has vegetable peels, a clean glass jar and a broken plastic wrapper. Give a reasonable disposal or reuse choice for each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Compost the peels where practical, reuse the jar or send it to glass recycling, and follow local dry waste collection rules for the wrapper.",
+      "explanation": "Sorting by material helps route each item to a suitable treatment."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare reducing waste and recycling by using a reusable bag and a collected paper bag as examples.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A reusable bag can prevent a new bag from being used. Recycling a discarded paper bag processes material after it becomes waste.",
+      "explanation": "Reducing acts before waste is created."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain what makes fallen leaves biodegradable and why an aluminium can needs a different disposal route.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Microorganisms can break down leaf material. Aluminium does not biodegrade readily and can be collected for metal recycling.",
+      "explanation": "Different material properties call for different treatment."
+    }
+  ]
+}

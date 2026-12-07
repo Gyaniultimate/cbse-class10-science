@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which colour commonly deviates most on passing through a glass prism?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red"
+        },
+        {
+          "label": "B",
+          "text": "Yellow"
+        },
+        {
+          "label": "C",
+          "text": "Orange"
+        },
+        {
+          "label": "D",
+          "text": "Violet",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Typical glass has a larger refractive index for violet than for red light."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What causes a prism to split white light into a spectrum?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The glass absorbs every colour except white"
+        },
+        {
+          "label": "B",
+          "text": "The glass changes all frequencies to the same value"
+        },
+        {
+          "label": "C",
+          "text": "The light reflects only from a metal coating"
+        },
+        {
+          "label": "D",
+          "text": "The refractive index varies with wavelength",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Different colours refract through different angles."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What is the role of a second inverted prism placed correctly after the first?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It changes red light into violet by heating it"
+        },
+        {
+          "label": "B",
+          "text": "It blocks every wavelength except green"
+        },
+        {
+          "label": "C",
+          "text": "It changes the first prism into a lens"
+        },
+        {
+          "label": "D",
+          "text": "It recombines the dispersed colours into white light",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Opposite dispersion can undo the separation."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which sequence accounts for a primary rainbow from a water droplet?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Absorption on entry, emission of white light, then scattering in fog"
+        },
+        {
+          "label": "B",
+          "text": "Reflection from the droplet surface only"
+        },
+        {
+          "label": "C",
+          "text": "Dispersion only when the droplet evaporates"
+        },
+        {
+          "label": "D",
+          "text": "Refraction and dispersion on entry, internal reflection, then refraction on exit",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "A primary rainbow uses one internal reflection together with refraction at entry and exit."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "How does a prism differ from a parallel-sided glass slab when both are surrounded by air?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It cannot refract light"
+        },
+        {
+          "label": "B",
+          "text": "Its emergent ray must be parallel to the incident ray for all inclinations"
+        },
+        {
+          "label": "C",
+          "text": "It separates light because its glass is always opaque"
+        },
+        {
+          "label": "D",
+          "text": "Its nonparallel faces give a net angular deviation",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The second face is at a different angle, so the first refraction is not cancelled."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A beam containing only one wavelength can deviate at a prism without giving a multicolour spectrum.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Refraction changes its direction; dispersion needs a range of wavelengths."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "An observer looking for a primary rainbow normally faces the Sun.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Sun is behind the observer and illuminated droplets are in front."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain why red and violet follow different paths in a glass prism.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Glass has different refractive indices for the two colours. Violet usually refracts more and has greater overall deviation.",
+      "explanation": "Dispersion comes from the dependence of refraction on wavelength."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A first prism creates a spectrum and a second prism produces a white patch. What do those observations imply?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "White light contains a range of colours. The second prism brings the separated colours back together.",
+      "explanation": "The experiment demonstrates both dispersion and recombination."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why an oblique ray leaving a prism is often angularly deviated, while a ray leaving a rectangular slab is parallel to its original direction.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Prism faces are inclined, so the second bending does not cancel the first. Parallel slab faces with the same outside medium give cancelling angular deviations.",
+      "explanation": "The surface orientations determine how the two refractions combine."
+    }
+  ]
+}

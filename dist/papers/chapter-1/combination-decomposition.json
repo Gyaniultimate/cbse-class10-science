@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which observation indicates that adding water to quicklime is exothermic?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The mass of the closed system increases"
+        },
+        {
+          "label": "B",
+          "text": "The beaker becomes warm",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "The temperature falls steadily"
+        },
+        {
+          "label": "D",
+          "text": "The oxygen fraction of air increases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Formation of calcium hydroxide releases heat."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A compound breaks apart only when electricity passes through it. Which description fits?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thermal combination"
+        },
+        {
+          "label": "B",
+          "text": "Electrolytic decomposition",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Photochemical combination"
+        },
+        {
+          "label": "D",
+          "text": "Double displacement"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "An electric current supplies energy to decompose the compound."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "In 2AgBr → 2Ag + Br₂, which change darkens the sample in light?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Formation of more AgBr"
+        },
+        {
+          "label": "B",
+          "text": "Formation of metallic silver",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Condensation of water"
+        },
+        {
+          "label": "D",
+          "text": "Absorption of oxygen by bromine"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Light decomposes AgBr and the fine silver particles darken it."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which pair labels CaCO₃ → CaO + CO₂ correctly?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Combination and heat release"
+        },
+        {
+          "label": "B",
+          "text": "Decomposition and heat input",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Displacement and light input"
+        },
+        {
+          "label": "D",
+          "text": "Precipitation and electricity input"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Heating limestone splits one compound into two products."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which change is both a reaction of combination and accompanied by heat release?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ice melting into liquid water"
+        },
+        {
+          "label": "B",
+          "text": "Carbon burning fully to form carbon dioxide",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Water undergoing electrolysis"
+        },
+        {
+          "label": "D",
+          "text": "Calcium carbonate splitting on heating"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Carbon and oxygen form one product and combustion releases heat."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "In a combination reaction, more than one reactant can form a single compound.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Formation of one product from multiple reactants is the defining pattern."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A decomposition reaction must be thermal because a single reactant cannot respond to other forms of energy.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Light or electricity can drive some decomposition reactions."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Classify 2H₂ + O₂ → 2H₂O and explain the classification using reactant and product counts.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It is combination. Hydrogen and oxygen form one chemical product, water.",
+      "explanation": "A coefficient of 2 represents an amount of water and does not create a second chemical product."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A heated metal carbonate leaves a solid oxide and gives a gas that turns limewater milky. Identify the gas and reaction class.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The gas is carbon dioxide and the reaction is thermal decomposition.",
+      "explanation": "Heating a carbonate can split it into the oxide and carbon dioxide."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Contrast the energy changes in burning carbon and decomposing calcium carbonate by heating.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Burning carbon releases energy and is exothermic. Heating calcium carbonate supplies energy for decomposition.",
+      "explanation": "The direction of energy transfer distinguishes the two examples."
+    }
+  ]
+}

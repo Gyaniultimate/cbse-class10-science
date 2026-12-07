@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A wire carries current directly out of the page towards you. What is the field-line direction around it as viewed by you?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clockwise"
+        },
+        {
+          "label": "B",
+          "text": "Radially outward"
+        },
+        {
+          "label": "C",
+          "text": "Radially inward"
+        },
+        {
+          "label": "D",
+          "text": "Anticlockwise",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Point the right thumb towards yourself and follow the curl of the fingers."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "How does the field due to a long straight wire change if current is fixed and distance from the wire increases?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It becomes stronger"
+        },
+        {
+          "label": "B",
+          "text": "It remains unchanged"
+        },
+        {
+          "label": "C",
+          "text": "It reverses direction at every radius"
+        },
+        {
+          "label": "D",
+          "text": "It becomes weaker",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Field strength decreases with distance from the wire."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "From one end of a circular coil, its current appears anticlockwise. What pole does that face act as?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "South"
+        },
+        {
+          "label": "B",
+          "text": "Neither pole"
+        },
+        {
+          "label": "C",
+          "text": "Both poles simultaneously"
+        },
+        {
+          "label": "D",
+          "text": "North",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The right-hand rule gives field lines emerging towards the observer on that side."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which arrangement is closest to a uniform field in the textbook examples?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Just beside one pole of a small bar magnet"
+        },
+        {
+          "label": "B",
+          "text": "At different radii around a single straight wire"
+        },
+        {
+          "label": "C",
+          "text": "Right outside the end turn of a short coil"
+        },
+        {
+          "label": "D",
+          "text": "Near the centre inside a long solenoid",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Near the middle of a long solenoid, field lines run approximately parallel and evenly spaced."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What increases the field near the centre of an otherwise unchanged coil?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Larger current through its turns",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Smaller current through its turns"
+        },
+        {
+          "label": "C",
+          "text": "Removing most turns at the same current"
+        },
+        {
+          "label": "D",
+          "text": "Opening the circuit for a longer time"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Fields from the turns reinforce each other, and greater current strengthens their contributions."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Reversing current through a solenoid interchanges the ends that act as its north and south poles.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The magnetic field reverses with the current."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The field at the centre of a current-carrying circular coil lies in the plane of the coil.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "It is directed along the axis perpendicular to the plane."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Describe the shape of field lines around a straight current-carrying wire and state how to find their direction.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "They form concentric circles centred on the wire. Point the right thumb along conventional current and read the direction from the curl of the fingers.",
+      "explanation": "The right-hand thumb rule links field direction to current."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare the field pattern near the centre of a long solenoid with the field around a straight current-carrying wire.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Inside a long solenoid the lines are nearly parallel and the field is nearly uniform. Around the straight wire the lines are circles and the strength drops with radial distance.",
+      "explanation": "Coiling the wire makes many magnetic contributions reinforce along the axis."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A solenoid wraps a soft iron core. Explain what happens to the core when current flows and when it is switched off.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The core becomes strongly magnetised when current flows. Soft iron retains relatively little magnetism when the field is removed.",
+      "explanation": "The core concentrates the field and suits a temporary electromagnet."
+    }
+  ]
+}

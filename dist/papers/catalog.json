@@ -1,0 +1,693 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Chemical Reactions and Equations",
+      "subject": "Chemistry",
+      "topics": [
+        {
+          "id": "chemical-equations",
+          "section": "1.1",
+          "title": "Writing and balancing chemical equations",
+          "file": "papers/chapter-1/chemical-equations.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "combination-decomposition",
+          "section": "1.2.1–1.2.2",
+          "title": "Combination, decomposition and energy changes",
+          "file": "papers/chapter-1/combination-decomposition.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "displacement-redox",
+          "section": "1.2.3–1.2.5",
+          "title": "Displacement, precipitation and redox",
+          "file": "papers/chapter-1/displacement-redox.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "corrosion-rancidity",
+          "section": "1.3",
+          "title": "Corrosion and rancidity",
+          "file": "papers/chapter-1/corrosion-rancidity.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-1/chapter-review.json"
+      }
+    },
+    {
+      "number": 2,
+      "title": "Acids, Bases and Salts",
+      "subject": "Chemistry",
+      "topics": [
+        {
+          "id": "indicators",
+          "section": "2.1.1",
+          "title": "Indicators and identifying acids and bases",
+          "file": "papers/chapter-2/indicators.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "acid-base-reactions",
+          "section": "2.1.2–2.1.5",
+          "title": "Acid and base reactions",
+          "file": "papers/chapter-2/acid-base-reactions.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "aqueous-ions",
+          "section": "2.2",
+          "title": "Ions in water, conductivity and dilution",
+          "file": "papers/chapter-2/aqueous-ions.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "ph-and-daily-life",
+          "section": "2.3",
+          "title": "pH and its importance in everyday life",
+          "file": "papers/chapter-2/ph-and-daily-life.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "salts-and-products",
+          "section": "2.4.1–2.4.4",
+          "title": "Salts, common salt and industrial products",
+          "file": "papers/chapter-2/salts-and-products.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "water-of-crystallisation",
+          "section": "2.4.5",
+          "title": "Water of crystallisation, gypsum and plaster",
+          "file": "papers/chapter-2/water-of-crystallisation.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-2/chapter-review.json"
+      }
+    },
+    {
+      "number": 3,
+      "title": "Metals and Non-metals",
+      "subject": "Chemistry",
+      "topics": [
+        {
+          "id": "physical-properties",
+          "section": "3.1",
+          "title": "Physical properties and exceptions",
+          "file": "papers/chapter-3/physical-properties.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "reactivity",
+          "section": "3.2",
+          "title": "Chemical properties and the reactivity series",
+          "file": "papers/chapter-3/reactivity.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "ionic-compounds",
+          "section": "3.3",
+          "title": "Ionic bonding and properties of ionic compounds",
+          "file": "papers/chapter-3/ionic-compounds.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "metallurgy",
+          "section": "3.4",
+          "title": "Occurrence, extraction and refining of metals",
+          "file": "papers/chapter-3/metallurgy.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "corrosion-and-alloys",
+          "section": "3.5",
+          "title": "Corrosion prevention and alloys",
+          "file": "papers/chapter-3/corrosion-and-alloys.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-3/chapter-review.json"
+      }
+    },
+    {
+      "number": 4,
+      "title": "Carbon and its Compounds",
+      "subject": "Chemistry",
+      "topics": [
+        {
+          "id": "covalent-bonds",
+          "section": "4.1",
+          "title": "Covalent bonding and forms of carbon",
+          "file": "papers/chapter-4/covalent-bonds.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "hydrocarbon-structures",
+          "section": "4.2.1–4.2.2",
+          "title": "Catenation, saturation, chains and rings",
+          "file": "papers/chapter-4/hydrocarbon-structures.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "functional-groups",
+          "section": "4.2.3–4.2.5",
+          "title": "Functional groups, homologous series and naming",
+          "file": "papers/chapter-4/functional-groups.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "carbon-reactions",
+          "section": "4.3",
+          "title": "Combustion, oxidation, addition and substitution",
+          "file": "papers/chapter-4/carbon-reactions.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "ethanol-and-ethanoic-acid",
+          "section": "4.4",
+          "title": "Ethanol, ethanoic acid and esterification",
+          "file": "papers/chapter-4/ethanol-and-ethanoic-acid.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "soaps-and-detergents",
+          "section": "4.5",
+          "title": "Soaps, detergents and micelles",
+          "file": "papers/chapter-4/soaps-and-detergents.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-4/chapter-review.json"
+      }
+    },
+    {
+      "number": 5,
+      "title": "Life Processes",
+      "subject": "Biology",
+      "topics": [
+        {
+          "id": "plants-and-nutrition",
+          "section": "5.1–5.2.1",
+          "title": "Life processes and autotrophic nutrition",
+          "file": "papers/chapter-5/plants-and-nutrition.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "animal-nutrition",
+          "section": "5.2.2–5.2.3",
+          "title": "Heterotrophic nutrition and human digestion",
+          "file": "papers/chapter-5/animal-nutrition.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "respiration",
+          "section": "5.3",
+          "title": "Cellular respiration and gas exchange",
+          "file": "papers/chapter-5/respiration.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "transport",
+          "section": "5.4",
+          "title": "Transport in animals and plants",
+          "file": "papers/chapter-5/transport.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "excretion",
+          "section": "5.5",
+          "title": "Excretion in animals and plants",
+          "file": "papers/chapter-5/excretion.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-5/chapter-review.json"
+      }
+    },
+    {
+      "number": 6,
+      "title": "Control and Coordination",
+      "subject": "Biology",
+      "topics": [
+        {
+          "id": "nervous-system",
+          "section": "6.1",
+          "title": "Neurons, reflexes, the brain and movement",
+          "file": "papers/chapter-6/nervous-system.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "plant-responses",
+          "section": "6.2",
+          "title": "Plant movements, tropisms and hormones",
+          "file": "papers/chapter-6/plant-responses.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "animal-hormones",
+          "section": "6.3",
+          "title": "Endocrine coordination and feedback",
+          "file": "papers/chapter-6/animal-hormones.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-6/chapter-review.json"
+      }
+    },
+    {
+      "number": 7,
+      "title": "How do Organisms Reproduce?",
+      "subject": "Biology",
+      "topics": [
+        {
+          "id": "dna-and-variation",
+          "section": "7.1",
+          "title": "DNA copying and the importance of variation",
+          "file": "papers/chapter-7/dna-and-variation.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "asexual-reproduction",
+          "section": "7.2",
+          "title": "Fission, budding, spores and vegetative propagation",
+          "file": "papers/chapter-7/asexual-reproduction.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "sexual-reproduction-in-plants",
+          "section": "7.3.1–7.3.2",
+          "title": "Sexual reproduction and flowering plants",
+          "file": "papers/chapter-7/sexual-reproduction-in-plants.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "human-reproduction",
+          "section": "7.3.3–7.3.4",
+          "title": "Human reproduction and reproductive health",
+          "file": "papers/chapter-7/human-reproduction.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-7/chapter-review.json"
+      }
+    },
+    {
+      "number": 8,
+      "title": "Heredity",
+      "subject": "Biology",
+      "note": "CBSE’s 2026–27 unit outline and sample paper both include heredity. Its syllabus also has a broader teaching note on year-end exclusions, so confirm the scope with your school.",
+      "topics": [
+        {
+          "id": "inherited-traits",
+          "section": "8.1–8.2.1",
+          "title": "Variation across generations and inherited traits",
+          "file": "papers/chapter-8/inherited-traits.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "mendel-and-trait-expression",
+          "section": "8.2.2–8.2.3",
+          "title": "Mendelian crosses and how genes affect traits",
+          "file": "papers/chapter-8/mendel-and-trait-expression.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "sex-determination",
+          "section": "8.2.4",
+          "title": "Sex determination in humans and other organisms",
+          "file": "papers/chapter-8/sex-determination.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-8/chapter-review.json"
+      }
+    },
+    {
+      "number": 9,
+      "title": "Light – Reflection and Refraction",
+      "subject": "Physics",
+      "topics": [
+        {
+          "id": "reflection-and-mirror-rays",
+          "section": "9.1–9.2.2",
+          "title": "Reflection and images in spherical mirrors",
+          "file": "papers/chapter-9/reflection-and-mirror-rays.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "mirror-numericals",
+          "section": "9.2.3–9.2.4",
+          "title": "Mirror sign convention, formula and magnification",
+          "file": "papers/chapter-9/mirror-numericals.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "refraction",
+          "section": "9.3.1–9.3.2",
+          "title": "Refraction through a slab and refractive index",
+          "file": "papers/chapter-9/refraction.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "lens-ray-diagrams",
+          "section": "9.3.3–9.3.4",
+          "title": "Spherical lenses and ray diagrams",
+          "file": "papers/chapter-9/lens-ray-diagrams.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "lens-formulas",
+          "section": "9.3.5–9.3.7",
+          "title": "Lens formula, magnification and power",
+          "file": "papers/chapter-9/lens-formulas.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-9/chapter-review.json"
+      }
+    },
+    {
+      "number": 10,
+      "title": "The Human Eye and the Colourful World",
+      "subject": "Physics",
+      "topics": [
+        {
+          "id": "eye-and-accommodation",
+          "section": "10.1",
+          "title": "The eye and accommodation",
+          "file": "papers/chapter-10/eye-and-accommodation.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "vision-correction",
+          "section": "10.2",
+          "title": "Myopia, hypermetropia and presbyopia",
+          "file": "papers/chapter-10/vision-correction.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "prisms-and-dispersion",
+          "section": "10.3–10.4",
+          "title": "Prisms, dispersion and rainbows",
+          "file": "papers/chapter-10/prisms-and-dispersion.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "atmospheric-refraction",
+          "section": "10.5",
+          "title": "Atmospheric refraction and twinkling",
+          "file": "papers/chapter-10/atmospheric-refraction.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "scattering",
+          "section": "10.6",
+          "title": "Scattering and the Tyndall effect",
+          "note": "CBSE explicitly excludes the colour of the Sun at sunrise and sunset from the 2026–27 syllabus. A few questions cover it as textbook extension.",
+          "file": "papers/chapter-10/scattering.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-10/chapter-review.json"
+      }
+    },
+    {
+      "number": 11,
+      "title": "Electricity",
+      "subject": "Physics",
+      "topics": [
+        {
+          "id": "current-voltage-circuits",
+          "section": "11.1–11.3",
+          "title": "Current, potential difference and circuit diagrams",
+          "file": "papers/chapter-11/current-voltage-circuits.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "ohms-law",
+          "section": "11.4",
+          "title": "Ohm’s law and current-voltage graphs",
+          "file": "papers/chapter-11/ohms-law.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "resistance-and-resistivity",
+          "section": "11.5",
+          "title": "Resistance, resistivity and wire dimensions",
+          "file": "papers/chapter-11/resistance-and-resistivity.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "series-resistors",
+          "section": "11.6.1",
+          "title": "Resistors in series",
+          "file": "papers/chapter-11/series-resistors.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "parallel-resistors",
+          "section": "11.6.2",
+          "title": "Parallel resistors and mixed circuits",
+          "file": "papers/chapter-11/parallel-resistors.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "heating-effect",
+          "section": "11.7",
+          "title": "Heating effect and Joule’s law",
+          "file": "papers/chapter-11/heating-effect.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "electric-power",
+          "section": "11.8",
+          "title": "Electric power, energy and appliance ratings",
+          "file": "papers/chapter-11/electric-power.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-11/chapter-review.json"
+      }
+    },
+    {
+      "number": 12,
+      "title": "Magnetic Effects of Electric Current",
+      "subject": "Physics",
+      "note": "CBSE’s 2026–27 unit outline and sample paper include magnetic effects. Its syllabus also has a broader teaching note on year-end exclusions, so confirm the scope with your school.",
+      "topics": [
+        {
+          "id": "field-lines",
+          "section": "12.1",
+          "title": "Magnetic fields and field lines",
+          "file": "papers/chapter-12/field-lines.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "current-produced-fields",
+          "section": "12.2.1–12.2.3",
+          "title": "Fields of a straight wire, loop and solenoid",
+          "file": "papers/chapter-12/current-produced-fields.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "magnetic-force",
+          "section": "12.3",
+          "title": "Magnetic force and Fleming’s left-hand rule",
+          "file": "papers/chapter-12/magnetic-force.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "ac-and-dc",
+          "section": "12.3–12.4",
+          "title": "Direct and alternating current",
+          "file": "papers/chapter-12/ac-and-dc.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "domestic-circuits",
+          "section": "12.4",
+          "title": "Domestic circuits and electrical safety",
+          "file": "papers/chapter-12/domestic-circuits.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-12/chapter-review.json"
+      }
+    },
+    {
+      "number": 13,
+      "title": "Our Environment",
+      "subject": "Environment",
+      "topics": [
+        {
+          "id": "ecosystem-components",
+          "section": "13.1",
+          "title": "Ecosystem components and decomposers",
+          "file": "papers/chapter-13/ecosystem-components.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "food-webs-and-energy",
+          "section": "13.1.1",
+          "title": "Food chains, food webs and energy transfer",
+          "file": "papers/chapter-13/food-webs-and-energy.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "biomagnification",
+          "section": "13.1.1 and 13.2",
+          "title": "Persistence and biomagnification",
+          "file": "papers/chapter-13/biomagnification.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "ozone-layer",
+          "section": "13.2.1",
+          "title": "Ozone layer and ozone depletion",
+          "file": "papers/chapter-13/ozone-layer.json",
+          "count": 10,
+          "marks": 13
+        },
+        {
+          "id": "waste-management",
+          "section": "13.2.2",
+          "title": "Biodegradable waste and waste management",
+          "file": "papers/chapter-13/waste-management.json",
+          "count": 10,
+          "marks": 13
+        }
+      ],
+      "review": {
+        "id": "chapter-review",
+        "title": "Chapter review",
+        "count": 10,
+        "marks": 13,
+        "file": "papers/chapter-13/chapter-review.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "If bile cannot reach the small intestine, which function is directly impaired?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Breaking large fat droplets into smaller droplets",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Converting saliva to acid"
+        },
+        {
+          "label": "C",
+          "text": "Absorbing oxygen in alveoli"
+        },
+        {
+          "label": "D",
+          "text": "Moving food into the oesophagus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Bile emulsifies fat, increasing the area available to lipase."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which enzyme starts starch digestion in the human mouth?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Salivary amylase",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Pepsin"
+        },
+        {
+          "label": "C",
+          "text": "Lipase from the pancreas"
+        },
+        {
+          "label": "D",
+          "text": "Trypsin"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Salivary amylase begins breaking down starch while food is chewed."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "How do intestinal villi improve absorption?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "They increase the available surface area",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "They stop all blood flow in the intestine"
+        },
+        {
+          "label": "C",
+          "text": "They secrete hydrochloric acid into the stomach"
+        },
+        {
+          "label": "D",
+          "text": "They block digested molecules from leaving the gut"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Villi provide a large surface close to blood and lymph vessels."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which sequence correctly describes feeding in Amoeba?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Engulfment, food vacuole formation, digestion, absorption",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digestion, engulfment, photosynthesis, excretion"
+        },
+        {
+          "label": "C",
+          "text": "Absorption through villi, swallowing, digestion, engulfment"
+        },
+        {
+          "label": "D",
+          "text": "Photosynthesis, starch storage, engulfment, respiration"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Amoeba encloses food before enzymes act in its food vacuole."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why is stomach mucus important?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It protects the lining from acid and digestive activity",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It turns stomach contents strongly alkaline"
+        },
+        {
+          "label": "C",
+          "text": "It absorbs all digested glucose"
+        },
+        {
+          "label": "D",
+          "text": "It prevents muscles from mixing food"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Mucus forms a protective barrier on the stomach wall."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Chewing can improve digestion by increasing the surface area of food exposed to enzymes.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Smaller pieces provide a larger total contact surface."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Bile digests fat chemically by containing the enzyme lipase.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Bile emulsifies fats and supports digestion, while lipase catalyses their breakdown."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Compare the main role of gastric hydrochloric acid with the main role of bile.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Gastric acid provides an acidic medium for enzymes such as pepsin. Bile helps make acidic chyme less acidic and emulsifies fats in the small intestine.",
+      "explanation": "The two secretions condition different regions for digestion."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Outline how starch digestion starts and where the glucose produced is normally absorbed.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Salivary amylase begins starch digestion in the mouth. Digestion is completed in the small intestine and glucose is absorbed through the villi.",
+      "explanation": "Food breakdown and absorption occur at different stages."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Compare how a fungus on bread and an Amoeba obtain food.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The fungus releases enzymes onto bread and absorbs soluble nutrients. Amoeba engulfs particles and digests them in food vacuoles.",
+      "explanation": "Fungal digestion is mainly external and Amoeba digests the engulfed food internally."
+    }
+  ]
+}

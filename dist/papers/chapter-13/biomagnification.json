@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A persistent chemical contaminates algae eaten by small fish, which are eaten by larger fish. Which group is likeliest to have the highest tissue concentration?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Algae"
+        },
+        {
+          "label": "B",
+          "text": "Water molecules with no organisms"
+        },
+        {
+          "label": "C",
+          "text": "All groups necessarily have the same concentration"
+        },
+        {
+          "label": "D",
+          "text": "Large fish",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "A slowly eliminated contaminant can become more concentrated at successive trophic levels."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What property makes a pollutant more likely to biomagnify?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rapid breakdown to harmless products at each step"
+        },
+        {
+          "label": "B",
+          "text": "Easy and complete removal from tissues"
+        },
+        {
+          "label": "C",
+          "text": "Inability of any organism to absorb it"
+        },
+        {
+          "label": "D",
+          "text": "Persistence and slow elimination by organisms",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Accumulation depends on uptake that exceeds breakdown or elimination."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which term describes rising concentration of certain pollutants in one organism over time?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neutralisation"
+        },
+        {
+          "label": "B",
+          "text": "Evaporation"
+        },
+        {
+          "label": "C",
+          "text": "Photosynthesis"
+        },
+        {
+          "label": "D",
+          "text": "Bioaccumulation",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Bioaccumulation occurs within an organism; biomagnification compares trophic levels."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which result provides the clearest evidence of biomagnification?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "More fish than birds are counted in the same lake"
+        },
+        {
+          "label": "B",
+          "text": "Water looks clear after a storm"
+        },
+        {
+          "label": "C",
+          "text": "Birds have higher body temperatures than fish"
+        },
+        {
+          "label": "D",
+          "text": "Tissue concentrations rise from algae to small fish to fish-eating birds",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Comparing tissue concentration across connected feeding levels tests the pattern."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What explains how a top predator can have a high contaminant concentration even if each prey item contains only a small amount?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It eats many prey over time while losing the chemical slowly",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Ingested pollutants always decompose immediately"
+        },
+        {
+          "label": "C",
+          "text": "Its tissues dilute every pollutant below detectability"
+        },
+        {
+          "label": "D",
+          "text": "It photosynthesises to create the pollutant independently"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Repeated food intake can build up a persistent pollutant."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A pollutant may be present in water at a low concentration and still become concentrated in the tissues of predators.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Repeated uptake and trophic transfer can raise biological concentrations far above environmental levels."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Biomagnification necessarily increases the amount of food energy available at higher levels.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Chemical concentration can rise while usable energy declines between trophic levels."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Distinguish bioaccumulation and biomagnification using contaminated fish as an example.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A fish gradually retaining a chemical is bioaccumulation. Higher concentration in a large predatory fish than in its prey is biomagnification.",
+      "explanation": "The first describes an organism over time and the second compares feeding levels."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A bird eats many small fish from a polluted pond. Explain how the bird can show a greater pollutant concentration than its prey.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It repeatedly ingests the pollutant and retains it if it is poorly broken down or eliminated.",
+      "explanation": "Trophic transfer can concentrate certain contaminants in top consumers."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why should scientists measure a pollutant in animal tissue even when a single water sample contains very little of it?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Tissues can record repeated exposure and food intake over time. A water sample only gives a snapshot of water concentration.",
+      "explanation": "Low water concentration by itself does not settle the tissue concentration."
+    }
+  ]
+}

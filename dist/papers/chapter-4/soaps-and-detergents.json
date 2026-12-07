@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which portion of a soap molecule is attracted to oil in water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its charged head only"
+        },
+        {
+          "label": "B",
+          "text": "Its sodium counter-ion only"
+        },
+        {
+          "label": "C",
+          "text": "Its long hydrocarbon tail",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The entire molecule equally"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The hydrocarbon tail is hydrophobic and interacts with grease."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "How are soap molecules mostly arranged around a grease droplet in water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heads towards grease and tails towards water"
+        },
+        {
+          "label": "B",
+          "text": "Both ends only towards air"
+        },
+        {
+          "label": "C",
+          "text": "Tails towards grease and heads towards water",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The molecules form a solid biological membrane"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hydrophilic heads remain in water while hydrocarbon tails interact with oil."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which ions chiefly create soap scum in hard water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na⁺ and K⁺"
+        },
+        {
+          "label": "B",
+          "text": "H⁺ and OH⁻ at neutral pH"
+        },
+        {
+          "label": "C",
+          "text": "Ca²⁺ and Mg²⁺",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Cl⁻ and NO₃⁻"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Calcium and magnesium ions form insoluble salts with common soaps."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why do many synthetic detergents work better in hard water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "They react to create more calcium ions"
+        },
+        {
+          "label": "B",
+          "text": "They contain insoluble iron particles"
+        },
+        {
+          "label": "C",
+          "text": "Their calcium and magnesium salts are generally more soluble",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "They lack a water-attracting portion"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Less cleansing agent is lost as an insoluble deposit."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which observation favours identifying a sample as hard water in a controlled soap test?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A larger volume of stable foam with the same soap dose"
+        },
+        {
+          "label": "B",
+          "text": "Soap disappears before mixing"
+        },
+        {
+          "label": "C",
+          "text": "Persistent scum and little lather",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The water immediately boils"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hardness ions consume soap and reduce lather."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A soap micelle can help carry a tiny grease droplet away in rinse water.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Its outer water-attracting surface helps disperse the grease."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Soap would emulsify greasy dirt just as effectively if each molecule had only a water-attracting head and no hydrocarbon chain.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The chain allows the molecule to associate with oil."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain why a greasy stain may persist when rinsed with water alone but lift when soap is added with agitation.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Water does not mix with grease well. Soap tails associate with the grease and heads face water, allowing agitation to disperse droplets.",
+      "explanation": "The dispersed grease can be carried away on rinsing."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "How would you compare hardness of two equal water samples with the same soap solution?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Add equal amounts of soap with equal shaking. The sample forming more scum and less lather is likely harder.",
+      "explanation": "Keeping soap dose and agitation equal makes the comparison meaningful."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why does adding more soap eventually give lather in slightly hard water?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Some soap is initially consumed by calcium or magnesium ions. After enough hardness ions are removed as scum, excess soap can form lather.",
+      "explanation": "The first dose may be unavailable for cleansing or foaming."
+    }
+  ]
+}

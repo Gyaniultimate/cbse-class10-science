@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Why does oxygenated breakdown of glucose yield more energy than anaerobic breakdown?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Glucose is not split in the aerobic pathway"
+        },
+        {
+          "label": "B",
+          "text": "Glucose is broken down more completely",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Oxygen increases the mass of glucose produced"
+        },
+        {
+          "label": "D",
+          "text": "Anaerobic respiration always stops cells from functioning"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Complete oxidation produces carbon dioxide and water and releases more usable energy."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which products are associated with anaerobic breakdown of glucose in yeast?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lactic acid and oxygen"
+        },
+        {
+          "label": "B",
+          "text": "Ethanol and carbon dioxide",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Water and oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Starch and nitrogen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Alcoholic fermentation in yeast releases CO₂."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which alveolar feature supports rapid diffusion of oxygen?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A thick dry wall and no blood supply"
+        },
+        {
+          "label": "B",
+          "text": "A thin wall and a surrounding capillary network",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "A cartilage ring around each blood cell"
+        },
+        {
+          "label": "D",
+          "text": "A small area and high wall thickness"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Short diffusion distance and blood flow maintain efficient exchange."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What happens to chest volume when the diaphragm contracts and flattens during inhalation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It decreases"
+        },
+        {
+          "label": "B",
+          "text": "It increases",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It remains exactly constant"
+        },
+        {
+          "label": "D",
+          "text": "It becomes zero"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Increasing thoracic volume lowers the internal pressure and air enters."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "When muscular oxygen supply is temporarily insufficient during intense exercise, which compound can build up in muscle cells?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ethanol"
+        },
+        {
+          "label": "B",
+          "text": "Lactic acid",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Chlorophyll"
+        },
+        {
+          "label": "D",
+          "text": "Glycogen newly formed by fermentation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Some glucose breakdown proceeds anaerobically in muscle."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Fish generally ventilate their exchange surfaces faster than many land animals because water contains less available oxygen than air.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Moving more water over the gills helps supply dissolved oxygen."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Breathing and cellular respiration are identical processes taking place only in the lungs.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Breathing moves air; cellular respiration releases energy within cells throughout the body."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Compare the end products of aerobic respiration and yeast fermentation and identify which releases more energy per glucose.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Aerobic respiration gives carbon dioxide and water and releases more energy. Yeast fermentation gives ethanol and carbon dioxide and releases less.",
+      "explanation": "The aerobic pathway oxidises glucose more completely."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Give two structural features of alveoli and explain how each supports gas exchange.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Many alveoli provide a large surface area. Their thin walls shorten the diffusion distance.",
+      "explanation": "Both changes improve the rate of diffusion."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why does a blocked airway quickly affect energy release in muscles even if those muscles are far from the lungs?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It lowers oxygen delivery to the lungs and hence to the blood. Muscles receive less oxygen for aerobic respiration.",
+      "explanation": "Ventilation, circulation and cellular respiration are linked."
+    }
+  ]
+}

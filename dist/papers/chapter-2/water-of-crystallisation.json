@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Blue copper sulfate crystals become white on heating gently. What was lost?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water of crystallisation",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Copper metal"
+        },
+        {
+          "label": "C",
+          "text": "Sulfate ions"
+        },
+        {
+          "label": "D",
+          "text": "All oxygen atoms"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Hydrated copper sulfate loses its crystal water and becomes anhydrous."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which formula represents washing soda crystals with their water of crystallisation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂CO₃·10H₂O",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "NaHCO₃"
+        },
+        {
+          "label": "C",
+          "text": "Na₂CO₃·H₂O₂"
+        },
+        {
+          "label": "D",
+          "text": "NaCl·10H₂O"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Washing soda is sodium carbonate decahydrate."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What forms when plaster of Paris sets after water is added?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anhydrous copper sulfate"
+        },
+        {
+          "label": "B",
+          "text": "Gypsum",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Bleaching powder"
+        },
+        {
+          "label": "D",
+          "text": "Calcium oxide"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The hemihydrate takes up water to form solid calcium sulfate dihydrate."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which sample formula is equivalent to two CaSO₄ units associated with one water molecule?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "CaSO₄·2H₂O"
+        },
+        {
+          "label": "B",
+          "text": "CaSO₄·½H₂O",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "CaSO₄·H₂O"
+        },
+        {
+          "label": "D",
+          "text": "CaSO₄·10H₂O"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The fraction gives the ratio of water molecules to calcium sulfate units."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why does plaster of Paris need to be kept in a moisture-resistant container?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon dioxide dissolves the container"
+        },
+        {
+          "label": "B",
+          "text": "Water vapour can harden it before use",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Light changes it to sodium sulfate"
+        },
+        {
+          "label": "D",
+          "text": "Oxygen makes it release hydrogen gas"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Premature hydration changes plaster to gypsum."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A crystal containing water of crystallisation may look completely dry.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The water is part of the crystal structure and need not be surface moisture."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Adding water to white anhydrous copper sulfate cannot restore its blue appearance.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Rehydration restores the characteristic colour of hydrated copper sulfate."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write the formulas of gypsum and plaster of Paris. Explain the difference in water content.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Gypsum is CaSO₄·2H₂O and plaster of Paris is CaSO₄·½H₂O. Gypsum has more crystal water per calcium sulfate unit.",
+      "explanation": "Controlled heating drives water out of gypsum to form the hemihydrate."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "How would you use white anhydrous copper sulfate to test for water in a sample? State the expected positive observation.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Bring a small sample into contact with anhydrous copper sulfate. A change from white to blue indicates water.",
+      "explanation": "Water hydrates the salt and changes its colour."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why freshly mixed plaster can be shaped and then becomes rigid.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Water initially makes a workable paste. The hemihydrate reacts with water to form solid gypsum crystals that interlock.",
+      "explanation": "Hydration causes the plaster to set."
+    }
+  ]
+}

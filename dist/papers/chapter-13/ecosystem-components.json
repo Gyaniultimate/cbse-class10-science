@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which pair includes one biotic and one abiotic pond component, respectively?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sunlight and fish"
+        },
+        {
+          "label": "B",
+          "text": "Algae and dissolved oxygen",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Water and sediment"
+        },
+        {
+          "label": "D",
+          "text": "Fish and aquatic plants"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Algae are living and dissolved oxygen is a nonliving environmental factor."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What is likely after decomposer activity declines in an ecosystem for a long time?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dead matter vanishes faster"
+        },
+        {
+          "label": "B",
+          "text": "Dead matter accumulates and nutrient recycling slows",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Producers receive infinitely many mineral nutrients"
+        },
+        {
+          "label": "D",
+          "text": "The food web no longer depends on living organisms"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Decomposers break down dead material and return nutrients."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which organism is functioning as a producer in a freshwater ecosystem?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A zooplankton feeding on algae"
+        },
+        {
+          "label": "B",
+          "text": "A photosynthesising alga",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "A fish eating small animals"
+        },
+        {
+          "label": "D",
+          "text": "A fungus breaking down dead leaves"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The producer uses light to make organic food."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which input must normally continue for a sunlit aquarium ecosystem to maintain primary production?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A continuous population of new predators"
+        },
+        {
+          "label": "B",
+          "text": "Light energy",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "A supply of plastic fragments"
+        },
+        {
+          "label": "D",
+          "text": "An external layer of oil on the surface"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Light powers photosynthesis in the producers."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which change directly turns an abiotic condition into a stress on a living pond community?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fish reproduce in a sheltered part of the pond"
+        },
+        {
+          "label": "B",
+          "text": "Warmer water decreases available dissolved oxygen for fish",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Plants are eaten by snails"
+        },
+        {
+          "label": "D",
+          "text": "Decomposers feed on fallen leaves"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A physical temperature change can alter oxygen availability."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A garden managed by people can still be an ecosystem with interacting living and nonliving components.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Human management does not remove its biotic and abiotic interactions."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Decomposers return energy to sunlight, keeping energy cycling indefinitely through an ecosystem.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "They recycle matter; energy flows through the system and is eventually dissipated."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Describe roles of producers, consumers and decomposers in a small pond.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Algae produce food by photosynthesis, animals feed on organisms, and decomposers break down dead matter and return nutrients.",
+      "explanation": "The roles link energy input to feeding and nutrient cycling."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Give two abiotic conditions that could change fish survival and explain one effect.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Dissolved oxygen and temperature are abiotic conditions. Low oxygen can reduce the supply available for fish respiration.",
+      "explanation": "Nonliving conditions affect the organisms that can live in a pond."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "What changes would you expect if most decomposers disappeared from a garden? Explain two.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Dead remains would build up and available nutrients would be recycled more slowly.",
+      "explanation": "Decomposers make elements from dead matter available again."
+    }
+  ]
+}

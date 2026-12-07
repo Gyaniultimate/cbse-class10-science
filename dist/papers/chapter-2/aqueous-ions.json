@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Dry HCl gas leaves dry blue litmus unchanged but reddens moist blue litmus. Why?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Water makes hydrogen chloride a base"
+        },
+        {
+          "label": "B",
+          "text": "HCl forms hydronium ions in water",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Dry litmus contains too much water"
+        },
+        {
+          "label": "D",
+          "text": "The paper changes colour only because it dissolves"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aqueous HCl supplies H₃O⁺ ions that produce the acidic response."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why does sugar solution conduct much less readily than dilute HCl under matching conditions?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sugar makes the electrodes colder"
+        },
+        {
+          "label": "B",
+          "text": "Dissolved sugar does not furnish appreciable mobile ions",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Dissolved sugar removes all water molecules"
+        },
+        {
+          "label": "D",
+          "text": "HCl conducts through free electrons moving in the liquid"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "In these aqueous liquids, mobile ions carry the current."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "After adding water to dilute HCl, how does the H₃O⁺ concentration change?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It increases"
+        },
+        {
+          "label": "B",
+          "text": "It decreases",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It stays fixed"
+        },
+        {
+          "label": "D",
+          "text": "It falls to zero immediately"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Comparable quantities of dissolved acid occupy a larger volume."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which species accounts for the basic character of aqueous sodium hydroxide?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na⁺"
+        },
+        {
+          "label": "B",
+          "text": "OH⁻",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "H₃O⁺"
+        },
+        {
+          "label": "D",
+          "text": "H₂ gas"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dissolved NaOH yields hydroxide ions."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why is the standard dilution rule to add acid gradually to water with stirring?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The process consumes all the water"
+        },
+        {
+          "label": "B",
+          "text": "The mixture releases heat, and the larger amount of water helps absorb it",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Water would prevent the acid from dissolving"
+        },
+        {
+          "label": "D",
+          "text": "The acid becomes a gas on contact with water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Controlled addition helps limit local overheating and splashing."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Dissolving a substance in water is sufficient evidence that it has supplied charged particles to the solution.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Substances such as sugar dissolve as largely uncharged molecules."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Adding plain water to an aqueous alkali lowers the concentration of hydroxide ions.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The hydroxide ions are spread through a larger volume."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write an equation showing HCl reacting with water and name the ion responsible for the acidic response.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "HCl + H₂O → H₃O⁺ + Cl⁻. Hydronium produces the acidic response.",
+      "explanation": "Water accepts a proton from HCl."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A lamp glows in a circuit with aqueous NaOH but hardly glows with glucose solution. Explain this observation.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "NaOH gives mobile Na⁺ and OH⁻ ions. Glucose largely remains as neutral molecules in water.",
+      "explanation": "Mobile ions carry charge through the solution."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why adding water changes the concentration of an acid even if the amount of acid initially supplied stays the same.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The dissolved material occupies a larger total volume, so the amount per unit volume falls.",
+      "explanation": "This is dilution rather than neutralisation."
+    }
+  ]
+}

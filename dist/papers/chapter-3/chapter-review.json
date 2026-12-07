@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which combination best explains choosing aluminium for a lightweight cooking pot?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Poor thermal conductivity and high brittleness"
+        },
+        {
+          "label": "B",
+          "text": "Low density and good thermal conductivity",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "High density and poor thermal conductivity"
+        },
+        {
+          "label": "D",
+          "text": "Low melting point and electrical insulation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aluminium transfers heat to the food and is relatively light."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which oxide is amphoteric and can react with both acids and bases?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂O"
+        },
+        {
+          "label": "B",
+          "text": "CO₂"
+        },
+        {
+          "label": "C",
+          "text": "Al₂O₃",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "SO₂"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Aluminium oxide shows both acidic and basic behaviour."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "How many chloride ions accompany one magnesium ion in magnesium chloride?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One"
+        },
+        {
+          "label": "B",
+          "text": "Three"
+        },
+        {
+          "label": "C",
+          "text": "Four"
+        },
+        {
+          "label": "D",
+          "text": "Two",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "One Mg²⁺ balances two Cl⁻ ions."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why are gold deposits sometimes found in the native state?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All metals occur uncombined"
+        },
+        {
+          "label": "B",
+          "text": "Gold is relatively unreactive",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Gold easily displaces oxygen from water"
+        },
+        {
+          "label": "D",
+          "text": "Gold is an ionic compound in rock"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Low reactivity allows some gold to persist as the free element."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which pair identifies a typical green coating on old copper roofs?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron oxide, formed by magnetisation"
+        },
+        {
+          "label": "B",
+          "text": "Sodium chloride, formed by electrolysis"
+        },
+        {
+          "label": "C",
+          "text": "Basic copper carbonate, formed by weathering in moist air",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Copper sulfide, formed by boiling in pure water"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Copper reacts with components of moist air including carbon dioxide."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A sample that can be hammered into a thin sheet demonstrates malleability.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Malleability describes deformation into sheets without fracture."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A strip of zinc displacing copper while copper fails to displace zinc supports zinc being more reactive.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The paired tests give complementary evidence for the same reactivity order."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain formation of Na₂O in terms of electron transfer and charge balance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Two sodium atoms each lose one electron. An oxygen atom gains both electrons, so two Na⁺ ions balance one O²⁻ ion.",
+      "explanation": "The empirical ionic formula describes the simplest neutral ratio."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Write the calcination equation for zinc carbonate, followed by reduction of its oxide with carbon.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "ZnCO₃ → ZnO + CO₂. ZnO + C → Zn + CO.",
+      "explanation": "The process first converts carbonate to oxide and then removes oxygen from the oxide."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Compare painting and galvanising as protection for steel.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Both limit exposure to air and water. Galvanising adds a zinc layer that can also offer sacrificial protection at small defects.",
+      "explanation": "Paint is primarily a physical barrier."
+    }
+  ]
+}

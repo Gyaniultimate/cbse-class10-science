@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What distinguishes binary fission in Leishmania from fission in Amoeba?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Leishmania divides only after two gametes fuse"
+        },
+        {
+          "label": "B",
+          "text": "Leishmania divides in a definite orientation relative to its body organisation",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Amoeba must form a specialised bud before dividing"
+        },
+        {
+          "label": "D",
+          "text": "Amoeba makes multiple spores instead of two cells"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Leishmania has an elongated organisation and flagellar end that influence its division plane."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which use exploits vegetative propagation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Growing a seedling from a fertilised ovule"
+        },
+        {
+          "label": "B",
+          "text": "Growing a new rose plant from a stem cutting",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Crossing pea lines by applying pollen"
+        },
+        {
+          "label": "D",
+          "text": "Growing fungus from an airborne spore"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A new rose can grow using tissues from an existing plant."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which comparison correctly distinguishes Hydra budding and Spirogyra fragmentation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both require pollination before growing"
+        },
+        {
+          "label": "B",
+          "text": "Spirogyra develops true seeds; Hydra splits lengthwise"
+        },
+        {
+          "label": "C",
+          "text": "A bud grows from Hydra; new filaments can grow from fragments of Spirogyra",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Hydra reproduces only through spores; Spirogyra forms eggs in flowers"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The new organism develops in different ways in budding and fragmentation."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "How does a thick spore wall help a fungus reproduce?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It prevents spores dispersing"
+        },
+        {
+          "label": "B",
+          "text": "It keeps the spore permanently inactive"
+        },
+        {
+          "label": "C",
+          "text": "It can protect the spore until conditions favour germination",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It ensures fertilisation before dispersal"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Resistant spores can survive adverse conditions."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which event is an example of multiple fission?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One Hydra forms a small bud"
+        },
+        {
+          "label": "B",
+          "text": "One Spirogyra filament breaks into two pieces"
+        },
+        {
+          "label": "C",
+          "text": "One Plasmodium cell gives rise to many daughter cells",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "One potato tuber produces a shoot from an eye"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Multiple fission produces several progeny from a single parent cell."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Regrowth of a lost part counts as reproduction only if a new independent organism is produced.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Replacing a lost part on the same individual does not increase the number of individuals."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Plants grown from cuttings gain the large genetic reshuffling typical of fusion of gametes.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "A cutting is asexual and generally retains the parent's genetic characteristics."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Compare binary fission and budding using one example for each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "In Amoeba the parent divides into two daughter cells. In Hydra an outgrowth develops on the parent and can detach.",
+      "explanation": "Budding yields an initially smaller outgrowth while fission partitions the cell."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Give one advantage and one disadvantage of propagating a crop using cuttings.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It rapidly preserves a desirable trait. Limited genetic variation can mean many plants share a susceptibility to the same stress.",
+      "explanation": "Cuttings generate similar plants without recombination between parents."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Distinguish fragmentation from regeneration using textbook examples.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Spirogyra fragments can continue growing as new filaments. Planarian fragments can regenerate missing parts through organised growth and differentiation.",
+      "explanation": "Regeneration rebuilds complex missing structures."
+    }
+  ]
+}

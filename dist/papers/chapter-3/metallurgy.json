@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Why are gold deposits sometimes found in the native state?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All metals occur uncombined"
+        },
+        {
+          "label": "B",
+          "text": "Gold is relatively unreactive",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Gold easily displaces oxygen from water"
+        },
+        {
+          "label": "D",
+          "text": "Gold is an ionic compound in rock"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Low reactivity allows some gold to persist as the free element."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which process usually converts a metal sulfide to its oxide before reduction?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Calcination with very limited air"
+        },
+        {
+          "label": "B",
+          "text": "Roasting in excess air",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Electrolytic refining"
+        },
+        {
+          "label": "D",
+          "text": "Magnetic separation alone"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Roasting oxidises the sulfide and can release sulfur dioxide."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which method is suitable for extracting sodium metal from an appropriate molten salt?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heating the solid alone"
+        },
+        {
+          "label": "B",
+          "text": "Electrolysis",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Reduction with carbon under normal extraction conditions"
+        },
+        {
+          "label": "D",
+          "text": "Dissolving the salt in cold water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Very reactive metals are extracted through electrolytic reduction."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "During electrolytic refining of copper, where is high-purity copper deposited?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "On the impure anode"
+        },
+        {
+          "label": "B",
+          "text": "On the cathode",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "In the anode mud"
+        },
+        {
+          "label": "D",
+          "text": "Above the electrolyte surface"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Copper ions gain electrons at the cathode."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A zinc carbonate ore is heated strongly in limited air to give oxide. What is the step called?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Roasting"
+        },
+        {
+          "label": "B",
+          "text": "Calcination",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Alloying"
+        },
+        {
+          "label": "D",
+          "text": "Galvanisation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Carbonates are often converted to oxides by calcination."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Removal of gangue can improve the fraction of useful ore before metal extraction.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Concentration separates unwanted earthly material from the useful mineral."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A mineral is called an ore even when extracting a metal from it is impractical and uneconomic.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "An ore is a mineral source from which extraction is feasible and economical."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write the calcination equation for zinc carbonate, followed by reduction of its oxide with carbon.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "ZnCO₃ → ZnO + CO₂. ZnO + C → Zn + CO.",
+      "explanation": "The process first converts carbonate to oxide and then removes oxygen from the oxide."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "State the identities of the anode and cathode in electrolytic refining of copper and describe where insoluble impurities go.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The impure copper is the anode and a pure copper strip is the cathode. Insoluble impurities collect as anode mud.",
+      "explanation": "Copper transfers through the electrolyte from the anode to the cathode."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why can carbon reduce some metal oxides while highly reactive metals such as aluminium require electrolysis?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Carbon can remove oxygen from the oxides of suitable less reactive metals. Aluminium binds oxygen strongly, so an electrolytic process provides the needed reduction.",
+      "explanation": "The extraction method depends on relative reactivity."
+    }
+  ]
+}

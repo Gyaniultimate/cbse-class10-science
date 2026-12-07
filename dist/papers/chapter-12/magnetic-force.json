@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "When is the magnetic force on a current-carrying wire greatest for fixed current, length and field strength?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "When the wire is perpendicular to the field",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "When the wire is parallel to the field"
+        },
+        {
+          "label": "C",
+          "text": "When the wire is antiparallel to the field"
+        },
+        {
+          "label": "D",
+          "text": "At every angle equally"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The sideways force is greatest at a right angle."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What does the thumb represent in Fleming's left-hand rule?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Direction of force or motion",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Direction of field"
+        },
+        {
+          "label": "C",
+          "text": "Direction of current"
+        },
+        {
+          "label": "D",
+          "text": "Direction of electron drift only"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The forefinger shows field, the middle finger current, and the thumb force."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "How does force change if both the current and magnetic field are reversed without changing their magnitudes?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It reverses direction"
+        },
+        {
+          "label": "B",
+          "text": "Its direction stays the same",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It becomes zero in all cases"
+        },
+        {
+          "label": "D",
+          "text": "It becomes parallel to the magnetic field"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Each reversal alone flips the force, so doing both restores its direction."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "A straight wire carries conventional current eastward in a field pointing north. In an ordinary east–north horizontal plane, where is the force?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Downwards"
+        },
+        {
+          "label": "B",
+          "text": "Upwards",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Eastwards"
+        },
+        {
+          "label": "D",
+          "text": "Northwards"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fleming's left-hand rule gives an upward force, perpendicular to current and field."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which change leaves the force zero if all other quantities remain constant?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increasing a perpendicular field"
+        },
+        {
+          "label": "B",
+          "text": "Turning the wire until it lies along the field",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Reversing only a perpendicular current"
+        },
+        {
+          "label": "D",
+          "text": "Increasing the current in a perpendicular wire"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A current parallel or antiparallel to the field has no sideways magnetic force."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Reversing just the battery terminals reverses the magnetic force in a wire if the external field direction stays fixed.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The current changes direction while the field stays fixed."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The magnetic force on a straight wire can point in exactly the direction of the current for a nonzero perpendicular field.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The force is perpendicular to both current and field."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "State Fleming's left-hand rule and identify the direction represented by each finger.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Keep thumb, forefinger and middle finger mutually perpendicular. Forefinger gives field direction, middle finger conventional current and thumb force.",
+      "explanation": "The rule predicts the deflection of the conductor in the field."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A wire initially lies perpendicular to a uniform field. Compare the force after increasing current and after rotating the wire parallel to the field.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Increasing current increases the force while the wire stays perpendicular. Rotation to parallel makes the force zero.",
+      "explanation": "The force depends on current and orientation."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Two parallel conductors lie in the same uniform external magnetic field and carry equal currents in opposite directions. Compare their forces.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "They experience forces equal in magnitude and opposite in direction for equal lengths in the field.",
+      "explanation": "Reversing current reverses the force and leaves its magnitude for fixed geometry unchanged."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What changes when an eye focuses from a distant mountain to a nearby page?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The eye lens becomes more curved and its focal length decreases",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The retina moves forward permanently"
+        },
+        {
+          "label": "C",
+          "text": "The pupil alone changes the refractive index"
+        },
+        {
+          "label": "D",
+          "text": "The lens becomes flatter and its focal length decreases"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Accommodation raises optical power to focus light from a near object."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A student reads a book clearly but distant lettering looks blurred. Which optical change can correct typical myopia?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A converging lens increases the convergence of distant rays"
+        },
+        {
+          "label": "B",
+          "text": "A prism splits the light into colours"
+        },
+        {
+          "label": "C",
+          "text": "A diverging lens reduces the convergence of light entering the eye",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A plane glass sheet supplies strong positive power"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "In myopia, distant objects tend to focus in front of the retina."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which colour commonly deviates most on passing through a glass prism?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Red"
+        },
+        {
+          "label": "B",
+          "text": "Yellow"
+        },
+        {
+          "label": "C",
+          "text": "Orange"
+        },
+        {
+          "label": "D",
+          "text": "Violet",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Typical glass has a larger refractive index for violet than for red light."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why is a star near the horizon usually seen a little higher than its actual position?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Its light bends through layers of air so the eye traces it back to a higher apparent position",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Earth's gravity moves the star up in the sky over a second"
+        },
+        {
+          "label": "C",
+          "text": "The eye lens enlarges only the vertical part of the image"
+        },
+        {
+          "label": "D",
+          "text": "Scattering removes the star's red colour only"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Refraction through air of varying optical density modifies the ray path."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Why does a side observer see a beam pass through dusty air?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Clean air emits light by itself"
+        },
+        {
+          "label": "B",
+          "text": "Dust scatters some light sideways into the observer's eye",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "The beam is fully absorbed before it travels"
+        },
+        {
+          "label": "D",
+          "text": "All wavelengths speed up without changing direction"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The Tyndall effect makes a beam's path visible in a dispersion."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "The eye lens can change power while the lens-to-retina distance remains approximately fixed.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Accommodation varies focal length to focus objects at different distances."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A diverging lens for myopia is chosen so rays from a distant object can appear to come from the eye's far point.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The virtual image produced by the spectacle lens lies where the eye can focus it."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain why red and violet follow different paths in a glass prism.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Glass has different refractive indices for the two colours. Violet usually refracts more and has greater overall deviation.",
+      "explanation": "Dispersion comes from the dependence of refraction on wavelength."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain why a rising star's apparent position is usually different from its true position.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Its rays bend as they travel through layers of air of changing refractive index. The eye extends the arriving ray in a straight line, giving a higher apparent position.",
+      "explanation": "The observer sees the arrival direction and cannot directly see the curved path."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Compare what is seen when the same light beam passes through a clear salt solution and a dilute milk suspension.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The path is much more visible in diluted milk because colloidal particles scatter the beam. The salt solution gives little visible side scattering.",
+      "explanation": "The particles of a true solution are too small to produce a strong classroom Tyndall effect."
+    }
+  ]
+}

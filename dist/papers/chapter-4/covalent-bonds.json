@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "How many electron pairs are shared between the two atoms in an O₂ molecule?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One"
+        },
+        {
+          "label": "C",
+          "text": "Three"
+        },
+        {
+          "label": "D",
+          "text": "Four"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "An oxygen molecule contains a double covalent bond."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which property explains why a sample of pure methane does not conduct electricity readily?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It has no readily mobile ions or electrons",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It consists of a large lattice of cations"
+        },
+        {
+          "label": "C",
+          "text": "Its carbon atoms are all charged"
+        },
+        {
+          "label": "D",
+          "text": "Its hydrogen atoms form a conducting network"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Methane is made of neutral covalent molecules."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Why is graphite a better conductor than diamond?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graphite has electrons able to move along its layers",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Graphite has more protons per carbon atom"
+        },
+        {
+          "label": "C",
+          "text": "Diamond contains mobile metal ions"
+        },
+        {
+          "label": "D",
+          "text": "Diamond consists of loosely joined molecules"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Diamond's valence electrons largely participate in the covalent network."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "In a water molecule, how many covalent bonds join oxygen to hydrogen atoms?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two single bonds",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One double bond"
+        },
+        {
+          "label": "C",
+          "text": "One triple bond"
+        },
+        {
+          "label": "D",
+          "text": "Four single bonds"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Oxygen shares one pair of electrons with each hydrogen."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which explanation fits the generally low boiling points of small covalent compounds?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Relatively weak attractions between separate molecules",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The covalent bonds inside molecules must be broken to boil them"
+        },
+        {
+          "label": "C",
+          "text": "Their molecules are always ionic"
+        },
+        {
+          "label": "D",
+          "text": "Every covalent compound is a continuous solid network"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Boiling small molecular substances mainly overcomes intermolecular attractions."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A carbon atom may complete its outer shell by sharing an electron pair with each of four other atoms.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Methane is an example of four shared electron pairs around carbon."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Melting a typical molecular covalent substance always breaks all the bonds within each molecule.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Melting primarily weakens the attractions between the molecules."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Describe the electron-dot structure of methane in words and state the total number of shared pairs.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Carbon is central with one shared electron pair to each of four hydrogen atoms. There are four shared pairs.",
+      "explanation": "Each single C–H bond accounts for one electron pair."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Why is diamond hard while graphite can leave streaks on paper, even though both contain carbon?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Diamond has a rigid three-dimensional covalent network. Graphite has layers that slide over one another relatively easily.",
+      "explanation": "Different arrangements of the same element produce different properties."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why a single nitrogen molecule is written with a triple bond.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Each nitrogen atom has five valence electrons and shares three pairs with the other. The shared pairs complete their outer shells.",
+      "explanation": "The shared pairs are represented as N≡N."
+    }
+  ]
+}

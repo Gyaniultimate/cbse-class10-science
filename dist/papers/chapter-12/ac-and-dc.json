@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which source supplies direct current under normal operation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A standard domestic AC outlet"
+        },
+        {
+          "label": "B",
+          "text": "An AC generator without rectification"
+        },
+        {
+          "label": "C",
+          "text": "A dry cell in a closed circuit",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A mains transformer secondary on AC"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The dry cell's terminal polarity stays fixed during ordinary use."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What is the period of a 50 Hz AC supply?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.010 s"
+        },
+        {
+          "label": "B",
+          "text": "0.050 s"
+        },
+        {
+          "label": "C",
+          "text": "0.020 s",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "50 s"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "One cycle takes 1/50 of a second."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "How many changes of current direction occur per second in steady 50 Hz sinusoidal AC?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "25"
+        },
+        {
+          "label": "B",
+          "text": "50"
+        },
+        {
+          "label": "C",
+          "text": "100",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "200"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "There are two direction reversals in each complete cycle."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why can conventional AC transmission use a high voltage to reduce wire heating losses?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Higher voltage always requires greater current for the same power"
+        },
+        {
+          "label": "B",
+          "text": "Transformers eliminate resistance in transmission wires"
+        },
+        {
+          "label": "C",
+          "text": "A transformer can raise voltage so the same power is transmitted with less current",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "High voltage prevents electrical energy from reaching the load"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Smaller current reduces I²R losses for the same transmitted power."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What best identifies a waveform as alternating current?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It always has constant positive current"
+        },
+        {
+          "label": "B",
+          "text": "It varies in strength but never reverses direction"
+        },
+        {
+          "label": "C",
+          "text": "It crosses zero and repeatedly reverses sign",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It is unchanged by time or circuit conditions"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The defining feature is periodic reversal of current direction."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A circuit current that changes magnitude but always flows in the same direction can still be direct current.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Direction rather than perfectly constant magnitude distinguishes DC from AC."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A 50 Hz supply completes only 25 cycles per second because each cycle has two parts.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Hertz already counts complete cycles per second."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Calculate the number of complete cycles and direction reversals in 0.2 s for a 50 Hz sinusoidal AC supply.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It completes 10 cycles corresponding to 20 direction reversals.",
+      "explanation": "Multiply time by frequency and use two direction changes per cycle."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Give one difference between AC and DC and one common source of each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "AC reverses direction regularly, as in mains electricity. DC flows one way in ordinary operation, as with a closed circuit supplied by a cell.",
+      "explanation": "The different source polarities produce different current patterns."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Explain why reducing the current in a transmission cable reduces waste heat and how AC helps achieve this for the same power.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "At fixed cable resistance, heat loss varies as I². AC voltage can be raised with transformers, allowing lower current for the same transmitted power.",
+      "explanation": "Voltage may be reduced again nearer where electricity is used."
+    }
+  ]
+}

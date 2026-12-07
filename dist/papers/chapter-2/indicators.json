@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Red litmus stays red in liquid X. Which statement is justified by this test alone?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "X must be basic"
+        },
+        {
+          "label": "B",
+          "text": "X must be strongly acidic"
+        },
+        {
+          "label": "C",
+          "text": "X could be acidic or neutral",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "X must be neutral"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Red litmus remains red in acids and in neutral solutions."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "An uncoloured sample turns pink with phenolphthalein. What does that result indicate?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The sample is neutral"
+        },
+        {
+          "label": "B",
+          "text": "The sample is definitely HCl"
+        },
+        {
+          "label": "C",
+          "text": "The sample is basic",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The sample contains no ions"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Phenolphthalein is pink in sufficiently basic solutions."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Two samples both turn blue litmus red. Which tool can compare their pH values?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Another strip of blue litmus"
+        },
+        {
+          "label": "B",
+          "text": "A dry strip of red litmus alone"
+        },
+        {
+          "label": "C",
+          "text": "Universal indicator with its colour chart",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A magnet"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Universal indicator gives different colours across a range of pH values."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "A student tests a known base using turmeric paper that turns reddish-brown. Which result follows when excess dilute acid is then added to the spot?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The paper turns blue"
+        },
+        {
+          "label": "B",
+          "text": "The colour must remain reddish-brown"
+        },
+        {
+          "label": "C",
+          "text": "The paper glows in the dark"
+        },
+        {
+          "label": "D",
+          "text": "The turmeric colour returns towards yellow",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Turmeric gives a reddish-brown colour in a base and is yellow under acidic conditions."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which observation fits onion as an olfactory indicator in the classroom test?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It gives the same pH number as a meter"
+        },
+        {
+          "label": "B",
+          "text": "Its vapour forms a blue precipitate"
+        },
+        {
+          "label": "C",
+          "text": "It turns red litmus blue by itself"
+        },
+        {
+          "label": "D",
+          "text": "Its smell is reduced in a basic medium",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Some indicator odours change detectably in acids and bases."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A colourless solution may be either acidic or basic, so its initial colour cannot establish its pH.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Indicators reveal a response that the appearance of the original solution may not show."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Blue litmus can distinguish pH 3 from pH 5 by using the exact red shade as a calibrated measurement.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Litmus is a qualitative indicator and is not calibrated to read individual pH values."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Sample P turns blue litmus red. Sample Q turns red litmus blue. Classify both and predict whether phenolphthalein becomes pink in P.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "P is acidic and Q is basic. Phenolphthalein stays colourless in P.",
+      "explanation": "The same indicator has different forms in different pH ranges."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Plan a minimal test to distinguish dilute HCl from dilute NaOH using one kind of litmus paper. Give the results.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Use separate blue litmus strips. HCl turns blue litmus red while NaOH leaves it blue.",
+      "explanation": "Since the two candidates are known, a single indicator colour is sufficient."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Two clear liquids leave red litmus unchanged. Explain why a fresh strip of blue litmus could still be useful.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The liquids may be acidic or neutral. Blue litmus goes red in the acidic liquid and stays blue in a neutral one.",
+      "explanation": "Results from both initial litmus colours distinguish acids, bases and neutral liquids."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "If T gives tall plants and t short plants, what is expected from TT × tt?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All Tt and tall",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Half TT and half tt"
+        },
+        {
+          "label": "C",
+          "text": "All tt and short"
+        },
+        {
+          "label": "D",
+          "text": "Three tall to one short"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "TT contributes T only and tt contributes t only."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What fraction of offspring from Tt × tt are expected to be short in a simple dominant-recessive model?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One half",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One quarter"
+        },
+        {
+          "label": "C",
+          "text": "Three quarters"
+        },
+        {
+          "label": "D",
+          "text": "Zero"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Half of gametes from the first parent carry t and all from the second carry t."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "In Tt × Tt, what fraction of all offspring are expected to be heterozygous?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One half",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One quarter"
+        },
+        {
+          "label": "C",
+          "text": "Three quarters"
+        },
+        {
+          "label": "D",
+          "text": "All"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The four typical combinations are TT, Tt, tT and tt."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "In an independently assorting RrYy × RrYy cross, what fraction is expected to show both recessive traits?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/16",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "3/16"
+        },
+        {
+          "label": "C",
+          "text": "9/16"
+        },
+        {
+          "label": "D",
+          "text": "1/4"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Each recessive phenotype has probability 1/4, and the independent probabilities multiply."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "How can a gene variant affect plant height in the NCERT model?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It replaces sunlight as a source of energy"
+        },
+        {
+          "label": "B",
+          "text": "It can affect an enzyme involved in making a growth-related substance",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It always doubles the number of chromosomes"
+        },
+        {
+          "label": "D",
+          "text": "It prevents any DNA from being copied"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Genes can alter protein function, which can influence observable traits."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A tall pea plant in a single-gene Mendelian model may be either TT or Tt.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "One copy of the dominant allele is enough to show tallness."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The 3:1 phenotype ratio from Tt × Tt shows that every group of four actual seedlings must contain exactly one short plant.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The ratio is an expectation over many offspring."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "For a Tt × Tt cross, give the expected genotype ratio and phenotype ratio.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Genotypes are 1 TT : 2 Tt : 1 tt. Phenotypes are 3 tall : 1 short if T is dominant.",
+      "explanation": "Two of the three tall genotype outcomes are heterozygous."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "How could you test whether a tall pea plant is TT or Tt? State the expected outcomes in a sufficiently large sample.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Cross it with tt. A TT parent yields all tall progeny, while a Tt parent yields about equal tall and short progeny.",
+      "explanation": "The recessive tester can contribute only t."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "List the gamete types from RrYy assuming independent assortment and explain why gametes cannot carry both R and r.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "RY, Ry, rY and ry. The two alleles for each gene separate so each gamete gets one.",
+      "explanation": "Independent assortment allows the possible combinations of the two genes."
+    }
+  ]
+}

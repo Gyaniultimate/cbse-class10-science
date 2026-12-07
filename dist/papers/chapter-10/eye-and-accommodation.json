@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What changes when an eye focuses from a distant mountain to a nearby page?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The eye lens becomes more curved and its focal length decreases",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The retina moves forward permanently"
+        },
+        {
+          "label": "C",
+          "text": "The pupil alone changes the refractive index"
+        },
+        {
+          "label": "D",
+          "text": "The lens becomes flatter and its focal length decreases"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Accommodation raises optical power to focus light from a near object."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which structure adjusts the pupil size when light intensity changes?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Retina"
+        },
+        {
+          "label": "B",
+          "text": "Iris",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Optic nerve"
+        },
+        {
+          "label": "D",
+          "text": "Cornea alone"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The iris controls the pupil aperture."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What is the approximate near point of a typical young adult eye in the NCERT model?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "2.5 cm"
+        },
+        {
+          "label": "B",
+          "text": "25 cm",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "2.5 m"
+        },
+        {
+          "label": "D",
+          "text": "Infinity"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "At about 25 cm, a normal eye can focus on an object comfortably under the textbook model."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which part converts the optical image into signals for the nervous system?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iris"
+        },
+        {
+          "label": "B",
+          "text": "Retina",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Cornea"
+        },
+        {
+          "label": "D",
+          "text": "Aqueous humour"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Photoreceptors in the retina respond to light."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What contributes most of the initial bending of light entering the relaxed eye?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The optic nerve"
+        },
+        {
+          "label": "B",
+          "text": "The front surface of the cornea",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "The retina"
+        },
+        {
+          "label": "D",
+          "text": "The pupil opening alone"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The large refractive change at the air–cornea boundary bends incoming rays."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "The eye lens can change power while the lens-to-retina distance remains approximately fixed.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Accommodation varies focal length to focus objects at different distances."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Closing the pupil in bright light is the same process as increasing eye-lens power for a nearby object.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The iris controls light entry, whereas ciliary muscles adjust lens shape for focusing."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain how a normal eye focuses a nearby object after looking into the distance.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Ciliary muscles contract, allowing the lens to thicken. Its focal length falls and the rays focus on the retina.",
+      "explanation": "The near object sends more divergent incident rays."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Describe the separate roles of the cornea, eye lens and retina.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The cornea supplies most initial refraction, the lens adjusts focus, and the retina detects the image.",
+      "explanation": "These structures cooperate in image formation and sensing."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why does holding very small print a few centimetres from a healthy adult eye usually make it blurry?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The eye has a limit to accommodation. At a distance closer than the near point it cannot increase power enough to focus the image on the retina.",
+      "explanation": "Moving the print past the near point brings it into the eye's focusing range."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which sample has the greater hydronium concentration?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "pH 6"
+        },
+        {
+          "label": "B",
+          "text": "pH 8"
+        },
+        {
+          "label": "C",
+          "text": "pH 3",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "pH 11"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lower pH corresponds to more hydronium in comparable aqueous solutions."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "An acidic soil has pH 4.8. Which treatment can help increase its pH?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Dilute ethanoic acid"
+        },
+        {
+          "label": "B",
+          "text": "Adding more acidic compost alone"
+        },
+        {
+          "label": "C",
+          "text": "An appropriate dose of agricultural lime",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A solution of sodium chloride only"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Lime can neutralise some of the soil acidity."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which explains why a mild antacid can relieve excess stomach acidity?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It makes the stomach produce more HCl"
+        },
+        {
+          "label": "B",
+          "text": "It dissolves all stomach enzymes"
+        },
+        {
+          "label": "C",
+          "text": "It neutralises some of the excess acid",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It prevents penetration of oxygen into the stomach"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A suitable mild base reacts with acid and raises the pH."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What is the most direct effect when bacteria lower mouth pH below about 5.5 repeatedly?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Saliva becomes a strong alkali"
+        },
+        {
+          "label": "B",
+          "text": "Teeth absorb more oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Tooth enamel begins to dissolve faster",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Enamel turns into cellulose"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Acidic conditions favour enamel mineral loss."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which change moves a pH 10 solution closer to neutral without crossing pH 7?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pH rises to 12"
+        },
+        {
+          "label": "B",
+          "text": "The pH falls to 3"
+        },
+        {
+          "label": "C",
+          "text": "The pH falls to 8",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The pH stays at 10"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "At standard classroom conditions, pH 8 is closer to 7 and remains basic."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "At room temperature, adding pure water to an acidic solution tends to move its pH towards 7.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dilution lowers the excess hydronium concentration."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A change from pH 6 to pH 4 represents a decrease in acidity.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The pH decreases as the solution becomes more acidic."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "After eating sugary food, the pH of plaque drops. Connect this change to tooth decay and the role of a mildly basic toothpaste.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Bacteria produce acids from sugars. Low pH can dissolve enamel minerals, and a mildly basic toothpaste helps neutralise the acids.",
+      "explanation": "Neutralisation supports a return towards a less acidic environment."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Sample A has pH 2 and sample B pH 5. Compare their character and decide which has more hydronium.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Both are acidic. Sample A has the higher hydronium concentration because it has the lower pH.",
+      "explanation": "A lower pH indicates a greater hydronium concentration at the same temperature."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A soil sample is too acidic for a crop. Explain why a base can help and why the amount added should be controlled.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A base neutralises some of the acid, raising pH. Excess base may make the soil too alkaline for the crop.",
+      "explanation": "The target is the pH range suitable for the crop."
+    }
+  ]
+}

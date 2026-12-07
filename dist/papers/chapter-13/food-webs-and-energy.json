@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "In grass → grasshopper → frog → snake, what is the frog's trophic level?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "First"
+        },
+        {
+          "label": "B",
+          "text": "Second"
+        },
+        {
+          "label": "C",
+          "text": "Third",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Fourth"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Grass is level 1, the herbivore is level 2 and the frog is level 3."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "If producers contain 10,000 J available to a food chain, approximately how much reaches the secondary consumer by the 10% rule?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "1000 J"
+        },
+        {
+          "label": "B",
+          "text": "10 J"
+        },
+        {
+          "label": "C",
+          "text": "100 J",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "9000 J"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Two transfers at approximately 10% give 10,000 × 0.1 × 0.1."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "What does the arrow in algae → zooplankton show?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Movement of zooplankton towards algae in every situation"
+        },
+        {
+          "label": "B",
+          "text": "The trophic level of algae decreases to zero"
+        },
+        {
+          "label": "C",
+          "text": "Transfer of food energy to the zooplankton",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Transfer of energy from zooplankton to the Sun"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Arrows point from the food source towards the consumer."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Why are very long food chains uncommon?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Energy is created faster at each new level"
+        },
+        {
+          "label": "B",
+          "text": "There are no consumers above herbivores"
+        },
+        {
+          "label": "C",
+          "text": "Less usable energy is available at each higher trophic level",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Producers are never eaten by primary consumers"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Energy transfer is inefficient, so upper levels have less available energy."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A fish feeds on two invertebrates, each eating algae. What does this example describe?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A single trophic level containing all species"
+        },
+        {
+          "label": "B",
+          "text": "Nutrient cycling without feeding"
+        },
+        {
+          "label": "C",
+          "text": "Interconnected pathways in a food web",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A chain beginning with a top predator"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Multiple feeding relationships create a web."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A consumer can occupy different trophic positions depending on the food it eats.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "An omnivore may eat producers or other consumers in different feeding paths."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The approximately 10% rule means exactly 10% transfers at every step in every real ecosystem.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The figure is a useful school-level approximation and actual transfer efficiencies vary."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "For a chain plant → rabbit → fox, estimate energy at each consumer if plants hold 20,000 J for the chain.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Rabbits receive approximately 2,000 J and foxes approximately 200 J.",
+      "explanation": "Each step transfers approximately one tenth of available energy."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain how a food web can make a predator less dependent on a single prey species.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The predator can have several prey pathways. If one prey species declines, alternative prey may still provide food.",
+      "explanation": "Alternative links can buffer some disturbances."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Give two reasons why energy in one trophic level is not all available to the next.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Organisms use energy in metabolism and release heat. Some tissues may be uneaten or undigested.",
+      "explanation": "Only a fraction is transferred in material that the next level consumes and assimilates."
+    }
+  ]
+}

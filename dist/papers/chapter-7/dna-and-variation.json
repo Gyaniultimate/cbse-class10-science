@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Why does a new cell need a copy of parental DNA during reproduction?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "DNA carries instructions needed to build and maintain the new cell",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "The copy replaces all cytoplasm in the parent"
+        },
+        {
+          "label": "C",
+          "text": "DNA copying makes the new individual the same age"
+        },
+        {
+          "label": "D",
+          "text": "A DNA copy permanently prevents all variation"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "DNA preserves inherited biological information across generations."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which statement explains why asexual siblings can differ slightly?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "DNA copying is highly accurate but occasional differences arise",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Asexual reproduction always mixes genes from two parents"
+        },
+        {
+          "label": "C",
+          "text": "All offspring inherit half a chromosome"
+        },
+        {
+          "label": "D",
+          "text": "Differences require an external food source to change all genes"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Small copying variations can occur even without combining two gametes."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A disease reduces most plants in a population but leaves a few that were naturally less susceptible. What is the role of variation here?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It improves the chance that some individuals survive the environmental change",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It ensures every member survives equally"
+        },
+        {
+          "label": "C",
+          "text": "It stops environmental change from happening"
+        },
+        {
+          "label": "D",
+          "text": "It means the surviving plants could not reproduce previously"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "A varied population may include individuals suited to new conditions."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "How could very frequent large copying mistakes affect new cells?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "They could disrupt essential instructions and reduce survival",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "They would guarantee beneficial traits"
+        },
+        {
+          "label": "C",
+          "text": "They would remove the need for cell machinery"
+        },
+        {
+          "label": "D",
+          "text": "They would always produce exact parental copies"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Large changes may disrupt the functions specified by DNA."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What has to happen in addition to DNA copying for one cell to make two functioning daughter cells?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All molecules other than DNA must be discarded"
+        },
+        {
+          "label": "B",
+          "text": "Cellular components must be distributed as the cell divides",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "All water must evaporate from the cell"
+        },
+        {
+          "label": "D",
+          "text": "The cell must stop making proteins permanently"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The daughter cells need both DNA and cytoplasmic machinery."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A heritable variation can help in one environment and offer little advantage in another.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Whether a trait helps depends on the surrounding conditions."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Reproduction is essential to keep each individual organism alive throughout its own lifetime.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Reproduction sustains the population; the individual's maintenance depends on other life processes."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Explain why accurate DNA copying and occasional small variations can both benefit a population.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Accurate copying preserves basic inherited features. Occasional variation can help some members survive if conditions change.",
+      "explanation": "Both continuity and diversity contribute across generations."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "A clone differs from its parent in leaf shape. Give one possible genetic reason and one environmental reason.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A change during DNA copying could alter inherited instructions. Different light or nutrient conditions could also affect leaf growth.",
+      "explanation": "An observed difference alone cannot establish whether the cause is inherited."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why are survival benefits from variation usually discussed at the population level?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Different individuals may respond differently to a change. Even if many decline, some may survive and reproduce.",
+      "explanation": "Variation does not guarantee survival for a particular individual."
+    }
+  ]
+}

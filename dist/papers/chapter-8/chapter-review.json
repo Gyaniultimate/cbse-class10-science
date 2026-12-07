@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which difference between siblings who share the same parents could be inherited?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A scar from a bicycle fall"
+        },
+        {
+          "label": "B",
+          "text": "A language learned at school"
+        },
+        {
+          "label": "C",
+          "text": "Muscle developed through exercise"
+        },
+        {
+          "label": "D",
+          "text": "A difference in natural hair texture",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Inherited differences result from genetic information passed through gametes."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "If T gives tall plants and t short plants, what is expected from TT × tt?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All Tt and tall",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Half TT and half tt"
+        },
+        {
+          "label": "C",
+          "text": "All tt and short"
+        },
+        {
+          "label": "D",
+          "text": "Three tall to one short"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "TT contributes T only and tt contributes t only."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "In the textbook human XX/XY model, which gamete carries either X or Y?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Egg"
+        },
+        {
+          "label": "B",
+          "text": "Sperm",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Both sperm and egg invariably carry Y"
+        },
+        {
+          "label": "D",
+          "text": "Neither gamete carries a sex chromosome"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The ordinary egg carries X, while sperm may carry X or Y."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "A beetle population includes both light and dark beetles. What makes it likelier that the population persists if background colour changes?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every beetle changes its genes at the same moment"
+        },
+        {
+          "label": "B",
+          "text": "All predators become unable to see permanently"
+        },
+        {
+          "label": "C",
+          "text": "One variety was guaranteed to survive in every environment"
+        },
+        {
+          "label": "D",
+          "text": "Some individuals already have a colour better suited to the new background",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pre-existing heritable variation can help a population cope with environmental change."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What fraction of offspring from Tt × tt are expected to be short in a simple dominant-recessive model?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "One half",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One quarter"
+        },
+        {
+          "label": "C",
+          "text": "Three quarters"
+        },
+        {
+          "label": "D",
+          "text": "Zero"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Half of gametes from the first parent carry t and all from the second carry t."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "In the simple XX/XY model, roughly equal proportions of X-bearing and Y-bearing sperm support roughly equal probabilities of XX and XY combinations.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The egg usually contributes X in either case."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A recessive inherited trait can pass through generations even if some individuals carrying its allele do not show it.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "A dominant allele can mask a recessive allele in a heterozygote."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "For a Tt × Tt cross, give the expected genotype ratio and phenotype ratio.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Genotypes are 1 TT : 2 Tt : 1 tt. Phenotypes are 3 tall : 1 short if T is dominant.",
+      "explanation": "Two of the three tall genotype outcomes are heterozygous."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Use a simple cross to show the two usual sex chromosome combinations in humans.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "An XX parent supplies X-bearing eggs. An XY parent can supply X-bearing or Y-bearing sperm, giving XX or XY zygotes.",
+      "explanation": "The gametes carry one sex chromosome each."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Use an example to distinguish a potentially inherited trait from a change acquired during an individual's life.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Natural eye colour is influenced by inherited genes; a suntan is acquired after light exposure.",
+      "explanation": "An acquired change need not be encoded in gametes."
+    }
+  ]
+}

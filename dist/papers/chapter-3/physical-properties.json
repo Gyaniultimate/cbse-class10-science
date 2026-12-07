@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which combination best explains choosing aluminium for a lightweight cooking pot?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Poor thermal conductivity and high brittleness"
+        },
+        {
+          "label": "B",
+          "text": "Low density and good thermal conductivity",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "High density and poor thermal conductivity"
+        },
+        {
+          "label": "D",
+          "text": "Low melting point and electrical insulation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Aluminium transfers heat to the food and is relatively light."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which result shows ductility rather than malleability?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A sample is rolled into a sheet"
+        },
+        {
+          "label": "B",
+          "text": "A sample is drawn into a thin wire",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "A sample makes a ringing sound"
+        },
+        {
+          "label": "D",
+          "text": "A sample conducts a current"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Ductility is the ability to be drawn into wires."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A shiny solid is brittle and fails to conduct electricity appreciably. Why is lustre alone inconclusive?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All metals are transparent"
+        },
+        {
+          "label": "B",
+          "text": "Some non-metals such as iodine are lustrous",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "All non-metals conduct electricity"
+        },
+        {
+          "label": "D",
+          "text": "Lustre measures density"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Iodine illustrates that shine alone is insufficient for classification."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "What makes graphite unusual among common non-metals?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a liquid at room temperature"
+        },
+        {
+          "label": "B",
+          "text": "It conducts electricity",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "It is magnetic like iron"
+        },
+        {
+          "label": "D",
+          "text": "It forms thin metal sheets"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Graphite has electrons that can move within its layers."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which pair shows that metals and non-metals need not be solids at room temperature?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper and sulfur"
+        },
+        {
+          "label": "B",
+          "text": "Mercury and bromine",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Iron and iodine"
+        },
+        {
+          "label": "D",
+          "text": "Sodium and carbon"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Mercury is a liquid metal and bromine is a liquid non-metal under ordinary conditions."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A sample that can be hammered into a thin sheet demonstrates malleability.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Malleability describes deformation into sheets without fracture."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "High hardness alone proves that diamond is a metal.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Diamond is a non-metallic form of carbon with a hard covalent structure."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Why is copper suitable for the core of an electric cable while a polymer is suitable as its covering?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Copper conducts and can be drawn into wire. The polymer insulates the conducting core.",
+      "explanation": "The two materials serve different functions in the cable."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Give two observations, beyond a shiny surface, that would support classifying a sample as a typical metal.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It conducts electricity well and can be hammered into sheets without breaking.",
+      "explanation": "A combination of conductivity and malleability is more informative than shine alone."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Distinguish sonority from thermal conductivity by giving an observation for each.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A sonorous sample rings when struck. A good thermal conductor quickly transfers heat along its length.",
+      "explanation": "Ringing measures a sound response while thermal conduction concerns energy transfer."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which gas is expected when dilute hydrochloric acid reacts with zinc?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon dioxide"
+        },
+        {
+          "label": "B",
+          "text": "Oxygen"
+        },
+        {
+          "label": "C",
+          "text": "Chlorine"
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Zinc displaces hydrogen from dilute HCl."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A solid reacts with dilute acid and the gas forms a milky suspension in limewater. Which solid fits?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sodium carbonate",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Copper wire"
+        },
+        {
+          "label": "C",
+          "text": "Sodium chloride"
+        },
+        {
+          "label": "D",
+          "text": "Sand"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Carbonates release carbon dioxide on acidification."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which products result from H₂SO₄ + 2NaOH in complete neutralisation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na₂SO₄ and 2H₂O",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "NaHSO₄ and H₂"
+        },
+        {
+          "label": "C",
+          "text": "Na₂SO₄ and O₂"
+        },
+        {
+          "label": "D",
+          "text": "NaCl and 2H₂O"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Two hydroxide ions react with the two acidic hydrogens to form water."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "A black oxide reacts with dilute HCl to form blue-green copper(II) chloride solution. Which oxide was used?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Copper(II) oxide",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Carbon dioxide"
+        },
+        {
+          "label": "C",
+          "text": "Sulfur dioxide"
+        },
+        {
+          "label": "D",
+          "text": "Magnesium oxide"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "CuO is a basic oxide that gives a copper salt and water."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which gas reacts with aqueous calcium hydroxide to give a white solid and water in the initial reaction?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon dioxide",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Nitrogen"
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen"
+        },
+        {
+          "label": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Acidic CO₂ reacts with the base to produce calcium carbonate."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "Dilute hydrochloric acid gives the same gas with zinc and sodium carbonate.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Zinc gives hydrogen, while sodium carbonate gives carbon dioxide."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Substituting sodium hydrogencarbonate for sodium carbonate still gives carbon dioxide with dilute acid.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Both carbonate and hydrogencarbonate release CO₂ in acid."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Write a balanced equation for hydrochloric acid and sodium carbonate. Name the gaseous product.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. The gas is carbon dioxide.",
+      "explanation": "Acid supplies the hydrogen ions that convert carbonate to CO₂ and water."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Use the reaction of copper(II) oxide with hydrochloric acid to explain why the oxide is described as basic.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "CuO + 2HCl → CuCl₂ + H₂O. It reacts with an acid to give salt and water.",
+      "explanation": "That product pattern is characteristic of neutralisation by a basic oxide."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Two reaction tubes produce colourless gases. State one test result for hydrogen and one for carbon dioxide.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Hydrogen gives a pop in the usual burning-splint test. Carbon dioxide turns limewater milky.",
+      "explanation": "The tests distinguish the gases by characteristic chemical responses."
+    }
+  ]
+}

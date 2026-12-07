@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "In the textbook human XX/XY model, which gamete carries either X or Y?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Egg"
+        },
+        {
+          "label": "B",
+          "text": "Sperm",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Both sperm and egg invariably carry Y"
+        },
+        {
+          "label": "D",
+          "text": "Neither gamete carries a sex chromosome"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The ordinary egg carries X, while sperm may carry X or Y."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "What sex chromosome combination ordinarily forms when a Y-bearing sperm fertilises an X-bearing egg?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "XX"
+        },
+        {
+          "label": "B",
+          "text": "XY",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "YY"
+        },
+        {
+          "label": "D",
+          "text": "XO"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The zygote receives one sex chromosome from each gamete."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A family has two daughters. Under the simple independent XX/XY model, what is the probability of an XX combination in their next child?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "About one quarter"
+        },
+        {
+          "label": "B",
+          "text": "Zero"
+        },
+        {
+          "label": "C",
+          "text": "About one half",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Exactly one"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Previous births do not determine which type of sperm fertilises the next egg."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which case shows sex determination can differ from human chromosomal sex determination?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "All insects have the same sex determination as humans"
+        },
+        {
+          "label": "B",
+          "text": "In every animal the mother alone determines offspring sex"
+        },
+        {
+          "label": "C",
+          "text": "Incubation temperature influences sex in some reptiles",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Plant roots always determine human sex"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Some species use an environmental cue during development."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "How many sex chromosomes are typically in one human gamete?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two"
+        },
+        {
+          "label": "B",
+          "text": "Twenty-three"
+        },
+        {
+          "label": "C",
+          "text": "One",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Zero"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A normal gamete has one sex chromosome in its haploid set."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "In the simple XX/XY model, roughly equal proportions of X-bearing and Y-bearing sperm support roughly equal probabilities of XX and XY combinations.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The egg usually contributes X in either case."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "The human X and Y chromosomes are the complete set of chromosomes in an ordinary body cell.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Most human body cells have 22 pairs of autosomes as well as a pair of sex chromosomes."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Use a simple cross to show the two usual sex chromosome combinations in humans.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "An XX parent supplies X-bearing eggs. An XY parent can supply X-bearing or Y-bearing sperm, giving XX or XY zygotes.",
+      "explanation": "The gametes carry one sex chromosome each."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Why does having several sons in a row not make a daughter certain in the next pregnancy in the classroom model?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Each fertilisation is a separate event. The next egg can still meet either an X-bearing or a Y-bearing sperm.",
+      "explanation": "Past outcomes do not set the next gamete combination."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Compare the usual human model of sex determination with one environmental example.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Human sex development usually begins with an XX or XY chromosome combination at fertilisation. In some reptiles, egg incubation temperature can influence sex development.",
+      "explanation": "The main cue differs across species."
+    }
+  ]
+}

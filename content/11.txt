@@ -1,0 +1,78 @@
+## 11|Electricity|Physics
+# 11.1–11.3|current-voltage-circuits|Current, potential difference and circuit diagrams
+M|A charge of 150 C passes a point in 50 s. What is the average current?|3 A|0.33 A|100 A|7500 A|I = Q/t = 150/50.
+M|A source transfers 48 J to 8 C of charge. What is the potential difference?|6 V|8 V|40 V|384 V|Voltage is energy transferred per coulomb.
+M|How should a student connect an ammeter and voltmeter to measure a resistor's current and voltage?|Ammeter in series and voltmeter across the resistor|Both in series with the resistor|Both directly across the resistor|Ammeter across the resistor and voltmeter in series|The ammeter measures current through the resistor and the voltmeter measures potential difference between its terminals.
+M|In a metal wire outside a cell, how does electron drift compare with conventional current?|They point in opposite directions|They always point in the same direction|Their directions must be at 90°|Only electron drift has a direction|Conventional current is defined in the direction positive charge would move.
+M|A circuit drawing has two wires crossing with no junction dot and a clear crossing-without-connection symbol. What should you infer?|The wires are not electrically joined at the crossing|The wires are fused at the crossing|The crossing is a closed switch|The crossing is a voltmeter|Diagram symbols distinguish a crossing from a circuit junction.
+T|Opening the only switch in a simple single-loop circuit stops sustained current through its resistor.|True|The opening breaks the conducting path.
+T|A voltmeter is placed in series because it measures the charge crossing a point per second.|False|A voltmeter measures potential difference across two points and is connected in parallel.
+S|A battery transfers 9 J of energy per coulomb. Calculate the energy transferred for 35 C and give the voltage.|315 J is transferred, and the potential difference is 9 V.|W = VQ = 9 × 35.
+S|A steady 0.4 A flows for 3 minutes. Calculate the charge that passes a point and state the unit.|72 C.|Convert 3 minutes to 180 s, then use Q = It = 0.4 × 180.
+S|Describe how to draw a battery, switch and resistor in a closed loop, with meters measuring current through and voltage across the resistor.|Put the battery, closed switch, resistor and ammeter in one series loop. Add a separate parallel branch with the voltmeter across the resistor.|The voltmeter compares terminal potentials and the ammeter carries the loop current.
+# 11.4|ohms-law|Ohm’s law and current-voltage graphs
+M|A wire draws 0.3 A at 1.5 V at constant temperature. What current is expected at 4.5 V if the wire is ohmic?|0.9 A|0.1 A|0.3 A|1.35 A|Tripling the voltage triples the current for an unchanged resistance.
+M|What is the slope of a graph with voltage on the vertical axis and current on the horizontal axis for an ohmic resistor?|Resistance|Reciprocal of resistance|Electrical power|Charge per second|The slope ΔV/ΔI is R.
+M|Which data support ohmic behaviour at fixed temperature?|1 V at 0.2 A and 2 V at 0.4 A|1 V at 0.2 A and 2 V at 0.2 A|1 V at 0.4 A and 2 V at 0.2 A|1 V at 0.2 A and 2 V at 0.6 A|Only the first data pair keeps V/I constant at 5 Ω.
+M|Two straight V-against-I lines pass through the origin. Line X is steeper. What follows?|X represents greater resistance|X represents lower resistance|Both represent the same resistance|Only Y can be an ohmic conductor|Greater slope on that choice of axes means greater resistance.
+M|Why might an incandescent lamp give a curved V–I graph?|Its filament temperature and resistance change as current changes|Its battery always transfers zero energy|Its filament has fixed resistance at all temperatures|Its terminals always have equal potential during operation|Heating affects the filament's resistance.
+T|With current on the vertical axis and voltage on the horizontal axis, a straight-line slope equals 1/R for an ohmic resistor.|True|Switching the axes takes the reciprocal of the original slope.
+T|A wire that obeys Ohm's law at constant temperature must keep the same resistance when heated strongly.|False|Ohm's law compares measurements with physical conditions such as temperature fixed.
+S|A resistor gives 0.25 A at 2 V and 0.50 A at 4 V. Find its resistance and estimate the current at 6 V if conditions stay fixed.|The resistance is 8 Ω and the predicted current is 0.75 A.|Both measured pairs give V/I = 8 Ω.
+S|State how you would recognise an ohmic resistor from a graph of V against I and find its resistance.|Look for a straight line through the origin at constant temperature. Calculate the slope ΔV/ΔI.|A constant slope expresses direct proportionality.
+S|Resistors A and B draw 0.4 A and 0.2 A respectively at 6 V. Find both resistances and state which is greater.|A is 15 Ω and B is 30 Ω, so B is greater.|At the same voltage, the lower current indicates the higher resistance.
+# 11.5|resistance-and-resistivity|Resistance, resistivity and wire dimensions
+M|A wire is replaced by a wire of the same material and length but twice the cross-sectional area. What happens to R?|It becomes half as large|It doubles|It quadruples|It stays unchanged|R is inversely proportional to area for a fixed length and resistivity.
+M|How do the resistances compare for same-material wires with dimensions A: L and a, B: 2L and a/2?|B has four times the resistance of A|B has twice the resistance of A|B has the same resistance as A|B has one quarter of A's resistance|Doubling length and halving area each double the resistance.
+M|What is the SI unit of resistivity?|Ω m|Ω/m|V m⁻¹|A m|From ρ = RA/L, the unit is Ω m²/m.
+M|When comparing same-size copper and nichrome wires at the same temperature, which quantity accounts for their different resistance?|Resistivity|Length|Cross-sectional area|Charge of an electron|Resistivity depends on the material and physical conditions.
+M|A uniform wire is cut into three equal pieces. What is the resistance of each piece compared with the original?|One third|Three times|Nine times|The same|Each piece has one third of the original length and the same area.
+T|For equal length and material, doubling a wire's diameter makes its resistance one quarter as large.|True|The cross-sectional area increases by a factor of four.
+T|Cutting a uniform conductor into shorter lengths changes the material's resistivity at the same temperature.|False|The dimensions change the resistance, while resistivity remains a material property.
+S|Find the resistivity of a 5 m wire with area 0.5 mm² and resistance 2 Ω.|2.0 × 10⁻⁷ Ω m.|Use A = 5.0 × 10⁻⁷ m² and ρ = RA/L.
+S|A wire is stretched uniformly to twice its length while its volume and resistivity stay constant. How does resistance change?|The resistance becomes four times as large.|The area halves to preserve volume, so L/A increases by a factor of four.
+S|Explain why copper is useful for connecting wires and nichrome for heating elements.|Copper has low resistivity and minimises loss in connecting wires. Nichrome has higher resistivity and withstands high temperatures.|The desirable material properties depend on the component's function.
+# 11.6.1|series-resistors|Resistors in series
+M|What is the equivalent resistance of 3 Ω, 5 Ω and 7 Ω connected in series?|15 Ω|35 Ω|5 Ω|1 Ω|Series resistances add directly.
+M|A 3 Ω resistor and a 6 Ω resistor are in series across 18 V. What is the voltage across the 6 Ω resistor?|12 V|6 V|18 V|9 V|The current is 18/9 = 2 A, and the drop is 2 × 6 = 12 V.
+M|Two resistors carry 0.5 A in series. One measures 4 Ω and the total voltage is 6 V. Find the other resistor.|8 Ω|12 Ω|4 Ω|2 Ω|The series total is 6/0.5 = 12 Ω, leaving 8 Ω.
+M|What happens when a third positive resistance is inserted in series with two resistors across a fixed battery?|Equivalent resistance rises and current falls|Equivalent resistance falls and current rises|Current stays fixed and resistance falls|Current rises and equivalent resistance rises|At fixed applied voltage, a greater resistance draws less current.
+M|Across which component is the larger voltage drop in a series branch containing 2 Ω and 6 Ω resistors?|The 6 Ω component|The 2 Ω component|Both equally|It depends on the order in the branch|Current is shared in series and the voltage drop is IR.
+T|If a resistor is removed leaving a gap in a single series loop, the other resistors no longer carry steady current.|True|The gap breaks the only continuous path.
+T|A 2 Ω and an 8 Ω resistor in series carry four times more current through the 2 Ω resistor.|False|The same current passes through each part of the series branch.
+S|Two series resistors of 3 Ω and 9 Ω connect to a 24 V ideal supply. Find current and both voltage drops.|I = 2 A. The drops are 6 V and 18 V respectively.|The total is 12 Ω and the voltage drops add to 24 V.
+S|An unknown resistor is put in series with 10 Ω. The circuit draws 0.5 A from 9 V. Find the unknown resistance.|8 Ω.|The total is 9/0.5 = 18 Ω, so the unknown contributes 8 Ω.
+S|Three equal resistors connected in series have a total of 27 Ω. Find the resistance of each and voltage per resistor across a 15 V source.|Each is 9 Ω and drops 5 V.|Identical series resistors carry the same current and divide the voltage equally.
+# 11.6.2|parallel-resistors|Parallel resistors and mixed circuits
+M|What is the equivalent resistance of 6 Ω and 3 Ω in parallel?|2 Ω|9 Ω|4.5 Ω|3 Ω|Add reciprocals: 1/6 + 1/3 = 1/2 Ω⁻¹.
+M|Two resistors of 4 Ω and 8 Ω are separately across a 12 V battery. What is the total current?|4.5 A|3 A|1.5 A|1 A|Branch currents of 3 A and 1.5 A add.
+M|What happens to the equivalent resistance when a third branch is connected in parallel?|It decreases|It increases|It remains unchanged|It becomes the sum of the three resistances|The extra branch increases total conductance.
+M|A 2 Ω resistor is in series with a parallel pair of 6 Ω resistors. What is the total resistance?|5 Ω|2 Ω|8 Ω|14 Ω|Two equal 6 Ω branches give 3 Ω, added to the series 2 Ω.
+M|Which relation holds for unequal resistors across the same two junctions?|They have equal voltage drops|They must have equal branch currents|The source voltage divides in proportion to each resistance|The equivalent resistance exceeds the largest resistor|Both branches connect to the same two potentials.
+T|The equivalent resistance of two positive resistances in parallel is smaller than either one alone.|True|The sum of their conductances exceeds each single conductance.
+T|Disconnecting one of two parallel lamps always turns off the other lamp connected to the same ideal source.|False|The remaining lamp still has an independent path through the source.
+S|Two branches of 12 Ω and 4 Ω are connected across 12 V. Find both currents, total current and effective resistance.|Branch currents are 1 A and 3 A, total current is 4 A, and effective resistance is 3 Ω.|The same 12 V applies to each branch and I(total) is the sum.
+S|A 3 Ω resistor and a parallel pair of 4 Ω and 4 Ω are connected in series across 10 V. Find source current and the voltage across the pair.|The pair is 2 Ω and total is 5 Ω, so current is 2 A. The 2 Ω equivalent drops 4 V.|Calculate the pair first, then treat it as a single series resistance.
+S|Explain two advantages of wiring household lamps in parallel.|Each lamp receives the supply voltage, and each has its own path so switching one off leaves the others working.|Independent branches make both outcomes possible.
+# 11.7|heating-effect|Heating effect and Joule’s law
+M|A resistor of 5 Ω carries 2 A for 10 s. How much heat is produced?|200 J|100 J|50 J|20 J|H = I²Rt = 4 × 5 × 10.
+M|What happens to heat generated in the same resistor over the same time if current doubles?|It becomes four times as large|It doubles|It becomes half as large|It stays the same|Joule heating is proportional to the square of current at fixed resistance and time.
+M|Two filaments of different resistance carry the same current for the same duration. Which generates more heat?|The higher-resistance filament|The lower-resistance filament|Both generate equal heat regardless of resistance|Whichever has the lower voltage drop|At fixed current, H = I²Rt increases with R.
+M|Why does a fuse element open the circuit when excessive current flows?|Joule heating melts its thin low-melting-point element|Its resistance drops to zero and blocks all flow|It increases the supply voltage until appliances stop|A chemical reaction in the battery opens the mains circuit|Melting creates a gap and disconnects the protected circuit.
+M|Which material property makes a heater coil suitable for prolonged use at high temperature?|It resists oxidation at operating temperature|It dissolves in humid air|It softens below room temperature|It undergoes vigorous corrosion on heating|A stable heating element must retain its integrity at its operating temperature.
+T|Two different positive resistors connected separately to the same fixed voltage heat at a higher rate in the lower-resistance resistor.|True|For fixed V, the power V²/R is greater when R is smaller.
+T|Doubling the current has the same effect on Joule heat as doubling the time with all other quantities fixed.|False|Doubling current multiplies heat by four, while doubling time multiplies it by two.
+S|A 12 Ω resistor carries 0.50 A for 4 minutes. Find the heat produced.|720 J.|H = (0.50)² × 12 × 240.
+S|Explain why a heater's coil becomes hot while its connecting wires remain relatively cool despite carrying the same current.|The coil has much greater resistance than the connecting wires. At the same current, heat generated per second is proportional to resistance.|The wires are chosen to conduct with relatively small power loss.
+S|Compare heat generated in 2 Ω and 8 Ω resistors over equal times when connected separately to the same 4 V ideal source.|The 2 Ω resistor produces four times as much heat. The powers are 8 W and 2 W respectively.|At fixed voltage, heat is V²t/R.
+# 11.8|electric-power|Electric power, energy and appliance ratings
+M|A device draws 3 A at 12 V. What is its power?|36 W|4 W|9 W|15 W|P = VI = 12 × 3.
+M|How much electrical energy does a 750 W heater use in 2 hours?|1.5 kWh|0.375 kWh|1500 kWh|2.75 kWh|Convert to 0.75 kW then multiply by 2 h.
+M|A device is rated 60 W, 240 V. What current does it draw at its rated voltage?|0.25 A|4 A|14.4 A|1.44 A|I = P/V = 60/240.
+M|How many joules are equal to 1 kWh?|3.6 × 10⁶ J|3.6 × 10³ J|10³ J|60 J|1 kW is 1000 J/s and 1 hour contains 3600 seconds.
+M|Which consumes more energy: a 1000 W kettle for 6 minutes or a 100 W lamp for 1 hour?|They consume the same energy|The kettle consumes ten times more|The lamp consumes ten times more|The kettle consumes six times more|Both use 0.10 kWh.
+T|An appliance's watt rating describes its rate of energy conversion, and kWh records energy used over time.|True|Power multiplied by operating time gives energy.
+T|For two resistive devices at the same voltage, the device with the lower resistance always draws less power.|False|P = V²/R at a fixed voltage.
+S|Calculate energy used by an 800 W appliance operating 30 minutes per day for 5 days.|2.0 kWh.|Total running time is 2.5 h, so energy is 0.8 × 2.5.
+S|A resistive bulb is rated 40 W at 200 V. Calculate its rated current and effective operating resistance.|I = 0.20 A and R = 1000 Ω.|Use I = P/V and R = V/I at the rated operating point.
+S|Two resistive devices on a 230 V supply draw 1 A and 3 A for 10 minutes. Find the total power and energy consumed in joules.|Total power is 920 W and the energy is 552,000 J.|Currents add to 4 A, and energy is 230 × 4 × 600.

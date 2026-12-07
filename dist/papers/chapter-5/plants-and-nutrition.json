@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which observation is strongest evidence that a motionless germinating seed is alive?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It casts a shadow"
+        },
+        {
+          "label": "B",
+          "text": "It contains water"
+        },
+        {
+          "label": "C",
+          "text": "It has a greater mass than air"
+        },
+        {
+          "label": "D",
+          "text": "It respires and builds new tissue",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Respiration and growth show ongoing metabolism."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Why is a plant kept in the dark before testing whether light enables starch formation?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Darkness supplies extra carbon dioxide permanently"
+        },
+        {
+          "label": "B",
+          "text": "The leaf becomes impermeable to iodine"
+        },
+        {
+          "label": "C",
+          "text": "The roots stop absorbing water even after illumination"
+        },
+        {
+          "label": "D",
+          "text": "Existing leaf starch is used up before the test",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Destarching reduces interference from starch formed before the experiment."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Part of a destarched green leaf is covered on both sides and the plant stands in sunlight. Where should iodine turn blue-black?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only under the opaque cover"
+        },
+        {
+          "label": "B",
+          "text": "Only along the pot rim"
+        },
+        {
+          "label": "C",
+          "text": "Across the leaf equally even without light"
+        },
+        {
+          "label": "D",
+          "text": "In the exposed green region",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Light enables starch to accumulate in the exposed green tissue."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which structure regulates carbon dioxide entry while limiting water loss from a leaf?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Root cap"
+        },
+        {
+          "label": "B",
+          "text": "Xylem vessel wall"
+        },
+        {
+          "label": "C",
+          "text": "Flower ovule"
+        },
+        {
+          "label": "D",
+          "text": "Stoma with guard cells",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Guard cells change the opening of the stomatal pore."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which occurs directly in photosynthesis?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Organic food is converted to carbon dioxide without light as the primary process"
+        },
+        {
+          "label": "B",
+          "text": "Starch from soil enters the leaf through stomata"
+        },
+        {
+          "label": "C",
+          "text": "All plant cells absorb glucose directly from sunlight"
+        },
+        {
+          "label": "D",
+          "text": "Light energy supports conversion of carbon dioxide and water into carbohydrates",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Chlorophyll captures light energy and the plant produces carbohydrates."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A green plant still performs cellular respiration during daylight.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Cells continuously need energy even while photosynthesis is taking place."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "Iodine turns blue-black in a leaf because it reacts with chlorophyll.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "The colour change tests for starch."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "In a destarched variegated leaf exposed to light, which regions test positive for starch and why?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "The green regions test positive for starch because they contain chlorophyll. Non-green regions do not carry out photosynthesis effectively.",
+      "explanation": "Destarching means the test mainly reflects newly formed starch."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Name the usual routes by which water and carbon dioxide reach photosynthesising cells of a leaf.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Water is absorbed by roots and carried through xylem. Carbon dioxide diffuses in through stomata.",
+      "explanation": "The leaf receives the two raw materials through different structures."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A plant partly closes its stomata on a hot dry day. Give one advantage and one photosynthetic trade-off.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Closure reduces loss of water by transpiration. It can also limit carbon dioxide entry and slow photosynthesis.",
+      "explanation": "Gas exchange and vapour loss share the same pores."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A ray strikes a mirror 35° to the surface. What is its angle of reflection measured from the normal?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "35°"
+        },
+        {
+          "label": "B",
+          "text": "70°"
+        },
+        {
+          "label": "C",
+          "text": "55°",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "110°"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The normal is perpendicular to the surface and the angles from it are equal."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "A concave mirror has focal length −15 cm. An object is 30 cm in front. What is v?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "+30 cm"
+        },
+        {
+          "label": "B",
+          "text": "−10 cm"
+        },
+        {
+          "label": "C",
+          "text": "−45 cm"
+        },
+        {
+          "label": "D",
+          "text": "−30 cm",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Substituting in 1/f = 1/v + 1/u gives v = −30 cm."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "A ray goes obliquely from air into glass of index 1.50. What happens at entry?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It slows and bends towards the normal",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It speeds up and bends towards the normal"
+        },
+        {
+          "label": "C",
+          "text": "It slows and bends away from the normal"
+        },
+        {
+          "label": "D",
+          "text": "It maintains its speed and always turns parallel to the interface"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Light slows on entering glass from air and the refracted angle to the normal is smaller."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Where does a convex lens image form for a real object between F and 2F?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Between F and the lens on the far side"
+        },
+        {
+          "label": "B",
+          "text": "Beyond 2F on the far side",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "At 2F on the object's side"
+        },
+        {
+          "label": "D",
+          "text": "Between F and 2F on the far side"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The real image is enlarged and inverted."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "A thin convex lens has f = +10 cm and u = −30 cm. What is v?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "−15 cm"
+        },
+        {
+          "label": "B",
+          "text": "+30 cm"
+        },
+        {
+          "label": "C",
+          "text": "+7.5 cm"
+        },
+        {
+          "label": "D",
+          "text": "+15 cm",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "1/v = 1/f + 1/u = 1/10 − 1/30 = 1/15."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A concave mirror can form an erect image when the object is between the pole and the focus.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The virtual image forms behind the mirror and is enlarged."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "For fixed object position, a positive mirror magnification means image and object have the same orientation.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The magnification equals image height divided by object height."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "A medium has absolute refractive index 1.25. Find the speed of light in it using c = 3.0 × 10⁸ m/s.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "2.4 × 10⁸ m/s.",
+      "explanation": "Use v = c/n and divide 3.0 × 10⁸ by 1.25."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Describe two standard rays for finding the image with a convex lens and an object beyond 2F.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A ray parallel to the main axis is bent through the far focus. A ray through the optical centre continues straight. They intersect between F and 2F on the far side.",
+      "explanation": "The ray intersection places the real, inverted and diminished image."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "For a convex lens with f = +12 cm and u = −18 cm, find image distance and magnification.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "v = +36 cm and m = −2, so the image is real, inverted and magnified.",
+      "explanation": "1/v = 1/12 − 1/18 = 1/36 and m = v/u."
+    }
+  ]
+}

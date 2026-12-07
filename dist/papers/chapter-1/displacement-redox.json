@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "What is the reddish coating on an iron strip placed in copper sulfate solution?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron oxide"
+        },
+        {
+          "label": "B",
+          "text": "Iron sulfate"
+        },
+        {
+          "label": "C",
+          "text": "Copper",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Sulfur"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Iron displaces copper ions from the solution and metallic copper deposits."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which mixing pair forms insoluble BaSO₄?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "BaCl₂(aq) and NaCl(aq)"
+        },
+        {
+          "label": "B",
+          "text": "Na₂SO₄(aq) and KCl(aq)"
+        },
+        {
+          "label": "C",
+          "text": "BaCl₂(aq) and Na₂SO₄(aq)",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "NaCl(aq) and KNO₃(aq)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Ba²⁺ combines with SO₄²⁻ to form an insoluble precipitate."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "In CuO + H₂ → Cu + H₂O, which reactant is oxidised?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "CuO"
+        },
+        {
+          "label": "B",
+          "text": "Cu"
+        },
+        {
+          "label": "C",
+          "text": "H₂",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "H₂O"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Hydrogen gains oxygen to make water."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which pair describes Zn + CuSO₄ → ZnSO₄ + Cu?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Combination and precipitation only"
+        },
+        {
+          "label": "B",
+          "text": "Decomposition and redox"
+        },
+        {
+          "label": "C",
+          "text": "Displacement and redox",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Neutralisation and combination"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Zinc displaces copper and transfers electrons to copper ions."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What evidence distinguishes a precipitate from a gas in two clear test-tube mixtures?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bubbles rise and escape"
+        },
+        {
+          "label": "B",
+          "text": "The solution warms slightly"
+        },
+        {
+          "label": "C",
+          "text": "Insoluble particles settle when left undisturbed",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "The colour of the liquid becomes paler"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A precipitate is an insoluble solid dispersed initially in the liquid."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "If magnesium removes oxygen from a metal oxide and forms MgO, the magnesium is oxidised.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Magnesium gains oxygen while the other metal oxide loses oxygen."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A copper strip should displace magnesium from magnesium chloride because both elements are metals.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Copper is less reactive than magnesium and cannot displace it from its salt solution."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Identify the substance oxidised and the substance reduced in 2CuO + C → 2Cu + CO₂. Justify both.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Carbon is oxidised because it gains oxygen. Copper(II) oxide is reduced because it loses oxygen.",
+      "explanation": "Oxidation and reduction occur together in this reaction."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Write the balanced reaction between sodium sulfate and barium chloride and identify the solid.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq). Barium sulfate is the solid.",
+      "explanation": "The two aqueous salts exchange ions and insoluble barium sulfate separates."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A clean zinc strip becomes reddish in copper sulfate solution. Predict whether clean copper will produce zinc from zinc sulfate and explain.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Copper will not displace zinc. Zinc is more reactive than copper.",
+      "explanation": "A more reactive metal displaces a less reactive one from its salt solution."
+    }
+  ]
+}

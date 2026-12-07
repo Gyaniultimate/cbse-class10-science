@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Which coefficients balance Al + O₂ → Al₂O₃ in the lowest whole-number ratio?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "2, 1, 1"
+        },
+        {
+          "label": "B",
+          "text": "2, 3, 2"
+        },
+        {
+          "label": "C",
+          "text": "4, 2, 2"
+        },
+        {
+          "label": "D",
+          "text": "4, 3, 2",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Both sides must contain four aluminium and six oxygen atoms."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which symbol means that a product is dissolved in water?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "(aq)",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "(l)"
+        },
+        {
+          "label": "C",
+          "text": "(g)"
+        },
+        {
+          "label": "D",
+          "text": "(s)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "An aqueous solution is marked (aq). The label (l) denotes a liquid state."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "An equation reads Mg + O₂ → MgO. What is the correct first fix to give equal oxygen counts without changing the substances?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Put 2 before MgO",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Change MgO to MgO₂"
+        },
+        {
+          "label": "C",
+          "text": "Put 2 before O₂"
+        },
+        {
+          "label": "D",
+          "text": "Remove the subscript in O₂"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Two MgO units give two oxygen atoms; the magnesium coefficient then also becomes 2."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which equation correctly represents carbon dioxide passing through limewater to form a precipitate at first?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Ca(OH)₂(s) + CO₂(g) → CaCO₃(aq) + H₂(g)"
+        },
+        {
+          "label": "C",
+          "text": "CaO(aq) + CO₂(g) → CaCO₃(aq) + H₂O(l)"
+        },
+        {
+          "label": "D",
+          "text": "Ca(OH)₂(aq) + O₂(g) → CaCO₃(s) + H₂O(l)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Solid calcium carbonate gives the initial milky appearance."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "What do the coefficients in 2CO + O₂ → 2CO₂ describe at the molecular scale?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two CO molecules react with one O₂ molecule",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Two oxygen atoms occur in each CO molecule"
+        },
+        {
+          "label": "C",
+          "text": "Every reactant molecule contains two atoms of carbon"
+        },
+        {
+          "label": "D",
+          "text": "One CO molecule yields two CO₂ molecules"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Coefficients count reacting molecules and subscripts describe each molecule."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "If 2H₂(g) and O₂(g) react fully in a sealed vessel, the total mass stays constant even when water condenses.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Condensation changes physical state and a sealed vessel retains all matter."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "An equation with matching total atom counts is balanced even when the count of one particular element differs between the sides.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Each element must have an equal atom count on both sides."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Balance Fe₂O₃ + CO → Fe + CO₂ and check the oxygen counts.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. Both sides contain six oxygen atoms.",
+      "explanation": "Balancing three elements gives coefficients 1, 3, 2 and 3."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Write the balanced equation with state symbols for aqueous silver nitrate reacting with aqueous sodium chloride to form solid silver chloride and aqueous sodium nitrate.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq).",
+      "explanation": "The atom counts already match with coefficients 1, 1, 1 and 1."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "A student replaces H₂O with H₂O₂ to balance an equation. Explain the error and state a valid way to balance it.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "H₂O₂ is a different substance. Change whole-number coefficients before formulas until each element is conserved.",
+      "explanation": "A coefficient changes the number of formula units without altering their composition."
+    }
+  ]
+}

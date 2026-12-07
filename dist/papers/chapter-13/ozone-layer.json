@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "Why is stratospheric ozone beneficial for life at the surface?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "It absorbs much of the harmful ultraviolet radiation",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "It sharply increases the season's sunlight duration"
+        },
+        {
+          "label": "C",
+          "text": "It blocks all visible light but transmits UV"
+        },
+        {
+          "label": "D",
+          "text": "It removes every greenhouse gas in the troposphere"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Ozone shields organisms from part of the Sun's ultraviolet spectrum."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Which compounds were a major contributor to stratospheric ozone depletion?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chlorofluorocarbons",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Sodium bicarbonate"
+        },
+        {
+          "label": "C",
+          "text": "Calcium carbonate"
+        },
+        {
+          "label": "D",
+          "text": "Cellulose"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "CFCs can release reactive chlorine in the stratosphere."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which consequence follows from substantial thinning of stratospheric ozone?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reduced exposure to ultraviolet radiation"
+        },
+        {
+          "label": "B",
+          "text": "Increased exposure to harmful ultraviolet radiation",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Complete removal of atmospheric oxygen"
+        },
+        {
+          "label": "D",
+          "text": "No change in radiation reaching the surface"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Lower ozone reduces UV absorption."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "How does ozone differ from ordinary oxygen gas at the molecular level?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ozone is O₂ while ordinary oxygen is O₃"
+        },
+        {
+          "label": "B",
+          "text": "Ozone is O₃ while ordinary oxygen is O₂",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Ozone is CO₂ while oxygen is O₂"
+        },
+        {
+          "label": "D",
+          "text": "Both are single oxygen atoms"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Each ozone molecule contains three oxygen atoms."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Which action helps address the cause of ozone depletion outlined in the textbook?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increasing uncontrolled release of old CFC refrigerants"
+        },
+        {
+          "label": "B",
+          "text": "Reducing release of long-lived ozone-depleting refrigerants",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "Burying paper waste in a garden"
+        },
+        {
+          "label": "D",
+          "text": "Rinsing clean glass containers in water"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Reducing emissions limits the compounds that supply destructive reactive halogens."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A thinner ozone layer can affect plants and animals as well as humans.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "Many organisms are vulnerable to increased UV exposure."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "An ozone hole is a complete gap containing no gases of any kind.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "It is a region with substantial stratospheric ozone depletion, while other gases remain."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Describe a causal chain from CFC emissions to increased ultraviolet exposure at the surface.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Some CFCs reach the stratosphere and release reactive chlorine under UV light. Chlorine helps destroy ozone, so less incoming UV is absorbed.",
+      "explanation": "Depleting the protective ozone reduces UV shielding."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Explain how stratospheric ozone can protect crops and people's skin.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "It absorbs part of the Sun's harmful ultraviolet radiation before it reaches the ground. A lower UV dose reduces the risk of damage to exposed tissues.",
+      "explanation": "The protective effect comes from radiation absorption."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Write the formulas for ordinary oxygen and ozone and explain why a lower ozone level changes UV reaching Earth.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Ordinary oxygen is O₂ and ozone is O₃. Less stratospheric ozone means less UV is absorbed, so more can reach the surface.",
+      "explanation": "Different molecular forms have different radiation absorption properties."
+    }
+  ]
+}

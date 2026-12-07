@@ -1,0 +1,211 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "type": "mcq",
+      "text": "A ray strikes a mirror 35° to the surface. What is its angle of reflection measured from the normal?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "35°"
+        },
+        {
+          "label": "B",
+          "text": "70°"
+        },
+        {
+          "label": "C",
+          "text": "55°",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "110°"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The normal is perpendicular to the surface and the angles from it are equal."
+    },
+    {
+      "question_number": 2,
+      "type": "mcq",
+      "text": "Where does a concave mirror form an image of an object beyond its centre of curvature?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Behind the mirror"
+        },
+        {
+          "label": "B",
+          "text": "At the focus exactly"
+        },
+        {
+          "label": "C",
+          "text": "Between its focus and centre of curvature",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Beyond its centre of curvature"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The converging reflected rays meet between F and C and give a reduced image."
+    },
+    {
+      "question_number": 3,
+      "type": "mcq",
+      "text": "Which ray retraces its path after reflection by a concave mirror?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "A ray parallel to the principal axis in every position"
+        },
+        {
+          "label": "B",
+          "text": "A ray that goes through the focus before reflection"
+        },
+        {
+          "label": "C",
+          "text": "A ray incident through the centre of curvature",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "A ray at any angle that hits the pole"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A ray along a radius is normal to the mirror surface."
+    },
+    {
+      "question_number": 4,
+      "type": "mcq",
+      "text": "Which image is produced by a convex mirror for a real object in front of it?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "Real, erect and enlarged"
+        },
+        {
+          "label": "B",
+          "text": "Real, inverted and diminished"
+        },
+        {
+          "label": "C",
+          "text": "Virtual, erect and diminished",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Virtual, inverted and enlarged"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The reflected rays diverge and appear to come from behind the mirror."
+    },
+    {
+      "question_number": 5,
+      "type": "mcq",
+      "text": "Where should a small light source be placed for a concave mirror to give an approximately parallel beam?",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "At the centre of curvature"
+        },
+        {
+          "label": "B",
+          "text": "At twice the radius from the pole"
+        },
+        {
+          "label": "C",
+          "text": "At the principal focus",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "Between the focus and the pole, away from the focus"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rays from the focus reflect parallel to the axis in the standard ray model."
+    },
+    {
+      "question_number": 6,
+      "type": "true_false",
+      "text": "A concave mirror can form an erect image when the object is between the pole and the focus.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "True",
+      "explanation": "The virtual image forms behind the mirror and is enlarged."
+    },
+    {
+      "question_number": 7,
+      "type": "true_false",
+      "text": "A convex rear-view mirror gives a wider view mainly by forming erect magnified images.",
+      "marks": 1,
+      "difficulty": "medium",
+      "options": [
+        {
+          "label": "A",
+          "text": "True"
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswer": "False",
+      "explanation": "Its diminished erect images allow a wider field of view."
+    },
+    {
+      "question_number": 8,
+      "type": "short_answer",
+      "text": "Describe how to locate the image for an object at C of a concave mirror using two standard rays.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A ray parallel to the axis reflects through F. A ray through F reflects parallel to the axis. Their intersection is at C, giving a real, inverted, same-sized image.",
+      "explanation": "Standard rays from the top of the object suffice to locate the image."
+    },
+    {
+      "question_number": 9,
+      "type": "short_answer",
+      "text": "Compare where real and virtual images of a concave mirror appear and whether they can be formed on a screen.",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "A real image forms in front of the mirror and can appear on a screen. A virtual one appears behind the mirror and cannot be projected directly.",
+      "explanation": "Real reflected rays physically cross; virtual image positions come from their extensions."
+    },
+    {
+      "question_number": 10,
+      "type": "short_answer",
+      "text": "Why can a concave mirror work as a shaving mirror only for a face held sufficiently close?",
+      "marks": 2,
+      "difficulty": "medium",
+      "correctAnswer": "Inside the focal length, it gives a virtual, upright, magnified image. Beyond the focus a real inverted image may be formed.",
+      "explanation": "The distance determines the nature of the image."
+    }
+  ]
+}
